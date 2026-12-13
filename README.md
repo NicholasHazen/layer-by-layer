@@ -1,19 +1,23 @@
 # Layer by Layer
+**3D printing field guide · Second edition**
 
-A home 3D printing field guide. Tap a topic below to read it on GitHub.
+[56-page binder PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Fillable logs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf) · [Five printable tests](tests) · [Offline reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip)
 
-[48-page handbook](docs/Layer-by-Layer.pdf) · [Fillable workshop logs](docs/Workshop-Logs.pdf) · [Offline HTML download](docs/index.html)
+[Match a defect](#page-4) · [Choose filament](#page-16) · [Compare infill](#page-22) · [Calibrate](#page-27) · [Check a fit](#page-51)
 
-On iPhone, open the PDF and use Share → Save to Files for a local copy. The HTML edition includes all images and search. Download it to use it outside GitHub.
+![A section through a printed part with three walls, sparse fill and a partial roof](images/cover.jpg)
+
+Print on US Letter, double-sided, flipping on the long edge. The holes go in the wider margin. On iPhone, open the PDF in Safari and choose Share → Save to Files. The illustrated studies start on page 44.
 
 ## Contents
 
-### At the bench
-- [04 · Stop or keep printing?](#page-4)
-- [05 · Set up a safer workspace](#page-5)
+### Find the fault
+- [04 · Match the print](#page-4)
+- [05 · What failed first?](#page-5)
+### Prepare a print
 - [06 · From file to first layer](#page-6)
 - [07 · Choose a starting profile](#page-7)
-### Fault finder
+### Fix a defect
 - [08 · Read the first layer](#page-8)
 - [09 · Corners lift or the base flares](#page-9)
 - [10 · Strings, seams and zits](#page-10)
@@ -22,94 +26,129 @@ On iPhone, open the PDF and use Share → Save to Files for a local copy. The HT
 - [13 · Bridges and curled edges](#page-13)
 - [14 · Holes and ridges on top](#page-14)
 - [15 · Weak parts and split layers](#page-15)
-### Material shelf
-- [16 · Pick by service conditions](#page-16)
-- [17 · Everyday filament ranges](#page-17)
+### Choose a material
+- [16 · Which filament fits the job?](#page-16)
+- [17 · Nozzle and bed temperatures](#page-17)
 - [18 · Engineering and specialty spools](#page-18)
 - [19 · Dry, store and recover a spool](#page-19)
 - [20 · Plate compatibility and release](#page-20)
-### Slicer controls
+### Set up the slicer
 - [21 · Walls, skins and detail](#page-21)
 - [22 · Infill pattern atlas](#page-22)
-- [23 · Spend plastic where it works](#page-23)
+- [23 · Specialized infill patterns](#page-23)
 - [24 · Speed, heat and throughput](#page-24)
 - [25 · Supports that come away](#page-25)
 - [26 · Travel, retraction and seams](#page-26)
-### Calibration lab
-- [27 · What to tune next](#page-27)
+### Calibrate
+- [27 · Which test comes next?](#page-27)
 - [28 · Temperature tower](#page-28)
-- [29 · Maximum volumetric flow](#page-29)
-- [30 · Pressure advance and corners](#page-30)
+- [29 · Find the flow ceiling](#page-29)
+- [30 · Bulging corners at speed](#page-30)
 - [31 · Flow ratio by solid patches](#page-31)
 - [32 · Retraction after travel](#page-32)
-### Workshop methods
+### Make and maintain
 - [33 · Fit, clearance and holes](#page-33)
 - [34 · Stronger parts by design](#page-34)
 - [35 · Change filament or clear a jam](#page-35)
 - [36 · Maintain a reliable printer](#page-36)
 - [37 · Finish, join and add hardware](#page-37)
-- [38 · Save a long print](#page-38)
-### Reference desk
+- [38 · Can I save a long print?](#page-38)
+### Look it up
 - [39 · How a filament printer works](#page-39)
 - [40 · Translate slicer language](#page-40)
 - [41 · Resin printing at home](#page-41)
 - [42 · Quick calculations](#page-42)
+### Section studies
+- [44 · Inside a printed wall](#page-44)
+- [45 · Why a roof falls in](#page-45)
+- [46 · Shift or echo?](#page-46)
+- [47 · Test an echo](#page-47)
+- [48 · What the first pass leaves](#page-48)
+- [49 · Map the build plate](#page-49)
+- [50 · A pin through a bore](#page-50)
+- [51 · A fit ladder you can keep](#page-51)
 
 <a name="page-4"></a>
 
-## 04 · Stop or keep printing?
+## 04 · Match the print
 
-Read the machine first. A cosmetic flaw can wait. Heat, wiring faults and a loose part deserve immediate attention.
+Choose the closest surface or outline. Follow its page number to tell similar defects apart.
 
-**Smoke or sparks**  
-Move everyone away. Cut power only if safe. For fire or spreading smoke, evacuate and call emergency services. Do not reach into the enclosure or breathe the fumes.
+[![First-layer gaps](images/112364_2.jpg)](#page-8)  
+[First-layer gaps · 8](#page-8)
 
-**Heater fault**  
-Stop and isolate power. Leave thermal protection enabled. A sensor error, damaged lead or implausible temperature needs diagnosis under the maker’s procedure before another heat cycle.
+[![Corner lifting](images/warp.jpg)](#page-9)  
+[Corner lifting · 9](#page-9)
 
-**Blob on hotend**  
-Stop before plastic engulfs the heater wiring. Let the assembly cool and inspect without pulling. If wires disappear into plastic, seek service. A forceful tug can tear out a sensor.
+[![Stringing](images/1805_0.jpg)](#page-10)  
+[Stringing · 10](#page-10)
 
-**Loose print**  
-Cancel if the part moves, plastic collects around the tip or a support falls under a future path. Wait for motion to stop and the plate to cool. Save a photo before cleanup.
+[![Under-extrusion](images/2007_0.jpg)](#page-11)  
+[Under-extrusion · 11](#page-11)
 
-**Light fuzz**  
-If the part is secure and extrusion steady, observe the next layer. Fine hairs between posts may be cosmetic. Gaps through a loaded wall warrant rejection.
+[![Layer shift](images/shift.jpg)](#page-12)  
+[Layer shift · 12](#page-12)
 
-**Save evidence**  
-Record height, time, direction and whether the defect repeats. Keep the project, profile, spool identity and a photo with the front of the bed marked.
+[![Bridge sag](images/1802_0.jpg)](#page-13)  
+[Bridge sag · 13](#page-13)
 
-> Restart with a small test of the failed feature. A full overnight reprint is an expensive diagnostic.
+[![Uneven flow](images/2257_0.jpg)](#page-31)  
+[Uneven flow · 31](#page-31)
 
-[Back to contents](#contents)
+[![Ringing](images/echo.jpg)](#page-46)  
+[Ringing · 46](#page-46)
+
+**Loose parallel roads**  
+If strands separate when you lift the patch, check the nozzle gap on page 8.
+
+**Tilted base**  
+If the first layer was sound and a corner lifted later, check shrinkage on page 9.
+
+**Threads in space**  
+Compare the paths of the hairs with travel moves on page 10.
+
+**Porous walls**  
+Check whether the gaps start only on the fastest lines on page 11.
+
+**Displaced layers**  
+Follow one edge from bottom to top. A lasting step points to page 12.
+
+**Sagging span**  
+Look for loops underneath the first crossing on page 13.
+
+> If two faults appear together, find the lowest damaged layer. Diagnose that one first.
+
+[Contents](#contents)
 
 <a name="page-5"></a>
 
-## 05 · Set up a safer workspace
+## 05 · What failed first?
 
-A lid can keep heat in while particles and vapors escape into the room. Plan exposure control separately from temperature control.
+A nest of filament hides the useful evidence. Find the last good layer, then compare the layer above it with the sliced preview.
 
-**Location**  
-Keep printers out of sleeping and eating areas. Choose a stable, noncombustible surface with clearance for the entire moving bed, cables and spool. Restrict access by children and pets.
+**The base moved**  
+Look for an intact model under the loose strands. If the whole base came free, inspect the underside for separated lines or a single lifted edge. Check contact on 08 and shrinkage on 09.
 
-**Capture**  
-Prefer source capture exhausted safely outdoors, away from openings and people, consistent with local rules. Arrange makeup air. Avoid blowing a cold draft across the part.
+**The base stayed put**  
+Scrub to the first stray line. Does a new island appear with nothing underneath? Rotate the part or paint support there. If the slicer shows support, look for a broken tower on the plate.
 
-**Filtration**  
-HEPA captures particles. Gas removal needs suitable sorbent media with a replacement schedule. A thin carbon pad or absence of odor cannot establish safe air. Use lower-emitting materials where feasible.
+**Plastic coats the tip**  
+Cancel before the blob reaches the wires. Once cool, look for a missing first layer stuck to the underside. Plastic emerging above the heater block suggests a leak. Do not pull on buried leads.
 
-**Fire prevention**  
-Use approved power equipment and intact connectors. Keep combustibles away, maintain smoke detection and stay available to intervene. A camera cannot cut a damaged power connection.
+**It fails at one height**  
+Compare the first bad layer on two prints. If the same feature fails after you rotate the model, inspect its toolpaths. At a fixed machine height across different parts, check Z travel and cable clearance.
 
-**Hands and eyes**  
-Let moving parts stop and hot parts cool. Disconnect power for cold service. Wear eye protection for clipping or scraping. Cut away from hands. Capture sanding dust at the source.
+**It fails after an hour**  
+If different models stop feeding after similar elapsed time, inspect the heatsink fan, enclosure temperature and spool drag. A fault that clears after cooling suggests heat creep.
 
-**End use**  
-Ordinary prints can creep, crack and trap residue. For food contact, pressure, mains insulation, child safety or loads over people, use products certified for the actual duty.
+**One object failed**  
+If object exclusion is available and the debris is clear of travel, skip that object. Cancel the job when a loose part can catch the nozzle or wipe out the neighboring models.
 
-> Read the material safety data sheet (SDS) and the printer manual. If you cannot control emissions at home, outsource that material.
+> Before clearing the plate, take one photo at bed height and one from above. Mark the front of the bed in the photo so you can map the failure back to the preview.
 
-[Back to contents](#contents)
+[08 Read the first layer](#page-8) · [11 Thin walls and missing lines](#page-11) · [38 Can I save a long print?](#page-38)
+
+[Contents](#contents)
 
 <a name="page-6"></a>
 
@@ -137,7 +176,9 @@ Run only trusted, compatible machine code. Watch the first perimeter and a patch
 
 > Save the slicer project with profile changes. G-code alone rarely tells you why a setting was chosen.
 
-[Back to contents](#contents)
+[07 Choose a starting profile](#page-7) · [21 Walls, skins and detail](#page-21) · [25 Supports that come away](#page-25)
+
+[Contents](#contents)
 
 <a name="page-7"></a>
 
@@ -165,7 +206,9 @@ Try adaptive cubic and local reinforcement below screws. Compare sliced mass and
 
 > Keep a labeled baseline print. Record any change that improves one feature at the expense of another.
 
-[Back to contents](#contents)
+[17 Nozzle and bed temperatures](#page-17) · [24 Speed, heat and throughput](#page-24) · [27 Which test comes next?](#page-27)
+
+[Contents](#contents)
 
 <a name="page-8"></a>
 
@@ -173,7 +216,7 @@ Try adaptive cubic and local reinforcement below screws. Compare sliced mass and
 
 Peel a cooled single-layer patch and hold it up to light. Compare individual roads, then compare the center with all four corners.
 
-![Left to right · excessive gap, fused roads, nozzle too close](images/112364_2.jpg)
+<img src="images/112364_2.jpg" width="12%" alt="Left to right · excessive gap, fused roads, nozzle too close"> 
 
 _Left to right · excessive gap, fused roads, nozzle too close · Prusa Research_
 
@@ -191,7 +234,9 @@ Print five patches one layer tall. Each should lift as one flexible sheet after 
 
 > A good patch that later curls points to shrinkage or loss of adhesion during the build. Check the next page.
 
-[Back to contents](#contents)
+[09 Corners lift or the base flares](#page-9) · [20 Plate compatibility and release](#page-20) · [49 Map the build plate](#page-49)
+
+[Contents](#contents)
 
 <a name="page-9"></a>
 
@@ -199,9 +244,9 @@ Print five patches one layer tall. Each should lift as one flexible sheet after 
 
 Sight along a straightedge. A curved bottom suggests shrinkage. A flat bottom with a projecting lip suggests elephant’s foot.
 
-![Elephant’s foot · the first roads extend beyond the intended outline](images/114487_0.jpg)
+<img src="images/warp.jpg" width="12%" alt="The right corner curls upward. A flared base stays flat."> 
 
-_Elephant’s foot · the first roads extend beyond the intended outline · Prusa Research_
+_The right corner curls upward. A flared base stays flat. · Illustration_
 
 **Loose immediately**  
 Check the plate side, surface preparation and first layer. Confirm bed temperature for that exact plate and polymer. Keep fingers off the print area after cleaning.
@@ -217,7 +262,9 @@ Check the gap first. If a cooled 20.00 mm block measures 20.30 at the base only,
 
 > A brim can hold the edges while stress builds. Check flatness again after the part comes off the plate.
 
-[Back to contents](#contents)
+[08 Read the first layer](#page-8) · [20 Plate compatibility and release](#page-20) · [33 Fit, clearance and holes](#page-33)
+
+[Contents](#contents)
 
 <a name="page-10"></a>
 
@@ -225,9 +272,7 @@ Check the gap first. If a cooled 20.00 mm block measures 20.30 at the base only,
 
 Use the travel and seam overlays. A hair follows a move through air. A seam marks where a perimeter starts or ends.
 
-![Fine strands between posts and thicker deposits around an opening](images/1805_0.jpg)
-
-![Fine strands between posts and thicker deposits around an opening](images/1805_1.jpg)
+<img src="images/1805_0.jpg" width="7%" alt="Fine strands between posts and thicker deposits around an opening"> <img src="images/1805_1.jpg" width="7%" alt="Fine strands between posts and thicker deposits around an opening"> 
 
 _Fine strands between posts and thicker deposits around an opening · Prusa Research_
 
@@ -245,7 +290,9 @@ Inspect random seams, wet filament and pauses at detailed curves. If bumps line 
 
 > A void just after travel suggests a poor restart. Undo extra retraction and check pressure advance before adding prime volume.
 
-[Back to contents](#contents)
+[19 Dry, store and recover a spool](#page-19) · [26 Travel, retraction and seams](#page-26) · [32 Retraction after travel](#page-32)
+
+[Contents](#contents)
 
 <a name="page-11"></a>
 
@@ -253,7 +300,7 @@ Inspect random seams, wet filament and pauses at detailed curves. If bumps line 
 
 Find out whether the printer is short of plastic everywhere, only at speed, or only after it has been running for a while.
 
-![Compare the broken texture at left with the continuous wall at right](images/2007_0.jpg)
+<img src="images/2007_0.jpg" width="16%" alt="Compare the broken texture at left with the continuous wall at right"> 
 
 _Compare the broken texture at left with the continuous wall at right · Prusa Research_
 
@@ -271,7 +318,9 @@ Check preview first. An absent rib may be narrower than a printable path. Try va
 
 > Stop repeated clicking. Grinding a notch into the filament makes it harder for the drive to recover.
 
-[Back to contents](#contents)
+[19 Dry, store and recover a spool](#page-19) · [29 Find the flow ceiling](#page-29) · [35 Change filament or clear a jam](#page-35)
+
+[Contents](#contents)
 
 <a name="page-12"></a>
 
@@ -279,11 +328,9 @@ Check preview first. An absent rib may be narrower than a printable path. Try va
 
 Follow the outline above the defect. A shift moves the whole outline. Ringing leaves fading echoes beside a sharp feature.
 
-![A single displacement and repeated small shifts](images/2020_0.jpg)
+<img src="images/shift.jpg" width="10%" alt="The upper walls step sideways together. Compare ringing on 46."> 
 
-![A single displacement and repeated small shifts](images/2020_2.jpg)
-
-_A single displacement and repeated small shifts · Prusa Research_
+_The upper walls step sideways together. Compare ringing on 46. · Illustration_
 
 **One step**  
 Check whether the print slipped. If still bonded, look for impact marks, curled edges, trapped cables or a spool snag. Record which way the upper section moved.
@@ -299,15 +346,17 @@ Measure vertical pitch. Compare two different shapes. A repeat at the same Z int
 
 > Never tighten belts by guesswork. Excess tension loads bearings and can introduce new motion errors.
 
-[Back to contents](#contents)
+[36 Maintain a reliable printer](#page-36) · [46 Shift or echo?](#page-46) · [47 Test an echo](#page-47)
+
+[Contents](#contents)
 
 <a name="page-13"></a>
 
 ## 13 · Bridges and curled edges
 
-A bridge lands at both ends. An overhang relies on the layer beside and below it. The remedies differ.
+A bridge lands at both ends. An overhang projects past the layer below it. The remedies differ.
 
-![Loose strands below a span indicate that the first crossing sagged](images/1802_0.jpg)
+<img src="images/1802_0.jpg" width="16%" alt="Loose strands below a span indicate that the first crossing sagged"> 
 
 _Loose strands below a span indicate that the first crossing sagged · Prusa Research_
 
@@ -325,7 +374,9 @@ Increase minimum layer time. If the nozzle dwells over the tip, print a second s
 
 > Use the longest clean span on your own test, with margin. A short bridge demo does not predict a wide unsupported roof.
 
-[Back to contents](#contents)
+[24 Speed, heat and throughput](#page-24) · [25 Supports that come away](#page-25) · [45 Why a roof falls in](#page-45)
+
+[Contents](#contents)
 
 <a name="page-14"></a>
 
@@ -333,7 +384,7 @@ Increase minimum layer time. If the nozzle dwells over the tip, print a second s
 
 Inspect the first solid layer over sparse fill, then the final skin. They answer different questions.
 
-![Top surfaces · too little material, balanced flow and excess material](images/2257_0.jpg)
+<img src="images/2257_0.jpg" width="16%" alt="Top surfaces · too little material, balanced flow and excess material"> 
 
 _Top surfaces · too little material, balanced flow and excess material · Prusa Research_
 
@@ -351,7 +402,9 @@ Match scars to travel. Resolve high spots first. Route travel within infill or t
 
 > Use ironing for a final cosmetic pass on a sound roof. It cannot span holes and may pile material at edges.
 
-[Back to contents](#contents)
+[21 Walls, skins and detail](#page-21) · [31 Flow ratio by solid patches](#page-31) · [45 Why a roof falls in](#page-45)
+
+[Contents](#contents)
 
 <a name="page-15"></a>
 
@@ -379,13 +432,19 @@ A hook that bends over days may be creeping below its softening temperature. Red
 
 > For low-risk parts, compare duplicates in a guarded fixture. Stop at visible damage. A single successful test cannot establish a rated load.
 
-[Back to contents](#contents)
+[16 Which filament fits the job?](#page-16) · [24 Speed, heat and throughput](#page-24) · [34 Stronger parts by design](#page-34)
+
+[Contents](#contents)
 
 <a name="page-16"></a>
 
-## 16 · Pick by service conditions
+## 16 · Which filament fits the job?
 
 Start with the worst day in the part’s life. Sun, a warm car, a constant pull or repeated flexing can change the choice.
+
+<img src="images/reels.jpg" width="10%" alt="Filament selection"> 
+
+_Filament selection · Illustration_
 
 **Desk organizer**  
 Plain PLA gives crisp lettering, stiff dividers and low warp. Avoid a sunlit dashboard. A brittle snap tab may benefit from PETG or a longer, more compliant tab.
@@ -407,11 +466,13 @@ Compare heat-deflection data at the stated load and printed orientation. Test cr
 
 > Read the technical data sheet (TDS) for performance and the SDS for handling. Molded-bar strength can greatly overstate a printed part’s Z strength.
 
-[Back to contents](#contents)
+[17 Nozzle and bed temperatures](#page-17) · [18 Engineering and specialty spools](#page-18) · [19 Dry, store and recover a spool](#page-19)
+
+[Contents](#contents)
 
 <a name="page-17"></a>
 
-## 17 · Everyday filament ranges
+## 17 · Nozzle and bed temperatures
 
 Approximate nozzle / bed windows in °C for common grades. Select a matching preset inside the spool, plate and printer limits. Never average conflicting limits.
 
@@ -428,14 +489,16 @@ Tougher and more compliant than typical PLA. Often stringy and prone to nozzle b
 Flexible, grippy and wear resistant. Feed slowly through a constrained path. Start with the vendor’s low-flow preset. Dry before blaming retraction. Confirm feeder compatibility.
 
 **ABS   230–260 / 90–110**  
-Impact tolerant and more heat resistant than PLA. Shrinks, can crack and emits styrene. Use controlled exhaust and an approved enclosure. Usually needs low part cooling.
+Impact tolerant and more heat resistant than PLA. Shrinks, can crack and emits styrene. Use an approved enclosure with source capture vented safely outdoors. Usually needs low part cooling.
 
 **ASA   240–270 / 90–110**  
 Weather-resistant grades suit sun exposure. Similar emission and shrinkage concerns to ABS. Hold ambient conditions steady and allow gradual cooling before removal.
 
-> A bed value of 0 in a profile can mean the heater is off. Never exceed the continuous limit of the hotend, liner, bed, sheet or enclosure.
+> Check hotend and liner limits before selecting a grade. Enclosures retain heat. For emissions, use effective source capture. A HEPA filter alone cannot remove vapors.
 
-[Back to contents](#contents)
+[18 Engineering and specialty spools](#page-18) · [19 Dry, store and recover a spool](#page-19) · [20 Plate compatibility and release](#page-20)
+
+[Contents](#contents)
 
 <a name="page-18"></a>
 
@@ -463,7 +526,9 @@ Water-soluble supports can reach complex cavities. Keep dry, match interface adh
 
 > A 0.6 mm wear-resistant nozzle is common for filled grades. Some require a larger bore. Select the matching nozzle profile and recalibrate flow.
 
-[Back to contents](#contents)
+[19 Dry, store and recover a spool](#page-19) · [35 Change filament or clear a jam](#page-35) · [36 Maintain a reliable printer](#page-36)
+
+[Contents](#contents)
 
 <a name="page-19"></a>
 
@@ -491,7 +556,9 @@ Repeat the same small feature and compare hiss, surface and strand continuity. I
 
 > Keep the free end under control whenever unloading. Clip it to the rim before releasing it to prevent a loop slipping under another turn.
 
-[Back to contents](#contents)
+[10 Strings, seams and zits](#page-10) · [11 Thin walls and missing lines](#page-11) · [17 Nozzle and bed temperatures](#page-17)
+
+[Contents](#contents)
 
 <a name="page-20"></a>
 
@@ -519,13 +586,19 @@ Check the sheet profile, underside debris, nozzle cleanliness and probe routine.
 
 > Glue can serve as a sacrificial release film. More adhesive or a smaller gap can make an overbonded part even harder to remove.
 
-[Back to contents](#contents)
+[08 Read the first layer](#page-8) · [09 Corners lift or the base flares](#page-9) · [17 Nozzle and bed temperatures](#page-17)
+
+[Contents](#contents)
 
 <a name="page-21"></a>
 
 ## 21 · Walls, skins and detail
 
 Read the sliced cross-section. Perimeters carry the outside of a beam, sparse fill supports its skins and solid layers close the ends.
+
+<img src="images/shell.jpg" width="10%" alt="Roof, walls and infill"> 
+
+_Roof, walls and infill · Illustration_
 
 **Layer height**  
 Smaller steps smooth slopes and improve overhang overlap. They add passes and may reveal more heat buildup. A 0.4 mm nozzle commonly runs 0.12–0.28 mm. Follow the profile’s supported range.
@@ -547,7 +620,9 @@ Use broad strokes and open counters. At 0.45 mm line width try 0.9 mm strokes an
 
 > For a faster print, compare estimated time after each change. A shorter wall path can save more time than halving an already sparse infill.
 
-[Back to contents](#contents)
+[14 Holes and ridges on top](#page-14) · [24 Speed, heat and throughput](#page-24) · [44 Inside a printed wall](#page-44)
+
+[Contents](#contents)
 
 <a name="page-22"></a>
 
@@ -555,13 +630,9 @@ Use broad strokes and open counters. At 0.45 mm line width try 0.9 mm strokes an
 
 Compare equal parts at the same wall count. Density is a slicer target. Pattern, clipping and local solids change actual mass.
 
-![PrusaSlicer previews · gyroid, cubic and rectilinear](images/177130_0.jpg)
+<img src="images/177130_0.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_1.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_4.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_6.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> 
 
-![PrusaSlicer previews · gyroid, cubic and rectilinear](images/177130_1.jpg)
-
-![PrusaSlicer previews · gyroid, cubic and rectilinear](images/177130_4.jpg)
-
-_PrusaSlicer previews · gyroid, cubic and rectilinear · Prusa Research_
+_PrusaSlicer previews · gyroid, cubic, rectilinear and grid · Prusa Research_
 
 **Gyroid**  
 Curving channels change with height without same-layer crossings. Good general choice for mixed directions and flexible parts. Fine curves can limit speed on motion-constrained machines.
@@ -577,19 +648,17 @@ Both directions print in one layer. Provides regular roof support but intersecti
 
 > For a fair comparison, match sliced grams and load direction. A 20% label on two patterns does not guarantee equal strength.
 
-[Back to contents](#contents)
+[21 Walls, skins and detail](#page-21) · [23 Specialized infill patterns](#page-23) · [44 Inside a printed wall](#page-44)
+
+[Contents](#contents)
 
 <a name="page-23"></a>
 
-## 23 · Spend plastic where it works
+## 23 · Specialized infill patterns
 
 Choose the job of the interior before choosing a pattern. Some interiors exist mainly to carry the next layer.
 
-![Support cubic, lightning and concentric](images/177130_3.jpg)
-
-![Support cubic, lightning and concentric](images/177130_17.jpg)
-
-![Support cubic, lightning and concentric](images/177130_11.jpg)
+<img src="images/177130_3.jpg" width="3%" alt="Support cubic, lightning and concentric"> <img src="images/177130_17.jpg" width="3%" alt="Support cubic, lightning and concentric"> <img src="images/177130_11.jpg" width="3%" alt="Support cubic, lightning and concentric"> 
 
 _Support cubic, lightning and concentric · Prusa Research_
 
@@ -613,7 +682,9 @@ Add a modifier around a bolt boss, increase local walls or fill, then scrub acro
 
 > Slice a bracket with two walls and 40% fill, then four walls and 20%. Compare mass, time and a section through the root before printing either.
 
-[Back to contents](#contents)
+[22 Infill pattern atlas](#page-22) · [34 Stronger parts by design](#page-34) · [45 Why a roof falls in](#page-45)
+
+[Contents](#contents)
 
 <a name="page-24"></a>
 
@@ -641,7 +712,9 @@ Gloss bands often follow a change in external speed or layer time. Compare previ
 
 > Flow ratio adjusts how much plastic a path receives. A volumetric limit slows paths so the hotend can keep up. These controls solve different problems.
 
-[Back to contents](#contents)
+[28 Temperature tower](#page-28) · [29 Find the flow ceiling](#page-29) · [30 Bulging corners at speed](#page-30)
+
+[Contents](#contents)
 
 <a name="page-25"></a>
 
@@ -669,7 +742,9 @@ Cool fully, use eye protection and break away small sections from the outside. B
 
 > Test a cropped underside with the same orientation, layer height and support interface. Keep a representative span and the real removal angle.
 
-[Back to contents](#contents)
+[13 Bridges and curled edges](#page-13) · [21 Walls, skins and detail](#page-21) · [45 Why a roof falls in](#page-45)
+
+[Contents](#contents)
 
 <a name="page-26"></a>
 
@@ -697,11 +772,13 @@ Choose a back edge or concave corner. A scarf seam tapers an overlap to blend th
 
 > If the defect follows a painted seam to a new position, investigate start and stop behavior. If it stays on the same side, look at cooling and mechanics.
 
-[Back to contents](#contents)
+[10 Strings, seams and zits](#page-10) · [30 Bulging corners at speed](#page-30) · [32 Retraction after travel](#page-32)
+
+[Contents](#contents)
 
 <a name="page-27"></a>
 
-## 27 · What to tune next
+## 27 · Which test comes next?
 
 Keep the stock profile intact. Clone it for one machine, nozzle and material combination. Change one variable, print a control and label both samples immediately.
 
@@ -725,7 +802,9 @@ Print one small article with a hole, a flat top, a corner and a bridge. Repeat o
 
 > If yesterday’s file suddenly fails on the same spool, check hardware, moisture, plate condition and changed defaults before recalibrating everything.
 
-[Back to contents](#contents)
+[28 Temperature tower](#page-28) · [29 Find the flow ceiling](#page-29) · [30 Bulging corners at speed](#page-30)
+
+[Contents](#contents)
 
 <a name="page-28"></a>
 
@@ -733,9 +812,7 @@ Print one small article with a hole, a flat top, a corner and a bridge. Repeat o
 
 Use a tower with a bridge, an overhang, two separated features and readable bands. A model by itself cannot command heat changes.
 
-![Check the temperature preview against the physical bands](images/temp8.jpg)
-
-![Check the temperature preview against the physical bands](images/temp10.jpg)
+<img src="images/temp8.jpg" width="8%" alt="Check the temperature preview against the physical bands"> <img src="images/temp10.jpg" width="8%" alt="Check the temperature preview against the physical bands"> 
 
 _Check the temperature preview against the physical bands · OrcaSlicer wiki_
 
@@ -753,17 +830,17 @@ Compare separate coupons at the best two temperatures for bonding at production 
 
 > If all bands look identical, verify the setpoint actually changed. A clean cold bridge can coexist with a weak layer bond.
 
-[Back to contents](#contents)
+[19 Dry, store and recover a spool](#page-19) · [29 Find the flow ceiling](#page-29) · [31 Flow ratio by solid patches](#page-31)
+
+[Contents](#contents)
 
 <a name="page-29"></a>
 
-## 29 · Maximum volumetric flow
+## 29 · Find the flow ceiling
 
 Find a sustainable rate for one nozzle, material and temperature. A successful short burst may still fail in a long wall.
 
-![Flow ramp in preview and a measured test wall](images/volumetric_speed10.jpg)
-
-![Flow ramp in preview and a measured test wall](images/volumetric_speed8.jpg)
+<img src="images/volumetric_speed10.jpg" width="2%" alt="Flow ramp in preview and a measured test wall"> <img src="images/volumetric_speed8.jpg" width="2%" alt="Flow ramp in preview and a measured test wall"> 
 
 _Flow ramp in preview and a measured test wall · OrcaSlicer wiki_
 
@@ -781,17 +858,17 @@ Trial a cap around 80–90% of onset, here about 10–11.5 mm³/s. Confirm with 
 
 > If acceleration or cooling capped the entire test, you found no upper limit. Keep the highest verified clean rate with margin.
 
-[Back to contents](#contents)
+[11 Thin walls and missing lines](#page-11) · [24 Speed, heat and throughput](#page-24) · [30 Bulging corners at speed](#page-30)
+
+[Contents](#contents)
 
 <a name="page-30"></a>
 
-## 30 · Pressure advance and corners
+## 30 · Bulging corners at speed
 
 Pressure builds as extrusion accelerates and persists when it slows. Firmware can compensate for the delay. Use a generator made for your firmware.
 
-![Corner tower · measure from the test origin specified by the generator](images/pressure_advance10.jpg)
-
-![Corner tower · measure from the test origin specified by the generator](images/pressure_advance12.jpg)
+<img src="images/pressure_advance10.jpg" width="2%" alt="Corner tower · measure from the test origin specified by the generator"> <img src="images/pressure_advance12.jpg" width="2%" alt="Corner tower · measure from the test origin specified by the generator"> 
 
 _Corner tower · measure from the test origin specified by the generator · OrcaSlicer wiki_
 
@@ -809,7 +886,9 @@ For a linear tower use start + measured test height × factor. For lines read th
 
 > Klipper PA, Marlin Linear Advance K and vendor flow dynamics can use different scales. Never transfer a number blindly between them.
 
-[Back to contents](#contents)
+[12 Layer shifts and ringing](#page-12) · [26 Travel, retraction and seams](#page-26) · [31 Flow ratio by solid patches](#page-31)
+
+[Contents](#contents)
 
 <a name="page-31"></a>
 
@@ -817,9 +896,7 @@ For a linear tower use start + measured test height × factor. For lines read th
 
 Tune steady extrusion after first-layer and feed checks. Inspect the center of the top skin under low, sideways light.
 
-![Look across the central roads, away from perimeter buildup](images/2257_4.jpg)
-
-![Look across the central roads, away from perimeter buildup](images/2257_5.jpg)
+<img src="images/2257_4.jpg" width="7%" alt="Look across the central roads, away from perimeter buildup"> <img src="images/2257_5.jpg" width="7%" alt="Look across the central roads, away from perimeter buildup"> 
 
 _Look across the central roads, away from perimeter buildup · Prusa Research_
 
@@ -837,7 +914,9 @@ Bracket the best tile in smaller steps, such as 1%. Confirm with a normal roof a
 
 > Do not force a single-wall thickness to equal the slicer’s nominal width. Bead shape, overlap and caliper pressure can bias the reading.
 
-[Back to contents](#contents)
+[14 Holes and ridges on top](#page-14) · [29 Find the flow ceiling](#page-29) · [32 Retraction after travel](#page-32)
+
+[Contents](#contents)
 
 <a name="page-32"></a>
 
@@ -845,9 +924,7 @@ Bracket the best tile in smaller steps, such as 1%. Confirm with a normal roof a
 
 Find the least retraction that clears the gap without starving the next line. Tune with the actual filament path and travel speed.
 
-![Two-post test · match each height to its programmed retraction](images/retraction10.jpg)
-
-![Two-post test · match each height to its programmed retraction](images/retraction11.jpg)
+<img src="images/retraction10.jpg" width="3%" alt="Two-post test · match each height to its programmed retraction"> <img src="images/retraction11.jpg" width="3%" alt="Two-post test · match each height to its programmed retraction"> 
 
 _Two-post test · match each height to its programmed retraction · OrcaSlicer wiki_
 
@@ -865,13 +942,19 @@ Try a part with many short travels. If needed, compare two supported retract spe
 
 > A long Bowden profile can jam a short direct-drive system. Flexible filament often benefits from less retraction and a slower pull.
 
-[Back to contents](#contents)
+[10 Strings, seams and zits](#page-10) · [19 Dry, store and recover a spool](#page-19) · [26 Travel, retraction and seams](#page-26)
+
+[Contents](#contents)
 
 <a name="page-33"></a>
 
 ## 33 · Fit, clearance and holes
 
 Specify what has to move, then measure a cooled sample. A sliding lid, a press fit and a print-in-place hinge need different tests.
+
+<img src="images/bore.jpg" width="12%" alt="Pin clearance"> 
+
+_Pin clearance · Illustration_
 
 **01  Define the gap**  
 A 10.00 mm pin in a 10.40 mm bore has 0.40 mm diametral clearance, or 0.20 mm per side when centered. Label sketches with the convention you use.
@@ -893,7 +976,9 @@ Compare short and long standards. A consistent proportional error after mechanic
 
 > Print-in-place joints may fuse even when separate pieces slide. Test the assembled joint, including its vertical gap and first layer.
 
-[Back to contents](#contents)
+[09 Corners lift or the base flares](#page-9) · [50 A pin through a bore](#page-50) · [51 A fit ladder you can keep](#page-51)
+
+[Contents](#contents)
 
 <a name="page-34"></a>
 
@@ -921,7 +1006,9 @@ Split at accessible, low-stress faces. Add alignment pins and a lap or keyed joi
 
 > A corner fillet on the bottom edge can create a severe overhang. A chamfer there often prints cleaner while a large internal radius protects the root.
 
-[Back to contents](#contents)
+[15 Weak parts and split layers](#page-15) · [21 Walls, skins and detail](#page-21) · [37 Finish, join and add hardware](#page-37)
+
+[Contents](#contents)
 
 <a name="page-35"></a>
 
@@ -929,9 +1016,7 @@ Split at accessible, low-stress faces. Add alignment pins and a lap or keyed joi
 
 Start with the least invasive check. Use the manufacturer’s unload, purge and service procedures for the installed hotend.
 
-![Inspect the feed path and identify the heatsink cooling hardware](images/2007_2.jpg)
-
-![Inspect the feed path and identify the heatsink cooling hardware](images/2007_4.jpg)
+<img src="images/2007_2.jpg" width="7%" alt="Inspect the feed path and identify the heatsink cooling hardware"> <img src="images/2007_4.jpg" width="7%" alt="Inspect the feed path and identify the heatsink cooling hardware"> 
 
 _Inspect the feed path and identify the heatsink cooling hardware · Prusa Research_
 
@@ -949,7 +1034,9 @@ If restricted, use a cold pull only on a compatible assembly with the specified 
 
 > Some nozzle systems require hot tightening and others are changed cold. Identify the exact assembly before applying a wrench.
 
-[Back to contents](#contents)
+[11 Thin walls and missing lines](#page-11) · [19 Dry, store and recover a spool](#page-19) · [36 Maintain a reliable printer](#page-36)
+
+[Contents](#contents)
 
 <a name="page-36"></a>
 
@@ -977,13 +1064,19 @@ A compatible spare nozzle or module, correct service tools, approved lubricant, 
 
 > Log machine hours and what changed. A nozzle swap, slicer update and new spool on the same day make a sudden defect hard to trace.
 
-[Back to contents](#contents)
+[12 Layer shifts and ringing](#page-12) · [27 Which test comes next?](#page-27) · [35 Change filament or clear a jam](#page-35)
+
+[Contents](#contents)
 
 <a name="page-37"></a>
 
 ## 37 · Finish, join and add hardware
 
 Test the entire finishing sequence on a scrap printed with the same material and orientation. Keep a clean sample for comparison.
+
+<img src="images/inserts.jpg" width="8%" alt="Insert and sectioned boss"> 
+
+_Insert and sectioned boss · Illustration_
 
 **Trim**  
 Wear eye protection. Support the part close to the cut and snip supports into small pieces. Deburr away from fingers. A small CAD chamfer can eliminate repeated edge cleanup.
@@ -1005,11 +1098,13 @@ Allow clearance across flats and a route to insert the nut. Check that the screw
 
 > A pressed insert can displace enough plastic to swell a nearby wall. Section a spare boss to inspect the remaining material and bottom clearance.
 
-[Back to contents](#contents)
+[33 Fit, clearance and holes](#page-33) · [34 Stronger parts by design](#page-34) · [51 A fit ladder you can keep](#page-51)
+
+[Contents](#contents)
 
 <a name="page-38"></a>
 
-## 38 · Save a long print
+## 38 · Can I save a long print?
 
 Prevent the expensive failures first. A small section can answer a question about fit, support access or finish in minutes.
 
@@ -1033,13 +1128,19 @@ If a tall part failed cleanly, measure the usable flat portion after removal. Cu
 
 > Keep a small library of your own reference prints. A labeled fit ladder and a bridge sample are faster to consult than another full calibration run.
 
-[Back to contents](#contents)
+[05 What failed first?](#page-5) · [06 From file to first layer](#page-6) · [42 Quick calculations](#page-42)
+
+[Contents](#contents)
 
 <a name="page-39"></a>
 
 ## 39 · How a filament printer works
 
 Follow the plastic from spool to part. Each stage leaves a different signature when something goes wrong.
+
+<img src="images/nozzle.jpg" width="9%" alt="First pass"> 
+
+_First pass · Illustration_
 
 **Feed**  
 The extruder grips solid filament. A direct drive sits near the hotend. A Bowden system pushes through a longer tube, which stores more elastic movement. Either can lose traction if spool drag rises.
@@ -1061,7 +1162,9 @@ A slicer converts surfaces to paths. Firmware schedules movement and heating. If
 
 > Fused filament fabrication (FFF) and fused deposition modeling (FDM) describe the same broad process in this guide.
 
-[Back to contents](#contents)
+[11 Thin walls and missing lines](#page-11) · [24 Speed, heat and throughput](#page-24) · [48 What the first pass leaves](#page-48)
+
+[Contents](#contents)
 
 <a name="page-40"></a>
 
@@ -1089,7 +1192,9 @@ A solid should enclose a volume with no open seams or ambiguous intersections. R
 
 > Machine profiles describe hardware, filament profiles describe the spool and process profiles describe the print. Check object and region overrides when a global edit seems to do nothing.
 
-[Back to contents](#contents)
+[06 From file to first layer](#page-6) · [21 Walls, skins and detail](#page-21) · [24 Speed, heat and throughput](#page-24)
+
+[Contents](#contents)
 
 <a name="page-41"></a>
 
@@ -1117,7 +1222,9 @@ Keep uncured resin, wash water, solvent and contaminated wipes out of drains. Co
 
 > If liquid reaches eyes, flush immediately with clean water and seek urgent medical guidance per the SDS. Stop work for a spill beyond your training or equipment.
 
-[Back to contents](#contents)
+[16 Which filament fits the job?](#page-16) · [25 Supports that come away](#page-25) · [39 How a filament printer works](#page-39)
+
+[Contents](#contents)
 
 <a name="page-42"></a>
 
@@ -1145,25 +1252,217 @@ A saved job estimated at 6 h but taking 6 h 36 min has a factor of 1.10. Budget 
 
 > Keep units on the label. Linear speed uses mm/s, acceleration uses mm/s² and melt throughput uses mm³/s.
 
-[Back to contents](#contents)
+[21 Walls, skins and detail](#page-21) · [24 Speed, heat and throughput](#page-24) · [38 Can I save a long print?](#page-38)
 
-## Sources and photo credits
+[Contents](#contents)
+
+<a name="page-44"></a>
+
+## 44 · Inside a printed wall
+
+Three orange loops wrap the part. The ivory roof stops halfway across so you can see where the first solid layer has to bridge the teal interior.
+
+<img src="images/cover.jpg" width="10%" alt="Section model with a partial roof. Colors identify path types."> 
+
+_Section model with a partial roof. Colors identify path types. · Illustration_
+
+**Read the edge**  
+A scratch across one orange line can be cosmetic. A split that follows an entire layer can separate every wall at once. Check the direction of tension before increasing the wall count.
+
+**Follow the span**  
+The first roof pass can only land on the paths immediately below it. Tracks two layers down may look supportive from above but leave a void under the crossing.
+
+> To inspect your own part, hide the top solid layers in preview, then bring back just the first one.
+
+[21 Walls, skins and detail](#page-21) · [22 Infill pattern atlas](#page-22) · [45 Why a roof falls in](#page-45)
+
+[Contents](#contents)
+
+<a name="page-45"></a>
+
+## 45 · Why a roof falls in
+
+Two prints can have the same top thickness and different first spans. Compare them one layer below the roof.
+
+<img src="images/bridge.jpg" width="9%" alt="Three orange strands sag between supports. The pale paths show the intended crossing."> 
+
+_Three orange strands sag between supports. The pale paths show the intended crossing. · Illustration_
+
+**01  Inspect**  
+In preview, note which way the first roof roads run. Measure the widest distance between supporting lines along those roads. Check the center of the largest cell.
+
+**02  Isolate**  
+Crop two shallow lids with the same area and height. Hold the roof thickness fixed. On the second lid reduce the unsupported distance by increasing local fill.
+
+**03  Decide**  
+If only the second lid closes, change the support spacing. If both improve gradually with each new solid layer, test another two roof layers at the original density.
+
+> A roof that opens only along its rim calls for a wall-overlap check. Extra fill at the center misses that failure.
+
+[13 Bridges and curled edges](#page-13) · [14 Holes and ridges on top](#page-14) · [23 Specialized infill patterns](#page-23)
+
+[Contents](#contents)
+
+<a name="page-46"></a>
+
+## 46 · Shift or echo?
+
+Read the outline before the surface. A shift changes where the wall is. Ringing repeats the shape of a nearby edge and fades with distance.
+
+<img src="images/echo.jpg" width="12%" alt="Exaggerated oscillation along the face just after the left corner."> 
+
+_Exaggerated oscillation along the face just after the left corner. · Illustration_
+
+**Follow a corner**  
+Run a straightedge up the vertical edge. A permanent ledge above one layer suggests lost position. Several shallow copies of the edge side by side point to vibration.
+
+**Move the light**  
+Shine a lamp nearly parallel to the wall. Rotate the print slightly. Shallow ripples cast alternating bands while a step remains a distinct ledge.
+
+> For a repeatable comparison, use one lamp position and mark the machine X and Y directions on each sample.
+
+[12 Layer shifts and ringing](#page-12) · [36 Maintain a reliable printer](#page-36) · [47 Test an echo](#page-47)
+
+[Contents](#contents)
+
+<a name="page-47"></a>
+
+## 47 · Test an echo
+
+A square tower with a sharp outside corner can separate the effect of acceleration from filament or cooling changes.
+
+<img src="images/shift.jpg" width="10%" alt="A true shift. The top section keeps its new position for every later layer."> 
+
+_A true shift. The top section keeps its new position for every later layer. · Illustration_
+
+**01  Set a control**  
+Print a short hollow square with a seam on the far corner. Keep the same orientation, temperature and outer-wall speed. Record wall acceleration and any firmware cap.
+
+**02  Change one input**  
+Repeat at half the external-wall acceleration, within machine limits. Check that the firmware accepts the change. Compare the same face under raking light.
+
+**03  Interpret**  
+Less echo implicates motion response. Check mechanical play before resonance calibration. A persistent ledge deserves a collision and drive inspection even if slower motion hides it.
+
+> A regular texture extending across the whole wall can come from the drivetrain. Check whether it fades after a corner before tuning input shaping.
+
+[12 Layer shifts and ringing](#page-12) · [30 Bulging corners at speed](#page-30) · [46 Shift or echo?](#page-46)
+
+[Contents](#contents)
+
+<a name="page-48"></a>
+
+## 48 · What the first pass leaves
+
+A nozzle deposits a flattened strand. Adjacent strands must touch without pushing excess material up into the next pass.
+
+<img src="images/nozzle.jpg" width="9%" alt="The flat land around the nozzle outlet shapes the fresh road against the plate."> 
+
+_The flat land around the nozzle outlet shapes the fresh road against the plate. · Illustration_
+
+**Read the line**  
+At a fixed extrusion volume, a larger gap leaves a narrower, rounder road. A smaller gap forces more plastic sideways. Eventually the tip starts dragging through it.
+
+**Read the group**  
+One tidy line cannot tell you whether adjacent roads fuse. Inspect several return passes, away from turns where acceleration changes pressure.
+
+> Judge the underside, the upper surface and whether the patch stays together. Any one clue alone can be misleading.
+
+[08 Read the first layer](#page-8) · [31 Flow ratio by solid patches](#page-31) · [49 Map the build plate](#page-49)
+
+[Contents](#contents)
+
+<a name="page-49"></a>
+
+## 49 · Map the build plate
+
+Print a patch at the center and near each usable corner. Keep a drawing of the five locations beside the printer.
+
+<img src="images/gap.jpg" width="14%" alt="Exaggerated gaps at left, joined roads in the center and crowding at right."> 
+
+_Exaggerated gaps at left, joined roads in the center and crowding at right. · Illustration_
+
+**01  Slice**  
+Place five 20 mm squares inside the printable area. Make them exactly one first layer tall. Check that all have the same fill direction and avoid purge lines, clips and excluded zones.
+
+**02  Compare**  
+Let the sheet cool. Label each patch before lifting it. Grade it as separated, joined or ridged. A uniform error suggests checking global setup. A single bad area calls for a local check.
+
+**03  Repeat**  
+Clean both seating surfaces, reseat the sheet and regenerate the mesh as directed. Repeat the identical file. Persistent local issues merit a flatness or probing check.
+
+> If a global adjustment fixes one corner and spoils the other four, restore the original offset and check that corner for debris or plate damage.
+
+[08 Read the first layer](#page-8) · [20 Plate compatibility and release](#page-20) · [48 What the first pass leaves](#page-48)
+
+[Contents](#contents)
+
+<a name="page-50"></a>
+
+## 50 · A pin through a bore
+
+Two similar assemblies can feel completely different. For round, parallel parts, subtract the pin diameter from the bore diameter to find the diametral gap.
+
+<img src="images/bore.jpg" width="12%" alt="Equal nominal bores with two pin diameters. Clearances exaggerated for comparison."> 
+
+_Equal nominal bores with two pin diameters. Clearances exaggerated for comparison. · Illustration_
+
+**Find the choke point**  
+Mark the pin with a removable transfer medium suitable for the material. Slide it in gently, then examine where it rubs. A short mark at the mouth suggests flare. A full-length line can follow a seam.
+
+**Check both ends**  
+Try insertion from either side. If only the plate side catches, address that edge before enlarging the entire hole. Check for a tapered or oval bore.
+
+> Roundness, surface texture and alignment affect sliding force. Use the mating part as the final gauge.
+
+[09 Corners lift or the base flares](#page-9) · [33 Fit, clearance and holes](#page-33) · [51 A fit ladder you can keep](#page-51)
+
+[Contents](#contents)
+
+<a name="page-51"></a>
+
+## 51 · A fit ladder you can keep
+
+Use a measured pin and a labeled strip of holes. This example assumes a 6.00 mm pin. Substitute the measured diameter of yours.
+
+<img src="images/fit.jpg" width="32%" alt="Nominal diameters in mm. One to four notches identify each test hole."> 
+
+_Nominal diameters in mm. One to four notches identify each test hole. · Illustration_
+
+**01  Draw**  
+For radial gaps of 0.10, 0.20, 0.30 and 0.40 mm, draw bores of 6.20, 6.40, 6.60 and 6.80 mm. Use the actual engagement length. Keep walls and clear spaces between holes.
+
+**02  Match**  
+Print with the final part’s orientation, seam, walls and material. A flat strip with vertical holes cannot certify the fit of a horizontal bore. Condition nylon before scoring.
+
+**03  Record**  
+Test from tight to loose without forcing. Mark the first free slide and the first unacceptable wobble. Repeat the preferred fit twice. Label the strip with its profile revision.
+
+> For an insert, use the maker’s pilot drawing and a separate boss coupon. A free-sliding pin test cannot predict insert retention.
+
+[33 Fit, clearance and holes](#page-33) · [37 Finish, join and add hardware](#page-37) · [50 A pin through a bore](#page-50)
+
+[Contents](#contents)
+
+## Sources and image credits
+
+The 3D illustrations show idealized geometry with some exaggerated features. Photographs and slicer examples are credited to Prusa Research and the OrcaSlicer wiki.
 
 - [08   First layer calibration · Fig. 8](https://help.prusa3d.com/article/first-layer-calibration-i3_112364)
 - [10   Stringing and oozing · Fig. 10](https://help.prusa3d.com/article/stringing-and-oozing_1805)
 - [09   Warping](https://help.prusa3d.com/article/warping_2011)
-- [12   Layer shifting · Fig. 12](https://help.prusa3d.com/article/layer-shifting_2020)
+- [12   Layer shifting](https://help.prusa3d.com/article/layer-shifting_2020)
 - [11, 35   Under-extrusion · Figs. 11 and 35](https://help.prusa3d.com/article/under-extrusion_2007)
 - [22–23   Infill patterns · Figs. 22 and 23](https://help.prusa3d.com/article/infill-patterns_177130)
 - [13   Poor bridging · Fig. 13](https://help.prusa3d.com/article/poor-bridging_1802)
-- [09   Elephant foot compensation · Fig. 9](https://help.prusa3d.com/article/elephant-foot-compensation_114487)
+- [09   Elephant foot compensation](https://help.prusa3d.com/article/elephant-foot-compensation_114487)
 - [35   Clogged nozzle and hotend · model-specific example](https://help.prusa3d.com/article/clogged-nozzle-hotend-mk3s-mk2-5s_2008)
 - [14, 31   Extrusion multiplier calibration · Figs. 14 and 31](https://help.prusa3d.com/article/extrusion-multiplier-calibration_2257)
 - [16–20   Filament material guide and surface compatibility](https://help.prusa3d.com/materials)
 - [19   Drying filament · product-specific temperature and time table](https://help.prusa3d.com/article/drying-filament_332086)
 - [25   Support material](https://help.prusa3d.com/article/support-material_1698)
 - [21   Layers and perimeters](https://help.prusa3d.com/article/layers-and-perimeters_1748)
-- [05, 41   NIOSH · Approaches to Safe 3D Printing, 2024–103](https://www.cdc.gov/niosh/docs/2024-103/pdfs/2024-103.pdf)
+- [17, 41   NIOSH · Approaches to Safe 3D Printing, 2024–103](https://www.cdc.gov/niosh/docs/2024-103/pdfs/2024-103.pdf)
 - [41   Formlabs · material handling and safety resources](https://formlabs.com/safety/)
 - [17, 32   Prusa · flexible materials](https://help.prusa3d.com/article/flexible-materials_2057)
 - [17, 20   Prusa · PETG](https://help.prusa3d.com/article/petg_2059)
