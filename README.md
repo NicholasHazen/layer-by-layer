@@ -1,15 +1,21 @@
 # Layer by Layer
-**3D printing field guide · Edition 2.1**
+**3D printing field guide · Edition 3**
 
-[56-page binder PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Fillable logs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf) · [Five printable tests](tests) · [Offline reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip)
+[Match a failed print to 24 photos](ATLAS.md#photo-index) · [Find a slicer setting](ATLAS.md#slicer-dictionary) · [Design a part](ATLAS.md#engineering) · [Check a machine](ATLAS.md#machine-guides)
 
-[Match a defect](#page-4) · [Choose filament](#page-16) · [Compare infill](#page-22) · [Calibrate](#page-27) · [Check a fit](#page-51)
+[![Shifted layers](photos/110.jpg)](ATLAS.md#f07) | [![Stringing](photos/23.jpg)](ATLAS.md#f13) | [![Porous walls](photos/38.jpg)](ATLAS.md#f16)
+---|---|---
+[Layer shift](ATLAS.md#f07) | [Stringing](ATLAS.md#f13) | [Under-extrusion](ATLAS.md#f16)
 
-![A section through a printed part with three walls, sparse fill and a partial roof](images/cover.jpg)
+Photos by Lithanium, Fredo Corleone and Tinkerman255 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Credits and original posts](ATLAS.md)
 
-Print on US Letter, double-sided, flipping on the long edge. The holes go in the wider margin. On iPhone, open the PDF in Safari and choose Share → Save to Files. The illustrated studies start on page 44.
+[84-page binder PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Pages 57–84 only](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Photo-Atlas.pdf) · [Offline reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip) · [Fillable logs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf) · [Five printable tests](tests)
 
-[Editorial review and source notes](EDITORIAL-REVIEW.md)
+On iPhone, open the PDF in Safari and choose Share → Save to Files. Open the photo index on pages 58–59 and tap a match. For offline search, extract the ZIP and open index.html in a browser.
+
+Print US Letter, double-sided, flipping on the long edge. The wider margin takes the holes. If you already own edition 2.1, append just the 14 new sheets.
+
+[Choose filament](#page-16) · [Compare infill](#page-22) · [Calibrate](#page-27) · [Check a fit](#page-51) · [Edition 2.1 editorial review](EDITORIAL-REVIEW.md)
 
 ## Contents
 
