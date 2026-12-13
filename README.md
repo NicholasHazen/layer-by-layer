@@ -1,5 +1,5 @@
 # Layer by Layer
-**3D printing field guide · Second edition**
+**3D printing field guide · Edition 2.1**
 
 [56-page binder PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Fillable logs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf) · [Five printable tests](tests) · [Offline reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip)
 
@@ -8,6 +8,8 @@
 ![A section through a printed part with three walls, sparse fill and a partial roof](images/cover.jpg)
 
 Print on US Letter, double-sided, flipping on the long edge. The holes go in the wider margin. On iPhone, open the PDF in Safari and choose Share → Save to Files. The illustrated studies start on page 44.
+
+[Editorial review and source notes](EDITORIAL-REVIEW.md)
 
 ## Contents
 
@@ -230,7 +232,7 @@ Translucent streaks, plowed furrows or a clicking feeder suggest too little gap.
 Wash the approved surface, check underneath for debris, reseat and run the normal mesh routine at working temperature. A global offset shifts every zone together.
 
 **Prove it**  
-Print five patches one layer tall. Each should lift as one flexible sheet after cooling with no deep grooves. For automatic contact probing, clean the tip as directed before probing.
+Print five patches one layer tall. Each should lift intact after cooling, without deep grooves. For automatic contact probing, clean the tip as directed before probing.
 
 > A good patch that later curls points to shrinkage or loss of adhesion during the build. Check the next page.
 
@@ -277,7 +279,7 @@ Use the travel and seam overlays. A hair follows a move through air. A seam mark
 _Fine strands between posts and thicker deposits around an opening · Prusa Research_
 
 **Fine webs**  
-Compare with a dry spool. Confirm temperature with a tower. Try a 5 °C reduction within range if layer bonds stay sound. Then tune retraction on two posts.
+Compare a dry sample. Both cold and hot bands can string. Test nearby temperatures in 5 °C steps within the spool range. Choose a clean band that still bonds well before tuning retraction.
 
 **Little branches**  
 Material can collect on the nozzle and wipe off repeatedly. Check for stuck plastic and overfilled top surfaces. A leak above the nozzle needs service before tuning.
@@ -392,7 +394,7 @@ _Top surfaces · too little material, balanced flow and excess material · Prusa
 Raised bubbles or holes over infill cells suggest a sagging first roof layer. Increase roof thickness by 0.2–0.4 mm or reduce cell span. Check cooling before raising flow.
 
 **Parallel gaps**  
-If solid patches also show gaps, verify extrusion and flow. If only the wall boundary opens, inspect perimeter overlap and line placement. Excess overlap can leave a raised rim.
+Gaps across a solid test tile point toward flow. A slit only along the boundary calls for a preview of wall overlap. Check which setting affects the top skin. Excess overlap raises a rim.
 
 **Rough ridges**  
 Check for extra flow on a solid test tile away from edges. If only the first few layers look rough, inspect first-layer compression. Let several layers separate the test from the bed.
@@ -474,27 +476,27 @@ Compare heat-deflection data at the stated load and printed orientation. Test cr
 
 ## 17 · Nozzle and bed temperatures
 
-Approximate nozzle / bed windows in °C for common grades. Select a matching preset inside the spool, plate and printer limits. Never average conflicting limits.
+Prusa examples in °C. Nozzle / bed. Arrows show first layer to later layers. Use the preset for your own printer, sheet and spool.
 
-**PLA   190–225 / 45–65**  
-Stiff, easy to bridge and good for detail. Brittle grades chip and many soften in a warm car. Use generous part cooling after the first layers. Watch for heat creep in a closed chamber.
+**PLA   215 → 210 / 60**  
+Stiff, crisp and easy to bridge. Prusa favors satin or smooth PEI. Use strong cooling after the first layers. If a long print stops feeding in a warm chamber, check heat creep on 11.
 
 **PLA+ and silk**  
 “Plus” has no fixed recipe. Silk emphasizes curves and seams but can have poor layer strength. Use the label’s range and compare gloss at one steady external-wall speed.
 
-**PETG   225–255 / 65–90**  
-Tougher and more compliant than typical PLA. Often stringy and prone to nozzle buildup. Use a compatible textured sheet or specified separator. Test moderate cooling against layer strength.
+**PETG   230 → 240 / 85 → 90**  
+Tougher and more compliant than typical PLA. Prusa favors textured or satin sheets. A smooth PEI coating can tear. Compare moderate cooling against layer strength.
 
-**TPU   210–240 / 30–60**  
-Flexible, grippy and wear resistant. Feed slowly through a constrained path. Start with the vendor’s low-flow preset. Dry before blaming retraction. Confirm feeder compatibility.
+**TPU / flex   230–245 / 60–75**  
+Select by hardness, brand and part size. Try a flex preset near 20 mm/s. Check the feeder and use the specified release layer.
 
-**ABS   230–260 / 90–110**  
-Impact tolerant and more heat resistant than PLA. Shrinks, can crack and emits styrene. Use an approved enclosure with source capture vented safely outdoors. Usually needs low part cooling.
+**ABS   255 / 100**  
+Prusa’s bed example varies from 80 to 110 °C with size. ABS shrinks and emits styrene. Use an approved enclosure and effective source exhaust. Check separator requirements.
 
-**ASA   240–270 / 90–110**  
-Weather-resistant grades suit sun exposure. Similar emission and shrinkage concerns to ABS. Hold ambient conditions steady and allow gradual cooling before removal.
+**ASA   260 / 105 → 110**  
+Weather-resistant grades suit sunlight. Use the same emission controls as for ABS. Prusa specifies glue on its smooth or powder-coated PEI. Let the part cool gradually.
 
-> Check hotend and liner limits before selecting a grade. Enclosures retain heat. For emissions, use effective source capture. A HEPA filter alone cannot remove vapors.
+> Check the continuous limits of the hotend, liner and bed. If the profile exceeds a limit, change the material or equipment. HEPA alone cannot remove vapors.
 
 [18 Engineering and specialty spools](#page-18) · [19 Dry, store and recover a spool](#page-19) · [20 Plate compatibility and release](#page-20)
 
@@ -537,7 +539,7 @@ Water-soluble supports can reach complex cavities. Keep dry, match interface adh
 Popping, bubbles, foam, fuzz and rough walls are clues. Compare a known-dry sample using the same file before changing the profile.
 
 **01  Identify**  
-Read the label and drying instructions. Confirm the spool, adhesive, tag and dryer tolerate the cycle. Remove unsuitable packaging. Never use a food oven or microwave.
+Read the grade’s drying instructions. Check spool, adhesive, tag and dryer limits. Secure the free end before releasing it. Never use a food oven or microwave.
 
 **02  Dry**  
 Use a regulated filament dryer with moisture removal. Confirm actual temperature. Follow the grade-specific time and heat. Excess heat can fuse adjacent turns or deform a cardboard reel.
@@ -546,7 +548,7 @@ Use a regulated filament dryer with moisture removal. Confirm actual temperature
 Prusa lists 45 °C for 6 h for its PLA/rPLA, 55 °C for 6 h for PETG and 60 °C for 4–6 h for TPU. These examples apply to the listed products. Check the current table for your spool.
 
 **03  Feed**  
-For fast moisture uptake, print directly from a compatible dry box. Route the outlet so the feeder pulls without kinks. Check for drag at both ends of carriage travel.
+For moisture-sensitive filament, print directly from a compatible dry box. Route the outlet so the feeder pulls without kinks. Check for drag at both ends of carriage travel.
 
 **04  Store**  
 Seal cooled filament with refreshed desiccant and a humidity indicator. Label the date, profile and remaining mass. Box humidity measures the air. It cannot certify a dry filament core.
@@ -554,7 +556,7 @@ Seal cooled filament with refreshed desiccant and a humidity indicator. Label th
 **05  Verify**  
 Repeat the same small feature and compare hiss, surface and strand continuity. If unchanged, inspect the nozzle, feeder and travel settings. Repeated heat cycles may age material.
 
-> Keep the free end under control whenever unloading. Clip it to the rim before releasing it to prevent a loop slipping under another turn.
+> Storage keeps a dry spool dry. If your test still pops after drying, check the dryer’s actual temperature and moisture removal before adding more hours.
 
 [10 Strings, seams and zits](#page-10) · [11 Thin walls and missing lines](#page-11) · [17 Nozzle and bed temperatures](#page-17)
 
@@ -601,7 +603,7 @@ Read the sliced cross-section. Perimeters carry the outside of a beam, sparse fi
 _Roof, walls and infill · Illustration_
 
 **Layer height**  
-Smaller steps smooth slopes and improve overhang overlap. They add passes and may reveal more heat buildup. A 0.4 mm nozzle commonly runs 0.12–0.28 mm. Follow the profile’s supported range.
+Smaller steps smooth slopes and improve overhang overlap. They add passes and may reveal more heat buildup. Try 0.12–0.28 mm with a 0.4 mm nozzle. Prusa advises staying below 80% of bore diameter. Follow your profile’s limit.
 
 **Line width**  
 A wider road can close a gap or thicken a wall in fewer passes. It increases melt demand. Narrower paths can preserve detail until inconsistent extrusion sets a practical limit.
@@ -616,7 +618,7 @@ Compute thickness from actual layers. Five at 0.20 mm give 1 mm. At 0.12 mm use 
 Inner first gives outer roads support on slopes. Outer first can improve some dimensions but may leave overhangs poorly supported. Run a mating-feature coupon before switching.
 
 **Small text**  
-Use broad strokes and open counters. At 0.45 mm line width try 0.9 mm strokes and at least two raised layers. Check the dots and centers of letters in preview.
+Finer layers smooth slopes. For lettering on a flat lid, XY detail depends on path width. Try 0.9 mm strokes for a 0.45 mm line. If counters close in preview, enlarge them or try a finer nozzle.
 
 > For a faster print, compare estimated time after each change. A shorter wall path can save more time than halving an already sparse infill.
 
@@ -638,13 +640,13 @@ _PrusaSlicer previews · gyroid, cubic, rectilinear and grid · Prusa Research_
 Curving channels change with height without same-layer crossings. Good general choice for mixed directions and flexible parts. Fine curves can limit speed on motion-constrained machines.
 
 **Cubic**  
-A three-dimensional lattice gives distributed support and a useful stiffness-to-mass compromise. Inspect crossing behavior and compare print time against gyroid.
+A three-dimensional lattice distributes support. PrusaSlicer’s cubic crosses itself within a layer. If the tip taps the intersections, compare gyroid at similar mass.
 
 **Rectilinear**  
-Parallel roads alternate direction on successive layers. Fast with few collisions. A roof may bridge a larger span than expected because only one direction lies directly below it.
+Parallel lines rotate 90° each layer in PrusaSlicer. No same-layer crossings. At equal mass the lines can be closer than grid. Check that the first roof crosses them.
 
 **Grid**  
-Both directions print in one layer. Provides regular roof support but intersections can build up material and catch the nozzle. Switch to rectilinear if you hear repeated tapping over fill.
+Two directions on each layer. The nozzle revisits each crossing and can catch on buildup. For repeated tapping over fill, compare rectilinear and check for curled edges.
 
 > For a fair comparison, match sliced grams and load direction. A 20% label on two patterns does not guarantee equal strength.
 
@@ -675,7 +677,7 @@ Branches rise to support ceilings with little interior mass. Useful for display 
 Paths follow the outline. Useful for a flexible pad or a particular top pattern. Directional and sensitive to narrow center gaps. Compare bending both ways.
 
 **Triangles / honeycomb**  
-In-plane networks can stiffen a panel. Direction changes and, for some patterns, crossings cost time. For a thin plate first check whether any sparse region exists at all.
+PrusaSlicer triangles cross in three directions. Honeycomb avoids crossings but can take longer. Compare sliced mass and time. Check for sparse fill inside thin panels before changing pattern.
 
 **Local solids**  
 Add a modifier around a bolt boss, increase local walls or fill, then scrub across the transition. For solid areas use the slicer’s supported solid pattern. Excess flow has nowhere to escape.
@@ -696,13 +698,13 @@ The number beside “print speed” is a request. Short paths, cooling limits an
 Approximate flow Q in mm³/s = line width × layer height × speed. At 0.45 × 0.20 × 100 the demand is 9 mm³/s. Rounded bead geometry changes the exact value.
 
 **Speed ceiling**  
-For a tested 12 mm³/s limit, 12 ÷ (0.45 × 0.20) gives about 133 mm/s. At 0.28 mm height it drops to 95 mm/s. Inspect the slicer’s actual flow view.
+At a 12 mm³/s limit, 12 ÷ (0.45 × 0.20) gives roughly 133 mm/s. PrusaSlicer models rounded edges, so its preview can show a higher speed. Use preview to check the actual limit.
 
 **Acceleration**  
 Higher acceleration helps on short segments but adds vibration and can cause missed motion. Reduce it on visible walls if corners echo. Respect firmware limits.
 
 **Temperature**  
-More heat can aid high flow and bonding. It can also increase ooze, sag and degradation. A tower printed slowly may understate heat needs at production flow.
+More heat can aid high flow and bonding. It can also increase ooze, sag and degradation. Confirm the chosen setting at production speed.
 
 **Cooling**  
 Part cooling freezes small details and bridges. Too much can weaken bonds or lift corners. Minimum layer time can slow tiny sections. A heatsink fan protects the cold side of the hotend.
@@ -710,7 +712,7 @@ Part cooling freezes small details and bridges. Too much can weaken bonds or lif
 **Surface finish**  
 Gloss bands often follow a change in external speed or layer time. Compare preview colors at the band. Try a consistent outer speed that the entire perimeter can reach.
 
-> Flow ratio adjusts how much plastic a path receives. A volumetric limit slows paths so the hotend can keep up. These controls solve different problems.
+> Flow ratio changes the dose. A flow cap slows the path. In PrusaSlicer check both print and filament profiles. The lower active cap wins.
 
 [28 Temperature tower](#page-28) · [29 Find the flow ceiling](#page-29) · [30 Bulging corners at speed](#page-30)
 
@@ -732,15 +734,15 @@ Use normal supports for broad flat shelves. Organic or tree branches reach scatt
 Build-plate-only keeps marks off the part but can miss ledges. Paint enforcers beneath isolated starts and blockers in accessible self-supporting holes. Check the result layer by layer.
 
 **04  Separate**  
-For same-material supports at 0.20 mm layers, trial a one-layer top gap. A tighter gap improves finish but can weld. Increase XY clearance for side scars. Check rounding to full layers.
+For 0.20 mm layers, PrusaSlicer suggests a 0.10–0.15 mm top gap. OrcaSlicer rounds to layer multiples unless independent support height is on. Inspect the sliced gap before testing.
 
 **05  Interface**  
-Try two or three dense interface layers for a flat ceiling. Compare contact scars with underside sag. Zero gap is typically reserved for a validated dissimilar or soluble interface.
+Try two or three dense interface layers under a shelf. Increase the top gap if welded, decrease if sagging. A support standing on the part uses a bottom gap. For side scars, check XY distance.
 
 **06  Remove**  
 Cool fully, use eye protection and break away small sections from the outside. Brace thin features. Record which contact snapped cleanly and which needed excessive force.
 
-> Test a cropped underside with the same orientation, layer height and support interface. Keep a representative span and the real removal angle.
+> For same-material supports, avoid zero top gap. Test a cropped underside in the final orientation. Verify that you can actually reach and remove the support.
 
 [13 Bridges and curled edges](#page-13) · [21 Walls, skins and detail](#page-21) · [45 Why a roof falls in](#page-45)
 
@@ -783,7 +785,7 @@ Choose a back edge or concave corner. A scarf seam tapers an overlap to blend th
 Keep the stock profile intact. Clone it for one machine, nozzle and material combination. Change one variable, print a control and label both samples immediately.
 
 **New printer**  
-Complete the manufacturer’s self-test and alignment. Check the plate and first layer. Print a known model from the matching profile. Avoid changing firmware movement calibration based on a plastic cube.
+Run self-test and alignment, then a known part. Orca’s filament sequence assumes correct feed calibration. A plastic cube alone cannot diagnose X/Y travel. Check mechanics before firmware.
 
 **New filament**  
 Start with dry material. Check temperature, maximum flow, pressure advance if supported, then flow ratio and retraction. Repeat advance if the ratio changes substantially. Keep slower tests below the flow ceiling.
@@ -798,7 +800,7 @@ Check safe travel and run the maker’s homing and leveling sequence. Repeat vib
 Find out whether startup calibration overwrites manual values. Use a single supported method during the test. Restore normal settings afterward and verify which result persists through restart.
 
 **Release test**  
-Print one small article with a hole, a flat top, a corner and a bridge. Repeat once. Save the result, date, slicer version and profile with a photograph. Keep the last working version.
+In OrcaSlicer start a new project to exit calibration mode. Reload the saved preset and print a small part with a hole, flat top and bridge. Repeat and save both results with the slicer version.
 
 > If yesterday’s file suddenly fails on the same spool, check hardware, moisture, plate condition and changed defaults before recalibrating everything.
 
@@ -848,15 +850,15 @@ _Flow ramp in preview and a measured test wall · OrcaSlicer wiki_
 Start below the known stable rate. Set a conservative end within machine limits. Use the generator’s specified ramp and note whether height starts above a base. Check preview for a real increase.
 
 **02  Watch**  
-Stop at clicking, gaps, roughness or loss of bonding. A gloss change alone is a cue to inspect. Mark the first suspect height and compare it with flow in preview.
+Mark the first sheen change and the first deformed curve separately. Stop for clicking or missing lines. Use deformation to bound general flow. For appearance, stay below the sheen change on outer walls.
 
 **03  Calculate**  
 For a linear ramp only, start + height above ramp origin × rate per mm. At 5 mm³/s plus 0.5 mm³/s per mm over 16 mm, the suspect point is 13 mm³/s.
 
 **04  Validate**  
-Trial a cap around 80–90% of onset, here about 10–11.5 mm³/s. Confirm with sustained walls and compare strength against a slow sample. Reduce again if necessary.
+Start 10–20% below first distortion. For 13 mm³/s, try 10.4–11.7 mm³/s. Compare a long wall against a slow control for gaps and bonding. Reduce again if weak.
 
-> If acceleration or cooling capped the entire test, you found no upper limit. Keep the highest verified clean rate with margin.
+> Check the flow preview at the measured height. If the ramp flattened early, it did not test the higher rates. A clean last band only proves that tested rate.
 
 [11 Thin walls and missing lines](#page-11) · [24 Speed, heat and throughput](#page-24) · [30 Bulging corners at speed](#page-30)
 
@@ -882,7 +884,7 @@ Use a supported line, pattern or tower test. Confirm the parameter changes acros
 Too little compensation often leaves swollen corners. Too much can thin the approach or leave breaks. Pick the smoothest continuous corner. If tied, try the lower setting.
 
 **04  Save**  
-For a linear tower use start + measured test height × factor. For lines read the label. Save in one supported location and reprint a square at normal acceleration.
+Linear tower example only. Start 0 plus 8 mm × 0.002 per mm gives 0.016. Use your own factor. For line tests read the label. Save in one place and repeat at normal acceleration.
 
 > Klipper PA, Marlin Linear Advance K and vendor flow dynamics can use different scales. Never transfer a number blindly between them.
 
@@ -907,7 +909,7 @@ Use the slicer’s flow test or shallow solid tiles with several layers. Turn ir
 Try the existing value and small changes on either side. Visible open grooves suggest too little. Raised ridges that catch a fingernail suggest too much. Select an even, closed center.
 
 **03  Convert**  
-For relative percent labels, new ratio = old × (1 + label ÷ 100). A −2% tile at 0.98 gives 0.9604. For additive offsets or absolute labels follow the generator’s own rule.
+Orca YOLO adds a signed offset. At 0.95, a −0.02 tile gives 0.93. Legacy two-pass labels are percentages. At 0.95, a −2% tile gives 0.95 × 0.98 = 0.931. Check the test name first.
 
 **04  Refine**  
 Bracket the best tile in smaller steps, such as 1%. Confirm with a normal roof and perimeter. If the entire set looks poor, revisit first layer, moisture, nozzle and flow ceiling.
@@ -935,7 +937,7 @@ Dry the material and set printing temperature first. Check for nozzle residue. U
 Generate a narrow distance sweep around the default within the hotend limit. A direct-drive test might step by 0.1 mm. Keep speed fixed and ensure the moves actually trigger retraction.
 
 **03  Judge**  
-Inspect both posts for fine hairs, thicker branches and missing material immediately after each crossing. Find the first clean band with intact restarts. Check the band map before saving.
+Choose the shortest clean setting with intact restarts. In OrcaSlicer find Calib_Retraction_tower at that height in G-code preview. A single retract move may omit filament pulled back before wiping.
 
 **04  Confirm**  
 Try a part with many short travels. If needed, compare two supported retract speeds at the chosen distance. Stop for clicking or grinding. Restore any disabled travel features one at a time.
@@ -969,7 +971,7 @@ Cool parts, remove burrs and zero the calipers. Measure at several heights in X 
 Only the bottom binds? Check flare. Holes tight with good outer dimensions? Try hole compensation. A horizontal hole with a drooping crown needs a shape or support change.
 
 **05  Correct**  
-For a round hole measuring 9.80 instead of 10.00 mm, trial an outward radial correction of 0.10 mm if the control uses radius. Confirm direction in preview and print again.
+If a circular hole reads 9.80 instead of 10.00 mm, test +0.10 mm radial X-Y hole compensation in OrcaSlicer. Positive contour compensation enlarges the outside. Check the next coupon before combining them.
 
 **06  Scale last**  
 Compare short and long standards. A consistent proportional error after mechanical checks may justify material scaling. A fixed offset does not. Recheck fits after moisture conditioning.
@@ -1344,7 +1346,7 @@ Repeat at half the external-wall acceleration, within machine limits. Check that
 **03  Interpret**  
 Less echo implicates motion response. Check mechanical play before resonance calibration. A persistent ledge deserves a collision and drive inspection even if slower motion hides it.
 
-> A regular texture extending across the whole wall can come from the drivetrain. Check whether it fades after a corner before tuning input shaping.
+> Even stripes across the full face? Try Orca’s vertical fine artifact (VFA) speed test. Check achieved speeds in preview and compare wall angles before choosing a quieter speed band.
 
 [12 Layer shifts and ringing](#page-12) · [30 Bulging corners at speed](#page-30) · [46 Shift or echo?](#page-46)
 
@@ -1389,9 +1391,9 @@ Place five 20 mm squares inside the printable area. Make them exactly one first 
 Let the sheet cool. Label each patch before lifting it. Grade it as separated, joined or ridged. A uniform error suggests checking global setup. A single bad area calls for a local check.
 
 **03  Repeat**  
-Clean both seating surfaces, reseat the sheet and regenerate the mesh as directed. Repeat the identical file. Persistent local issues merit a flatness or probing check.
+Reseat a clean plate. On Klipper, check that startup probes a fresh mesh or loads the intended saved one. A saved default no longer loads automatically. Avoid replacing a fresh mesh with an old one.
 
-> If a global adjustment fixes one corner and spoils the other four, restore the original offset and check that corner for debris or plate damage.
+> Repeat the same five patches. If a global adjustment helps one corner and spoils four, restore the original offset. Check the affected area and probe repeatability.
 
 [08 Read the first layer](#page-8) · [20 Plate compatibility and release](#page-20) · [48 What the first pass leaves](#page-48)
 
@@ -1462,6 +1464,10 @@ The 3D illustrations show idealized geometry with some exaggerated features. Pho
 - [19   Drying filament · product-specific temperature and time table](https://help.prusa3d.com/article/drying-filament_332086)
 - [25   Support material](https://help.prusa3d.com/article/support-material_1698)
 - [21   Layers and perimeters](https://help.prusa3d.com/article/layers-and-perimeters_1748)
+- [17   Prusa · PLA](https://help.prusa3d.com/article/pla_2062)
+- [17   Prusa · ABS](https://help.prusa3d.com/article/abs_2058)
+- [17   Prusa · ASA](https://help.prusa3d.com/article/asa_1809)
+- [24   PrusaSlicer · volumetric limits](https://help.prusa3d.com/article/max-volumetric-speed_127176)
 - [17, 41   NIOSH · Approaches to Safe 3D Printing, 2024–103](https://www.cdc.gov/niosh/docs/2024-103/pdfs/2024-103.pdf)
 - [41   Formlabs · material handling and safety resources](https://formlabs.com/safety/)
 - [17, 32   Prusa · flexible materials](https://help.prusa3d.com/article/flexible-materials_2057)
@@ -1474,3 +1480,11 @@ The 3D illustrations show idealized geometry with some exaggerated features. Pho
 - [30   Klipper · pressure advance](https://www.klipper3d.org/Pressure_Advance.html)
 - [12, 27   Klipper · resonance compensation](https://www.klipper3d.org/Resonance_Compensation.html)
 - [24, 29   Ellis’ Print Tuning Guide · maximum flow](https://ellis3dp.com/Print-Tuning-Guide/articles/determining_max_volumetric_flow_rate.html)
+- [14, 22   Orca · infill overlap and crossings](https://github.com/OrcaSlicer/OrcaSlicer/wiki/strength_settings_infill)
+- [25   Orca · support gaps](https://github.com/OrcaSlicer/OrcaSlicer/wiki/support_settings_advanced)
+- [31   Orca · flow ratio methods](https://github.com/OrcaSlicer/OrcaSlicer/wiki/flow_ratio_calib)
+- [33   Orca · hole and contour compensation](https://github.com/OrcaSlicer/OrcaSlicer/wiki/quality_settings_precision)
+- [33, 51   Orca · tolerance test](https://github.com/OrcaSlicer/OrcaSlicer/wiki/tolerance_calib)
+- [47   Orca · vertical fine artifacts](https://github.com/OrcaSlicer/OrcaSlicer/wiki/vfa_calib)
+- [49   Klipper · bed mesh profiles](https://www.klipper3d.org/Bed_Mesh.html)
+- [27   Klipper · rotation distance](https://www.klipper3d.org/Rotation_Distance.html)
