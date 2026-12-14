@@ -1,19 +1,38 @@
 # Layer by Layer
-**3D printing field guide · Edition 3**
+**A maker’s desk reference · Edition 4**
 
-[Match a failed print to 24 photos](ATLAS.md#photo-index) · [Find a slicer setting](ATLAS.md#slicer-dictionary) · [Design a part](ATLAS.md#engineering) · [Check a machine](ATLAS.md#machine-guides)
+[Find a task](WORKSHOP.md#p85) · [Match a failed print](ATLAS.md#photo-index) · [Browse A–Z](WORKSHOP.md#p128) · [Book research](BOOKS.md)
+
+[![Printed enclosure and circuit board](workshop/case.jpg)](WORKSHOP.md#p87)
+
+[128-page binder PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Desk index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Desk-index.pdf) · [Workshop supplement 85–128](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop.pdf) · [Search offline](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip)
+
+On iPhone, open the PDF in Safari and use Share → Save to Files. Tap the cover to open the task index. For local browser search, extract the offline ZIP and open index.html in a browser that runs local scripts.
+
+Print US Letter, duplex, flip on the long edge. Punch the wide margin. Move the 85–86 sheet just behind the cover sheet and leave page 128 at the back. For an existing edition 3 binder print the 22-sheet supplement only.
+
+| I want to… | Pages |
+|---|---|
+| [Fix a failed print](ATLAS.md#photo-index) | 3–15, 58–71 |
+| [Choose material and tune my printer](#page-16) | 16–32 |
+| [Translate slicer settings](ATLAS.md#slicer-dictionary) | 72–75 |
+| [Check stresses and fit](ATLAS.md#engineering) | 76–79 |
+| [Check a specific machine](ATLAS.md#machine-guides) | 80–83 |
+| [Design a part and save print time](WORKSHOP.md#p87) | 87–94 |
+| [Wire, program and diagnose](WORKSHOP.md#p95) | 95–106 |
+| [Use shop tools and materials](WORKSHOP.md#p107) | 107–116 |
+| [Try a master study](WORKSHOP.md#p117) | 117–124 |
+| [Build a desk beacon](WORKSHOP.md#p125) | 125–126 |
+
+[Project kit](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-kit.zip) · [Editable CAD, models and Arduino sketch](kit) · [Printable tests](tests) · [Fillable logs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf) · [Photo supplement 57–84](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Photo-Atlas.pdf)
+
+### Print troubleshooting
 
 [![Shifted layers](photos/110.jpg)](ATLAS.md#f07) | [![Stringing](photos/23.jpg)](ATLAS.md#f13) | [![Porous walls](photos/38.jpg)](ATLAS.md#f16)
 ---|---|---
 [Layer shift](ATLAS.md#f07) | [Stringing](ATLAS.md#f13) | [Under-extrusion](ATLAS.md#f16)
 
 Photos by Lithanium, Fredo Corleone and Tinkerman255 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Credits and original posts](ATLAS.md)
-
-[84-page binder PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Pages 57–84 only](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Photo-Atlas.pdf) · [Offline reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip) · [Fillable logs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf) · [Five printable tests](tests)
-
-On iPhone, open the PDF in Safari and choose Share → Save to Files. Open the photo index on pages 58–59 and tap a match. For offline search, extract the ZIP and open index.html in a browser.
-
-Print US Letter, double-sided, flipping on the long edge. The wider margin takes the holes. If you already own edition 2.1, append just the 14 new sheets.
 
 [Choose filament](#page-16) · [Compare infill](#page-22) · [Calibrate](#page-27) · [Check a fit](#page-51) · [Edition 2.1 editorial review](EDITORIAL-REVIEW.md)
 
