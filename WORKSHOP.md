@@ -1,10 +1,12 @@
-# Workshop • Edition 4
+# Workshop • Edition 5
 
 [Complete binder](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Workshop PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop.pdf) · [Project kit](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-kit.zip) · [Book research](BOOKS.md) · [A–Z](#p128)
 
 ## P85
 
-**What are you trying to do?**
+**What’s on your bench?**
+
+[Print the two-sided index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Desk-index.pdf) · [Cut out your own tabs and bookmarks](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Bench-cards.pdf)
 
 ### My print failed
 
@@ -93,19 +95,19 @@
 
 ### A case that opens twice
 
-A beautiful enclosure can fail the first time you change a cable. Begin with the plug in your hand. Its path through the wall will tell you where the board belongs.
+The plug on the bench fits beautifully. Will the fat one in the kitchen drawer fit too? Try both before you decide where the board belongs.
 
-![The posts carry the board. Leave room beside them for the tool that will put it there.](workshop/case.jpg)
+![Those posts need room for the board, the screw heads and the screwdriver coming in above them.](workshop/case.jpg)
 
-*The posts carry the board. Leave room beside them for the tool that will put it there.*
+*Those posts need room for the board, the screw heads and the screwdriver coming in above them.*
 
-**Draw three outlines**  Measure the board and locate hole centers from two adjacent edges. Add the tallest parts on both faces. Draw a third envelope around the connected plugs, the bend in each lead and the space for a fingertip on each latch.
+**Sketch three outlines**  Start with the board. Measure hole centers from two adjoining edges. Next, draw the tallest parts on both faces. Finally, sketch the plugs in place, the curve of each cable and a fingertip reaching in to press the latch.
 
-**Choose what locates**  Seat the board on flat shoulders. Give one feature the job of locating it and a second feature the job of stopping rotation. Leave clearance elsewhere. Four tight printed pegs can turn a small pitch error into a bent board.
+**Give the board a seat**  Let it rest on flat shoulders. Use one peg to set its position and a second in a slot to keep it from turning. Give the other holes some room. Four snug pegs can bow a board over a tiny error in spacing.
 
-**Print the inconvenient corner**  Cut the model down to the port, two posts and a strip of lid. Fit a real cable. Seat the board, close the lid, then remove the board in reverse. A captive nut that falls out halfway needs a pocket or a different assembly order.
+**Print the awkward corner**  Keep just the port, two posts and a strip of lid. Seat the board, plug in a cable and close the lid. Now take it all apart. If the captive nut makes a break for the floor, change its pocket or the order of assembly.
 
-> Keep the tallest component below the lid even when the board and posts are at their highest limits.
+> Check the space above the tallest part with both board and posts at their upper limits. Leave some breathing room.
 
 [Prusa • Design](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135) · [Protolabs • FDM](https://www.hubs.com/knowledge-base/how-design-parts-fdm-3d-printing/)
 
@@ -115,19 +117,19 @@ A beautiful enclosure can fail the first time you change a cable. Begin with the
 
 ### Measure something awkward
 
-The jaws of a caliper can touch an edge. They cannot touch the center of a hole. Give them two edges and let the arithmetic find the center.
+The hole centers are right there, plain as day, and there’s nowhere to put the calipers. You can get the pitch from two measurements at the edges.
 
 - **Outside span** · 42.20 mm
 - **Inside gap** · 35.80 mm
 - **Center pitch** · 39.00 mm
 
-**Work along one line**  For two circular holes, measure the farthest edges along the line joining their centers, then the nearest edges on that same line. Half the sum cancels the radii, even if the holes differ in size. Here (42.20 + 35.80) / 2 = 39.00 mm.
+**Take the long and short spans**  Imagine a line through both centers. Measure from far edge to far edge, then across the narrow gap on that same line. Average the two. The radii cancel even for unequal holes. Here (42.20 + 35.80) / 2 = 39.00 mm.
 
-**Know the contact**  Use the inside jaws for the wide span and the outside jaws on the web if accessible. Chamfers, flare and short jaws can move the contact. Alternatively seat two close-fitting pins, measure over both and subtract half the sum of their diameters.
+**Watch where the jaws touch**  Use the inside jaws for the wide span and the outside jaws on the web if they reach. Beware of bevels and flared rims. A handy dodge is to fit two snug pins, measure over both and subtract half the sum of their diameters.
 
-**Control the drawing**  Zero the clean jaws. Repeat from both faces with light pressure. If readings vary by 0.15 mm, a final display digit of 0.01 mm cannot rescue a 0.05 mm clearance. Print a two-hole strip before committing the whole plate.
+**See how well it repeats**  Clean and zero the jaws. Measure lightly from both faces. If readings wander by 0.15 mm, that last 0.01 mm on the display won’t settle a 0.05 mm fit. Print a two-hole strip before committing to the whole plate.
 
-> Mark the reference face and edge on the part. Record the spread alongside the nominal measurement.
+> Pencil a mark on the reference face and edge. Write down the spread as well as the dimension you chose.
 
 [Engineers Black Book](https://www.engineersblackbook.com/)
 
@@ -137,19 +139,19 @@ The jaws of a caliper can touch an edge. They cannot touch the center of a hole.
 
 ### Will these parts always slide?
 
-A perfect fit on Monday may be a jam by Friday. Design for the widest tongue meeting the narrowest groove, then check the opposite pair for rattle.
+Swap the drawers. Does the bottom one stick in the top opening? A good fit is lovely. A whole batch of drawers that fit anywhere is even better.
 
 - **Tongue** · 9.90 ± 0.10
 - **Groove** · 10.35 ± 0.15
 - **Total gap** · 0.20–0.70 mm
 
-**Find both extremes**  All dimensions are in mm. Minimum opening 10.20 minus maximum tongue 10.00 leaves 0.20 total. Maximum opening 10.50 minus minimum tongue 9.80 leaves 0.70. Only a centered tongue divides the gap equally between two sides.
+**Check the two extremes**  All dimensions are in mm. The narrowest groove and fattest tongue leave 10.20 − 10.00 = 0.20 total clearance. At the other extreme, 10.50 − 9.80 = 0.70. Only a centered tongue shares that gap equally between the two sides.
 
-**Put the allowance where it earns its keep**  A short locating land can guide a long drawer. Relieve the middle to escape bowed walls. Add a lead-in at the mouth. Keep the seam, brim scar and elephant’s foot away from the contact strip.
+**Choose where it rubs**  A short raised strip can guide a long drawer. Recess the middle so a slight bow clears. Bevel the entrance and keep the seam, brim scar and elephant’s foot away from the sliding faces.
 
-**Prove the envelope**  Print mating strips in the intended orientations at the center and edges of the bed. Label pairs before removal. Try every combination cold and again under service conditions. These example limits are a design requirement, not a printer accuracy claim.
+**Mix up the samples**  Print test strips in their working orientations at the center and edges of the bed. Mark each location before lifting them. Try every pairing cold and again in use. These example limits describe what the design needs. Measure what your printer delivers.
 
-> If the loose pair rattles while the tight pair binds, reduce variation or shorten contact before enlarging the groove.
+> If one pair rattles while another binds, shorten the contact or reduce the variation. A wider groove adds rattle.
 
 [Protolabs • FDM](https://www.hubs.com/knowledge-base/how-design-parts-fdm-3d-printing/)
 
@@ -159,19 +161,19 @@ A perfect fit on Monday may be a jam by Friday. Design for the widest tongue mee
 
 ### Build a drawing that can change
 
-A useful model answers a question. If the board grows six millimeters wider, which holes move and what must stay exactly where it was?
+The new board is six millimeters wider. Of course it is. Which holes should move with it, and which socket has to stay put?
 
 - **Board width** · 38 mm
 - **Side gap** · 0.5 mm each
 - **Wall** · 2.4 mm each
 
-**Name the independent dimensions**  For a centered tray, inside width = board + 2 × gap. Outside width adds two walls. Here the result is 43.8 mm. Change the board to 44 mm and expect 49.8 mm outside. Link the lid to the same expression.
+**Name the dimensions**  For a centered tray, inside width = board + 2 × gap. Add both walls and you get 43.8 mm outside. Drive the lid from that same expression. Now change the board to 44 mm. Both pieces should grow to 49.8 mm outside.
 
-**Preserve the interface**  Anchor the connector to a datum plane if the socket location is fixed by another product. Constrain the hole pattern from the board origin. Reference sketches and named planes where possible. A fillet edge can disappear after a rebuild.
+**Pin down what stays put**  If the case must plug into a fixed socket, locate the connector from a named reference plane. Lay out the holes from the board origin. Attach sketches to stable planes where you can. A rounded edge can vanish on the next rebuild.
 
-**Try to break it**  Change one parameter to its smallest and largest useful value. Section through each corner, inspect remaining wall around cutouts, then run an interference check. Export the mesh with explicit millimeter units and verify one known span in the slicer.
+**Give the model a stretch**  Take one dimension to each useful extreme. Slice a view through the corners, check the wall left around each port and run an interference check. Export the mesh in millimeters. Measure a familiar span in the slicer before you hit Print.
 
-> Save the editable model, the exact exported revision and a photo of its fit together. A mesh forgets your design decisions.
+> Keep the CAD file, matching export and a photo of the fit together. A mesh forgets why the holes are there.
 
 [MIT • Fabrication](https://fab.cba.mit.edu/classes/863.23/) · [Prusa • Design](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135)
 
@@ -181,19 +183,19 @@ A useful model answers a question. If the board grows six millimeters wider, whi
 
 ### Spend time where light lands
 
-Hold the part where it will live. A shallow dome catches every layer line under a desk lamp. A vertical label might gain almost nothing from twice as many layers.
+Take the part to the desk where it’ll sit. Under the lamp, every step on that shallow dome may show. Would twice as many layers do anything for the upright lettering?
 
-![Follow the paths under the roof. Changing height also changes the thickness of a fixed layer count.](workshop/skin.jpg)
+![Look under the roof. The same number of layers makes a thinner skin when you reduce layer height.](workshop/skin.jpg)
 
-*Follow the paths under the roof. Changing height also changes the thickness of a fixed layer count.*
+*Look under the roof. The same number of layers makes a thinner skin when you reduce layer height.*
 
-**Choose the surface**  For a shallow slope, try adaptive layers near the curve. For small lettering, inspect actual wall paths, line width and missing strokes. For a tall flat face, compare seam placement, vibration and speed changes before lowering layer height.
+**Follow the light**  Try adaptive layers on the curve. For tiny type, zoom in on the preview. Does every stroke get a path? Check line width. On a tall flat face, look for the seam, vibration and changes of speed before spending time on finer layers.
 
-**Hold thickness steady**  Six solid layers at 0.20 mm make 1.20 mm. At 0.15 mm, allow eight for the same roof. Check minimum shell thickness, variable layers and the first bridge over infill in preview. A thinner layer can leave a weaker roof if you keep the count.
+**Keep the roof intact**  Six solid layers at 0.20 mm give you 1.20 mm. Drop to 0.15 mm and you’ll need eight to match it. Check minimum shell thickness and variable heights. In preview, find the first strands that bridge the infill and see how far they reach.
 
-**Run a fair trial**  Cut a small sample containing the highlight, the label and a mating edge. Keep orientation and filament fixed. Photograph both in raking light. Check the mating edge with the same gauge and compare the sliced time for the full job.
+**Make two little proofs**  Crop a sample that keeps the curve, label and one mating edge. Print both settings with the same orientation and spool. Photograph them in low side light. Gauge the edge and compare the full job’s time estimates.
 
-> Choose the fastest sample that passes at the viewing distance and fits. Keep the evidence beside the preset.
+> Pick the quickest one that fits and looks good from the chair. Save the photo with the preset.
 
 [Prusa • Design](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135) · [Prusa • Flow limits](https://help.prusa3d.com/article/max-volumetric-speed_127176)
 
@@ -203,19 +205,19 @@ Hold the part where it will live. A shallow dome catches every layer line under 
 
 ### Why 250 mm/s never arrives
 
-A printer spends much of a small part getting up to speed and slowing down again. A high number in the speed box may describe a journey longer than the part.
+Watch the nozzle turn a tiny corner. By the time it gets going, it’s already time to brake. Even a target of 240 mm/s takes a surprising amount of room.
 
 - **Acceleration** · 3,000 mm/s²
 - **Target** · 240 mm/s
 - **Run needed** · 19.2 mm
 
-**Estimate the runway**  For constant acceleration from rest and equal braking to rest, total length = v²/a. Each ramp takes 9.6 mm here. On an 8 mm isolated straight the triangular peak is √(a × length), about 155 mm/s. A corner carried at speed changes both numbers.
+**Do the distance check**  Start and end at rest with equal, constant acceleration and braking. Total distance = v²/a. Here that’s 9.6 mm to speed up and another 9.6 mm to slow down. On an isolated 8 mm straight, peak speed is √(a × length), about 155 mm/s.
 
-**Find the active limit**  Compare speed, volumetric flow and layer time in preview. Long fast lines that plateau at one flow rate point to melt capacity. Short islands may wait for cooling. Preview can omit firmware motion limits, so time a representative group of layers.
+**Find the hold-up**  Compare speed, volumetric flow and layer time in preview. A steady flow ceiling on long runs points to melt capacity. Tiny islands may need cooling time. Time a few typical layers at the printer too. Firmware limits can be invisible in preview.
 
-**Change the right thing**  For tiny repeated features, simplify invisible detail or soften abrupt turns within tolerance. For long walls, test the material flow limit. For ringing, inspect motion and tune with the machine guide. Stay within its acceleration limits.
+**Choose your experiment**  On small repeats, simplify hidden detail or round sharp turns where the fit allows. On long walls, test the filament’s flow limit. If you see echoes, inspect the motion system and follow the printer’s tuning guide.
 
-> The estimate ignores look-ahead, smoothing and axis limits. Use it to explain a bottleneck, never to override a machine limit.
+> Corner speed, look-ahead, smoothing and axis limits change the result. Stay within the machine’s acceleration limits.
 
 [Klipper • Resonance](https://www.klipper3d.org/Resonance_Compensation.html) · [Prusa • Flow limits](https://help.prusa3d.com/article/max-volumetric-speed_127176)
 
@@ -225,19 +227,19 @@ A printer spends much of a small part getting up to speed and slowing down again
 
 ### Buy minutes with a wider line
 
-A wider bead can replace a whole trip around the part. It can also empty the hot end’s supply of molten plastic before the corner arrives.
+Skipping a lap around a big box sounds like an easy win. There’s a catch. Can the hot end keep up with the wider bead?
 
 - **Narrow path** · 0.45 × 0.20
 - **Wide path** · 0.60 × 0.25
 - **Tested cap** · 12 mm³/s
 
-**Calculate a first bound**  Estimate flow in mm³/s as width × layer height × speed. With the illustrative cap above, the narrow path permits about 133 mm/s and the wide one about 80. Rounded bead models differ. Check the actual flow preview and use a validated nozzle profile.
+**Ask how fast it can melt**  Estimate flow in mm³/s as width × layer height × speed. With the example cap above, that buys about 133 mm/s on the narrow path and 80 on the wide one. Rounded bead models differ. Check flow preview with a proven profile for your nozzle.
 
-**Count the trips**  A straight 1.8 mm wall could take four 0.45 mm lines or three 0.60 mm lines. Count what the slicer actually emits, including gap fill. At the same flow ceiling, melting the same volume costs roughly the same extrusion time.
+**Count the laps**  A straight 1.8 mm wall might take four 0.45 mm lines or three 0.60 mm lines. Count the paths in preview, including any gap fill. If both jobs run at the melt limit, the same volume takes about the same time to extrude.
 
-**Protect the features**  Keep enough roof thickness, vertical detail and small-hole resolution. Compare path count around a boss and a narrow web. Test the widest fast section for matte streaks and weak bonding before accepting the time saving.
+**Inspect the fiddly bits**  Check roof thickness, fine vertical detail and small holes. Count the lines around a screw boss and in a narrow rib. Print the widest fast section and look for dull streaks. Check that the layers still hold together.
 
-> Try a wider path when turns and travel dominate. When melt rate dominates, look for material you can remove safely.
+> Wider lines help when turns and travel eat the time. At the flow limit, ask where you can safely use less plastic.
 
 [Prusa • Flow limits](https://help.prusa3d.com/article/max-volumetric-speed_127176) · [Protolabs • FDM](https://www.hubs.com/knowledge-base/how-design-parts-fdm-3d-printing/)
 
@@ -247,19 +249,19 @@ A wider bead can replace a whole trip around the part. It can also empty the hot
 
 ### Pick the winning profile
 
-The quickest print in this example loses. It makes the slot too small. Decide what counts as success while all the candidates still look equally promising.
+The 43-minute part looks terrific. Then you try to slide the tab in. It won’t go. Write down what a keeper has to do before you fall for the time estimate.
 
 - **A • 64 min** · 10.06 mm
 - **B • 49 min** · 10.01 mm
 - **C • 43 min** · 9.86 mm
 
-**Set a gate**  Imagine a slot that must accept a 9.95 mm gauge and reject a 10.15 mm gauge. Require a clean roof and no visible echo at arm’s length. All three illustrative samples pass the appearance check. Only A and B pass the slot test.
+**Pick a test you can repeat**  Our slot has to take a 9.95 mm gauge and refuse a 10.15 mm one. We also want a clean roof and no visible echoes at arm’s length. All three examples look good. Only A and B pass both gauge checks.
 
-**Run a short tournament**  Keep A as a control. For B, speed up hidden paths while holding outer walls fixed. For C, start from B and raise outer speed. Repeat the finalists with the same dry spool and bed locations swapped. Record actual elapsed time and grams.
+**Change one speed at a time**  Leave A alone. For B, speed up the hidden paths and keep the outer walls as they were. For C, take B and speed up the outer walls too. Repeat A and B with the same dry spool. Swap bed positions and record actual time and grams.
 
-**Price a failure**  B saves 15 minutes, about 23% of A’s time. For a batch, divide total elapsed machine time including scrapped jobs by accepted pieces. Check a cold start and a fully warmed plate before adopting the new profile.
+**Count the keepers**  B saves 15 minutes, about 23% of A’s time. Across a batch, divide all machine time, scraps included, by the number of good parts. Try a cold start and a thoroughly warm plate before you adopt B.
 
-> Archive a photo, the acceptance gauges and the project file. Date the result and name the machine, nozzle and material.
+> Save a photo and the project file. Label the gauges. Date the result and jot down the printer, nozzle and spool.
 
 [Prusa • Flow limits](https://help.prusa3d.com/article/max-volumetric-speed_127176) · [Klipper • Resonance](https://www.klipper3d.org/Resonance_Compensation.html)
 
@@ -269,19 +271,19 @@ The quickest print in this example loses. It makes the slot too small. Decide wh
 
 ### Light one LED on purpose
 
-A circuit is a round trip. Put a finger on the positive terminal, follow every part in turn, and arrive back at the negative terminal. A gap anywhere gives the same result. Darkness.
+Before you strip a wire, trace the drawing with a fingertip. Start at pack positive, close the switch on paper and see if you can get all the way back to negative.
 
-![Read left to right on top. The bar at the LED symbol marks its cathode, toward the return.](workshop/loop.png)
+![Follow the top wire to the right. The bar on the LED symbol marks the cathode, toward negative.](workshop/loop.png)
 
-*Read left to right on top. The bar at the LED symbol marks its cathode, toward the return.*
+*Follow the top wire to the right. The bar on the LED symbol marks the cathode, toward negative.*
 
-**Choose the parts**  Use a switched three-cell alkaline AA holder, a red indicator LED rated for at least 10 mA continuous and a 470 Ω, ¼ W resistor. Assume 4.5 V from the pack and 2.0 V forward drop. Current ≈ (4.5 − 2.0) / 470 = 5.3 mA.
+**Pick a red LED**  Use one rated for at least 10 mA continuous, a switched holder for three alkaline AAs and a 470 Ω, ¼ W resistor. With 4.5 V at the pack and 2.0 V across the LED, expect about (4.5 − 2.0) / 470 = 5.3 mA.
 
-**Check the high end**  At an assumed fresh 4.95 V and a low 1.8 V LED drop, even a 5% low resistor gives about 7.1 mA. Its dissipation is about 0.022 W. Verify these bounds against your parts. Give each parallel LED branch its own resistor.
+**Allow for fresh cells**  Try 4.95 V at the pack, a low LED drop of 1.8 V and a resistor 5% below nominal. That gives about 7.1 mA and 0.022 W in the resistor. Check those limits for your parts. Each parallel LED branch needs its own resistor.
 
-**Build the loop**  Remove cells while wiring. Connect switched positive to the resistor, then to the anode. Connect cathode to pack negative. Check the part drawing for polarity, especially after trimming leads. Insulate bare joints before fitting cells.
+**Make the round trip**  Take the cells out. Wire switched positive through the resistor to the LED anode. Return the cathode to pack negative. Check polarity on the part drawing before clipping the leads. Insulate the joints, then fit the cells.
 
-> If it stays dark, measure across the resistor. Nearly zero drop means little current flows. Follow the voltage around the loop.
+> Still dark? Measure across the resistor. Almost no voltage there means almost no current. Trace the loop with the meter.
 
 [Adafruit • LEDs](https://learn.adafruit.com/all-about-leds/forward-voltage-and-kvl) · [Adafruit • Meters](https://learn.adafruit.com/multimeters/overview)
 
@@ -291,19 +293,19 @@ A circuit is a round trip. Put a finger on the positive terminal, follow every p
 
 ### Use the meter without guessing
 
-Voltage asks how far apart two points are electrically. Resistance asks what connects them. Mixing those questions is how a good meter gives a very convincing wrong answer.
+Does this wire go where you think it goes? Is there voltage when it gets there? Same meter, same probes, two different jobs. Start with the circuit switched off.
 
 - **Black lead** · COM
 - **Red lead** · V / Ω
 - **Live check** · DC volts
 
-**Start disconnected**  For these isolated low-voltage circuits, remove power and discharge capacitors before resistance or continuity tests. Touch the probes together to learn lead resistance and beep behavior. A beep means below a threshold. It cannot certify a joint under load.
+**Start with the beep**  On these isolated low-voltage builds, remove power and discharge capacitors before continuity or resistance tests. Touch the tips together to hear the beep and check lead resistance. It beeps below a set resistance. A joint can still fail under load.
 
-**Measure in parallel**  Use DC volts with a range above the expected supply. Clip black to pack negative and probe the switched rail. Repeat while the LED is on. To measure across the resistor, place a probe at each end. Keep tips from bridging adjacent pads.
+**Check voltage in parallel**  Select DC volts and a range above the expected supply. Clip black to pack negative and touch red to switched positive. Repeat with the LED lit. To read the resistor’s drop, put a tip at each end. Mind the pad next door.
 
-**Infer current**  A 2.35 V drop across 470 Ω gives 0.005 A, or 5 mA. This avoids opening the circuit. Direct current measurement requires a correctly fused current input in series. A meter in current mode across a supply can short it.
+**Get current from the drop**  Across 470 Ω, a 2.35 V drop means 0.005 A, or 5 mA. You can leave the circuit intact. For a direct reading, use a correctly fused current input in series. Across a supply, current mode can cause a short.
 
-> Before putting the meter away, return red to V/Ω. A future voltage check should start in the right socket.
+> Put the red lead back in V/Ω before you put the meter away. Odds are you’ll reach for volts first tomorrow.
 
 [Adafruit • Meters](https://learn.adafruit.com/multimeters/overview) · [Adafruit • LEDs](https://learn.adafruit.com/all-about-leds/forward-voltage-and-kvl)
 
@@ -313,19 +315,19 @@ Voltage asks how far apart two points are electrically. Resistance asks what con
 
 ### Read a breadboard from below
 
-The plastic grid hides little strips of spring metal. Once you can picture those strips, a breadboard becomes a drawing of your circuit that you can rearrange.
+There’s a neat trick hiding under all those holes. Each little strip of spring metal grips several leads and connects them. Find the strips and the drawing gets easier.
 
-![One possible layout, viewed from above. Colored backgrounds show connected groups. Check your actual board.](workshop/bread.png)
+![This is a top view. Each shaded strip links its holes underneath. Check how yours is wired.](workshop/bread.png)
 
-*One possible layout, viewed from above. Colored backgrounds show connected groups. Check your actual board.*
+*This is a top view. Each shaded strip links its holes underneath. Check how yours is wired.*
 
-**Map it cold**  With power removed, test A10 to E10, E10 to F10 and row 10 to row 11. On a common board the first pair connects and the others stay open. Some long supply rails break halfway along the board. Verify both ends.
+**Map the hidden strips**  Power off, check A10 to E10, E10 to F10 and A10 to A11. On a common board only the first pair connects. Check each long power rail from end to end. Some have a gap right in the middle.
 
-**Build three nodes**  Place switched positive at A10 and bridge E10 to E14 with 470 Ω. Put the LED anode at B14 and cathode at B17. Connect D17 to negative. Each lead in a shared group meets electrically, even when the holes are far apart.
+**Make three connections**  Run switched positive to A10. Put the 470 Ω resistor from E10 to E14. Fit the LED anode at B14 and cathode at B17. Take D17 to negative. Notice how each pair of leads shares a strip even with empty holes between.
 
-**Check the drawing**  Trace the three groups against page 95. Plugging both resistor leads into a single strip bypasses it. Keep stranded ends in compatible pins and heavy loads off the board. Power up only after checking the return and resistor path.
+**Trace the loop**  Compare the three strips with page 95. Both resistor legs in one strip would bypass the resistor. Check the resistor and return paths before powering up. Fit stranded wire with suitable pins and keep heavy loads off the board.
 
-> Before moving a working prototype, photograph it straight down and label the three nodes on the photo.
+> Take a photo straight down and mark the three connections. Then you can put the loose jumper back where it belongs.
 
 [Adafruit • Breadboard](https://learn.adafruit.com/breadboards-for-beginners/breadboards) · [Adafruit • Meters](https://learn.adafruit.com/multimeters/overview)
 
@@ -335,19 +337,19 @@ The plastic grid hides little strips of spring metal. Once you can picture those
 
 ### Budget the supply and the return
 
-If a controller restarts when the lights come on, first consider what the two loads share. A long cable can spend part of the voltage before it reaches the board.
+Does the controller restart just as the lights come on? Before you open the code, follow the cable the two share. Measure what arrives at the far end.
 
 - **Controller** · 0.08 A
 - **12 pixels × 60 mA** · 0.72 A
 - **Total at 5 V** · 0.80 A / 4 W
 
-**Add simultaneous peaks**  This example budgets 60 mA per older RGB NeoPixel at full white. Models vary. Use the actual data and include startup peaks. A regulated 5 V, 1.5 A supply gives room here if every connector and conductor can support the load and protection is suitable.
+**What runs at the same time?**  Here we’ve allowed 60 mA per older RGB NeoPixel at full white. Check the figures for your model and include startup peaks. A regulated 5 V, 1.5 A supply gives you some room for startup here, provided the wiring, connectors and protection all suit the load.
 
-**Count both conductors**  A 0.40 Ω loop including plugs loses 0.32 V at 0.80 A. The load sees about 4.68 V from a 5.00 V source. Cable heat is I²R, about 0.26 W. A poor contact can concentrate that loss in one tiny spot.
+**Count the trip back**  At 0.80 A a 0.40 Ω loop, plugs included, drops 0.32 V. That leaves 4.68 V at the load from a 5.00 V source. Heat loss is I²R, about 0.26 W. A poor contact can put much of that heat in one tiny spot.
 
-**Measure under stress**  Use a rated distribution point. Avoid routing LED load through a controller pin. Measure at the source and at the last pixel under full demand. Shorten the run or use a larger conductor if the drop violates the load specification.
+**Try full brightness**  Feed the lights from a rated distribution point. Keep their load off the controller pin. Measure at the source and last pixel at full demand. If voltage falls below spec, shorten the run or use thicker conductors.
 
-> Check wire ampacity, protection and voltage drop separately. Small controller boards and thin jumper leads are poor power distributors.
+> Check wire current rating, circuit protection and voltage drop separately. Keep heavy loads off thin jumper wires.
 
 [Adafruit • Pixels](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels) · [Adafruit • Wiring](https://learn.adafruit.com/wires-and-connections)
 
@@ -357,19 +359,19 @@ If a controller restarts when the lights come on, first consider what the two lo
 
 ### Make a harness you can repair
 
-A cable has three jobs. Carry current, put each signal on the right pin and survive the next time somebody opens the lid. The third job usually needs the most room.
+A neatly laced harness can look magnificent with the lid off. Try opening the lid with everything plugged in. That’s when you find out where you needed another inch.
 
 - **Fixed run** · Solid or stranded
 - **Moving lid** · Flex-rated cable
 - **Service joint** · Keyed pair
 
-**Specify the pair**  Choose a connector family by circuits, pitch, current rating under load, mating cycles and latch access. Match the actual housing, terminal, insulation diameter, wire gauge and specified die. A brand name alone does not identify a mating pair.
+**Find an actual pair**  Match pin count, spacing, current rating, mating cycles and room for a finger on the latch. Check the housing, terminal, wire gauge, insulation diameter and crimp die as a set. One maker can sell dozens of incompatible plugs.
 
-**Crimp a trial**  Use the terminal drawing for strip length. Where separate wings are provided, the conductor wings capture strands and the rear wings support insulation. Check cut strands, exposed copper, latch engagement and pull retention against the supplier’s criteria.
+**Spend one terminal on practice**  Strip to the terminal drawing. On a two-wing crimp, the front wings grip the strands and the rear pair support the insulation. Check for nicked strands and stray copper. Verify latch engagement and pull strength to the supplier’s spec.
 
-**Route for movement**  Anchor the jacket before the joint. Leave a smooth loop at the hinge and keep it out of screw paths. Label both ends by pin number, viewed from the mating face. Verify each end to end and check adjacent pins for unintended continuity.
+**Give the hinge some slack**  Anchor the jacket before the joint. Leave a gentle loop clear of screw paths. Label both ends by pin number looking into the mating face. Test each wire end to end and check for unwanted connections to its neighbors.
 
-> Open the lid fully ten times with power removed. Watch the smallest bend. A flex point at the solder joint calls for another anchor.
+> With power off, open the lid fully ten times. Watch the tightest bend. If it’s at a solder joint, add an anchor.
 
 [Adafruit • Wiring](https://learn.adafruit.com/wires-and-connections)
 
@@ -379,19 +381,19 @@ A cable has three jobs. Carry current, put each signal on the right pin and surv
 
 ### Judge a solder joint
 
-A bright little ball on the lead can sit above a completely dry pad. Look at the edges of the joint. They tell you where the solder actually went.
+A bright bead can sit on the lead with a sliver of daylight under it. Look where the solder meets the pad. That’s the interesting bit.
 
-![Section sketches. Follow the metal from lead to pad. Finish varies with alloy and cooling.](workshop/joint.png)
+![In section, trace the solder from lead to pad. Alloy and cooling affect the sheen.](workshop/joint.png)
 
-*Section sketches. Follow the metal from lead to pad. Finish varies with alloy and cooling.*
+*In section, trace the solder from lead to pad. Alloy and cooling affect the sheen.*
 
-**Set up the work**  Disconnect all sources. Hold the board in a fixture, use local fume extraction and eye protection. Choose electronics flux, a clean tinned tip that touches both parts and the temperature recommended for the alloy and board.
+**Free up both hands**  Disconnect all power. Clamp the board, use local fume extraction and wear eye protection. Pick electronics flux and a clean, tinned tip wide enough to touch lead and pad. Use the recommended heat for board and alloy.
 
-**Watch the boundary**  Heat the lead and land together. Feed solder to the heated surfaces until it wets both. Remove the feed, then the iron. Keep the joint still as it solidifies. A gentle fillet is useful evidence. Lead-free solder can be matte.
+**Watch the solder spread**  Heat lead and pad together. Feed solder to the hot surfaces and watch it flow onto both. Withdraw the solder, then the iron. Hold still until the joint sets. Look for a smooth curve into the pad. Lead-free joints can look dull.
 
-**Repair with a limit**  Inspect under magnification. Flux and reheat a poorly wetted boundary. Remove bridges with suitable wick, lifting iron and braid together. If the pad moves, stop and inspect the trace. Check continuity and isolation before reconnecting power.
+**Know when to stop**  Use a loupe. If the solder missed an edge, add flux and reheat. Wick up bridges with suitable braid and lift braid and iron together. If a pad shifts, stop and inspect its trace. Verify continuity and isolation before restoring power.
 
-> Support the wire separately. Solder wicking into strands creates a stiff section that can break at the first flexible millimeter.
+> Anchor the wire. Solder creeps up between strands and stiffens them. The first bend beyond that stiff spot takes the strain.
 
 [Adafruit • Solder](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems)
 
@@ -401,19 +403,19 @@ A bright little ball on the lead can sit above a completely dry pad. Look at the
 
 ### Give a button a definite state
 
-An open switch tells a wire nothing. A pull-up gives the wire an answer while the switch is open. Pressing the button changes that answer by connecting it to ground.
+A button that counts presses while nobody’s in the room probably has a floating input. A pull-up resistor gives the open switch a steady HIGH between taps.
 
-![The input senses the junction. The resistor limits current when the switch closes.](workshop/button.png)
+![D2 reads the junction. The resistor limits current when the button closes the path to ground.](workshop/button.png)
 
-*The input senses the junction. The resistor limits current when the switch closes.*
+*D2 reads the junction. The resistor limits current when the button closes the path to ground.*
 
-**Wire the example**  On an Arduino Uno R3, configure D2 as INPUT_PULLUP. Put a normally open button between D2 and GND. The internal resistor supplies the pull-up. Test the switch pairs with power off. Two legs on the same side may already be joined.
+**Find the right legs**  Power off, check which legs of the button connect only when pressed. Two on the same side may already be joined. On an Arduino Uno R3, wire a normally open pair between D2 and GND. Set D2 to INPUT_PULLUP for the internal resistor.
 
-**Read the inversion**  Released reads HIGH, pressed reads LOW. With the board powered, check for roughly the logic rail when released and near 0 V pressed. For another board, verify its input thresholds, voltage tolerance and pull-up support first.
+**Expect LOW when pressed**  Power up. Released, D2 should read HIGH, close to the logic supply. Pressed, it should read LOW, near 0 V. On another board check thresholds, safe input voltage and pull-up support before wiring it this way.
 
-**Count one press**  Log raw changes with timestamps. When the sample changes, restart a timer. Accept a new stable state after an initial trial of 20 ms unchanged. Count only the transition into LOW. Tune this interval to the switch and the shortest intended tap.
+**Catch the bounce**  Log raw changes with their times. Restart a timer at each change. Try accepting a state once it holds steady for 20 ms. Count only the change into LOW. Adjust the wait to suit this switch and the shortest tap you care about.
 
-> Try twenty taps and a long hold. Expect twenty separate events plus one for the hold. A second event on release is a logic clue.
+> Try twenty taps and one long hold. Expect twenty counts plus one. If you get another on release, check which changes you count.
 
 [Adafruit • Inputs](https://learn.adafruit.com/adafruit-arduino-lesson-6-digital-inputs/arduino-code) · [Arduino • Debounce](https://raw.githubusercontent.com/arduino/arduino-examples/main/examples/02.Digital/Debounce/Debounce.ino)
 
@@ -423,19 +425,19 @@ An open switch tells a wire nothing. A pull-up gives the wire an answer while th
 
 ### Find a missing I²C sensor
 
-Two wires can carry a conversation among several devices. They also let one unhappy board silence every other participant.
+One sensor works. Add its twin and both go quiet. Give each board a turn on its own before you try the pair again.
 
 - **Supply** · VCC + GND
 - **Data** · SDA
 - **Clock** · SCL
 
-**Check levels before connecting**  Read both boards’ data sheets. A regulator on the breakout may protect its power input while signal pins remain 3.3 V only. Check where pull-ups connect. Use a compatible bidirectional level shifter for different logic domains when needed.
+**Check both voltages**  A breakout board may accept a higher supply through a regulator while its signal pins still tolerate only 3.3 V. Read both data sheets. Trace the pull-ups to their supply. If the logic levels differ, use a suitable bidirectional level shifter.
 
-**Start with one device**  Power down to wire. Use short leads, common ground and the board’s designated bus pins. Start at a mutually supported speed. Scan for the documented seven-bit address. Check address straps before adding a second identical board.
+**Try one board at a time**  Power off to wire. Use short leads, common ground and the marked bus pins. Pick a speed both ends support. Scan for the documented seven-bit address. Check the address jumpers before fitting a second copy.
 
-**Read idle lines**  Both should normally idle high. A stuck low line suggests a short, an unpowered peripheral or a device holding the bus. Two 4.7 kΩ pull-ups in parallel give 2.35 kΩ. Check sink current and rise time against device limits before adding more.
+**Measure the quiet lines**  Both lines should idle high. A low one may mean a short, an unpowered board or a device holding the bus. Two 4.7 kΩ pull-ups in parallel give 2.35 kΩ. Check sink current and rise time against the device limits before adding more.
 
-> A scan proves an acknowledgement. Read a known identity register or vary a real stimulus to prove that the data makes sense.
+> An address on screen means something answered. Read the device ID or put a warm finger near a temperature sensor and watch the numbers.
 
 [Adafruit • I²C](https://learn.adafruit.com/working-with-i2c-devices/pull-up-resistors)
 
@@ -445,19 +447,19 @@ Two wires can carry a conversation among several devices. They also let one unha
 
 ### Switch a small DC motor
 
-A motor looks almost like a short circuit when it first starts. When it stops, its winding tries to keep current moving. Design for both ends of the journey.
+Two brief moments decide a lot about a motor circuit. At startup the winding can draw a hefty current. At switch-off that current still needs somewhere to go.
 
-![One direction, brushed DC only. The diode’s cathode goes to motor positive. Q is a logic-level N-channel MOSFET.](workshop/motor.png)
+![One direction, brushed DC only. Diode cathode to motor positive. Q is a logic-level N-channel MOSFET.](workshop/motor.png)
 
-*One direction, brushed DC only. The diode’s cathode goes to motor positive. Q is a logic-level N-channel MOSFET.*
+*One direction, brushed DC only. Diode cathode to motor positive. Q is a logic-level N-channel MOSFET.*
 
-**Size from stall**  Use the motor’s documented stall current at the chosen voltage. Select a protected supply and a driver rated for startup, running current and thermal conditions. For reversal use a suitable H-bridge with its specified recirculation path.
+**Allow for a stuck shaft**  Find stall current at your voltage in the motor data. Choose a protected supply and a driver that can handle startup, steady current and heat. To reverse, use a suitable H-bridge with the winding current path its maker specifies.
 
-**Follow the return**  Motor positive goes to the rated rail. Motor negative goes to drain. Source goes to ground shared with the controller. Place a suitable flyback diode across the motor, anode at drain. Keep the switching loop short and follow driver bypass guidance.
+**Trace the loop**  Wire motor positive to its rated supply and negative to drain. Tie source to ground shared with the controller. Fit a suitable flyback diode across the motor, anode at drain. Keep this loop short. Follow the driver’s bypass guidance.
 
-**Check the gate**  Choose low on-resistance specified at the actual logic voltage. Threshold voltage only marks the start of conduction. Use a gate resistor suited to the controller and switching rate, plus a gate-to-ground pull-down for reset. A protected module simplifies this.
+**Read the fine print**  Threshold only tells you when conduction starts. Find the on-resistance specified at your actual gate voltage. Match the gate resistor to the controller and switching rate. Add a gate pull-down to ground for reset. A protected module saves some work.
 
-> Test unloaded with the motor secured and a current limit. Confirm it stays off during reset. Never drive the winding from a GPIO pin.
+> Secure the motor. Test unloaded with a current limit. It should stay off at reset. Never run a winding from a GPIO pin.
 
 [Adafruit • Motor](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/transistors)
 
@@ -467,19 +469,19 @@ A motor looks almost like a short circuit when it first starts. When it stops, i
 
 ### Keep the controls responsive
 
-Blinking once a second is easy. Detecting a short press during the dark half of the blink is the useful trick. Give each job a chance to run every pass.
+A blinking light is easy. Catching a quick tap while the light is off is the fun part. Let the button and the light each have a turn on every trip through the loop.
 
 - **Read** · Sample D2
 - **Decide** · Accept an edge
 - **Write** · Update LED
 
-**Keep time by subtraction**  For the Uno example, store millis() and the previous timestamp as unsigned long. Test now − then ≥ interval using unsigned arithmetic. This handles one counter rollover for short intervals checked regularly. Avoid waiting inside a delay loop.
+**Look at the clock and keep going**  On the Uno, store millis() and the previous time as unsigned long. Test now − then ≥ interval using unsigned arithmetic. For short intervals checked regularly, this works across one counter rollover. Skip the delay loop.
 
-**Separate fact from action**  Keep a raw sample, its last change time and an accepted state. A stable press toggles the requested mode. An independent timer updates the built-in LED every 500 ms while enabled. A half-second toggle gives a one-second cycle.
+**Remember the last press**  Save the raw button reading, when it changed and the last accepted state. A stable press toggles blink mode. While it’s on, a separate timer flips the built-in LED every 500 ms. One full blink takes a second.
 
-**Make faults visible**  Test input alone first, then light output alone. Log only state changes. If logging changes the behavior, check for blocked writes or timing pressure. Define startup behavior explicitly, including a button held through reset.
+**Listen for trouble**  Try the button alone, then the LED alone. Log changes only. If adding a print statement changes the result, check for blocked writes or tight timing. Decide what a held button should do at startup.
 
-> The companion button sketch starts dark. Hold during boot, release, then tap once. Verify a second tap immediately cancels the blink.
+> Hold the button through reset. The companion sketch should start with the LED off. Release, tap to blink, tap again to stop.
 
 [Arduino • Timing](https://raw.githubusercontent.com/arduino/arduino-examples/main/examples/02.Digital/BlinkWithoutDelay/BlinkWithoutDelay.ino) · [Arduino • Debounce](https://raw.githubusercontent.com/arduino/arduino-examples/main/examples/02.Digital/Debounce/Debounce.ino) · [Making Embedded Systems](https://www.oreilly.com/library/view/making-embedded-systems/9781098151539/)
 
@@ -491,19 +493,19 @@ Blinking once a second is easy. Detecting a short press during the dark half of 
 
 ### From prototype to circuit board
 
-Print the board on paper before spending money on copper. A connector shown from the wrong side can pass every electrical check.
+A connector can pass every electrical check and still face the wall. Lay it on a paper copy of the board and try plugging in the cable before you order copper.
 
-![Illustrative board study. Check pin one, connector access and the copper around mounting hardware on your own layout.](workshop/pcb.jpg)
+![A board study. Find pin one, room for the plug and the copper a washer might touch.](workshop/pcb.jpg)
 
-*Illustrative board study. Check pin one, connector access and the copper around mounting hardware on your own layout.*
+*A board study. Find pin one, room for the plug and the copper a washer might touch.*
 
-**Draw the contract**  Name nets by purpose. Add connector pin numbers, power flags where appropriate, values and test points. Check symbol pin numbers against the data sheet and footprint. Run electrical rules checks and resolve each unexplained warning.
+**Give each wire a name**  In the schematic, name connections by job. Add pin numbers, values, test points and power flags as needed. Compare symbol pins with the data sheet and footprint. Run electrical rules checks and account for every warning.
 
-**Fit the real parts**  Choose the footprint from the manufacturer’s mechanical drawing. Print at 100%, verify scale with a ruler and place parts on it. Include screw heads, washers, tool access and cable exit. Check both faces against the enclosure.
+**Lay out real parts**  Match the footprint to the maker’s dimensioned drawing. Print at 100%, check scale with a ruler and set the parts on the paper. Add screws and washers. Can the driver reach? Try the cable. Check both faces in the case.
 
-**Route and release**  Place bypass components close to the pins they serve. Keep fast current loops short with a continuous return path. Set the fabricator’s widths, hole and clearance limits. Run design rules checks, refill zones and inspect exported copper, mask, outline and drills in a viewer.
+**Check what the shop will see**  Put bypass parts close to their pins. Keep fast loops short with a continuous return. Apply the shop’s trace, hole and clearance limits. Refill copper zones and run design rules checks. Open the exported copper, mask, outline and drills in a viewer.
 
-> Archive the board revision, schematic, parts list, fabrication package and one photo of the first working assembly.
+> Keep the board revision, schematic, parts list, shop files and a photo of the first one that works.
 
 [KiCad • First board](https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html)
 
@@ -513,19 +515,19 @@ Print the board on paper before spending money on copper. A connector shown from
 
 ### It worked until I closed the lid
 
-There is a clue in that sentence. The last successful test and the first failed one differ by a movement, a screw and perhaps a cable pressed against the reset button.
+Leave the lid half open for a moment. Does it still work? A lid can tug a wire, pinch a loop or press a perfectly good reset button. You’ve just narrowed the search.
 
 - **Dead** · Supply first
 - **Resets** · Load step
 - **Intermittent** · Movement
 
-**Divide the path**  For a dark indicator, measure pack voltage, switched positive, then drop across the series resistor. Good input and no drop suggest an open loop or reverse LED. Nearly the entire supply across the resistor suggests a bypassed or shorted LED.
+**Follow a dark LED**  Measure pack voltage, switched positive and the drop across the series resistor. Good supply but no drop? Look for an open loop or a reversed LED. Nearly full supply across the resistor? Look for a short across the LED.
 
-**Catch a restart**  Compare rail voltage at the controller with the high-current load disabled and enabled. A handheld meter may miss short dips. Use a minimum capture function or appropriate isolated low-voltage instrumentation. Check reset cause logs if available.
+**Catch a reset**  Compare the controller rail with the heavy load off and on. A handheld meter can miss a brief dip. Try its minimum capture setting or suitable isolated low-voltage test gear. Check the reset log if the controller keeps one.
 
-**Recreate the movement**  Remove power. Close the lid in small steps while checking suspected wires for continuity and unintended contact. Look for a screw touching copper, a taut connector and a pinched loop. Substitute one known-good cable before changing code.
+**Close it a little at a time**  Power off, check suspect leads for breaks and unwanted contact as you move the lid. Look for a screw touching copper, a lead tugging on its connector or a wire caught at the rim. Swap in a cable you trust before you edit the code.
 
-> Write down the failing condition, change one thing and rerun that exact condition. Open, close and retest before declaring victory.
+> Note the exact angle where it quit. Change one thing and try that angle again. Then fit every screw and give it one more go.
 
 [Adafruit • Meters](https://learn.adafruit.com/multimeters/overview) · [Adafruit • Solder](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems)
 
@@ -535,19 +537,19 @@ There is a clue in that sentence. The last successful test and the first failed 
 
 ### Choose the process by the edge
 
-Look at the part from the end. If you see the same outline all the way through, a sheet and a cut path might save an afternoon of printing.
+Sight down the end of the part. Same outline all the way through? A sheet of stock and one cut path might buy you back Saturday afternoon.
 
 - **Flat panel** · Cut sheet
 - **Deep recess** · Mill or laminate
 - **Curved duct** · Print in sections
 
-**Find the expensive feature**  A broad flat back, four precise holes and one sculpted grip suggest a hybrid. Cut the panel from stable sheet, buy the fasteners and print just the grip. A replaceable grip lets you try three hand sizes without remaking the panel.
+**Give the printer the fun bit**  Say you need a flat back, four accurate holes and a grip that fits your palm. Cut the back from stable sheet, buy the fasteners and print the grip. Now three people can try three grip sizes on the very same panel.
 
-**Choose the stock**  Plywood holds ordinary shop hardware well with suitable edge distance. Acrylic offers visibility but can crack under a countersunk head. Aluminum spreads heat and conducts electricity. Isolate circuitry and deburr cable passages. Verify stock grade for each process.
+**Pick the stock**  Plywood takes ordinary hardware well if you leave enough wood around the edges. Acrylic lets you see inside but can crack under a countersunk head. Aluminum carries heat and electricity. Isolate circuits, deburr cable holes and check the grade suits the process.
 
-**Compare finished time**  Count setup, stock preparation, supports, deburring, inserts, finish and assembly. A ten-minute cut that needs an hour of sanding loses to a clean twenty-minute cut. Price a second copy and a repair separately.
+**Time the whole job**  A ten-minute cut followed by an hour of sanding loses to a clean twenty-minute cut. Count setup, stock prep, supports, deburring, inserts, finish and assembly. What would a second copy cost? How about a repair?
 
-> Make the interface first. Two joined offcuts can settle a material decision that a polished rendering leaves wide open.
+> Join two offcuts the way you’ll join the real parts. You can tug on that little sample, which is more than you can do with a rendering.
 
 [MIT • Fabrication](https://fab.cba.mit.edu/classes/863.23/) · [Protolabs • CNC](https://www.hubs.com/knowledge-base/how-design-parts-cnc-machining/) · [Protolabs • FDM](https://www.hubs.com/knowledge-base/how-design-parts-fdm-3d-printing/)
 
@@ -557,19 +559,19 @@ Look at the part from the end. If you see the same outline all the way through, 
 
 ### Choose a fastening strategy
 
-A screw only has to go in once to feel successful. Try taking it out five times. The sixth assembly tells you whether the product can survive a repair.
+It’s easy to fall for a screw that goes in nicely the first time. Take the lid off five times. How does it feel going back on for the sixth?
 
-![Three stages of a mounting boss. The ring and head are simplified. Size the pocket from the actual insert drawing.](workshop/boss.jpg)
+![Three stages of a mounting boss. Ring and head simplified. Take pocket dimensions from the insert maker’s drawing.](workshop/boss.jpg)
 
-*Three stages of a mounting boss. The ring and head are simplified. Size the pocket from the actual insert drawing.*
+*Three stages of a mounting boss. Ring and head simplified. Take pocket dimensions from the insert maker’s drawing.*
 
-**Start with access**  If both sides are reachable, a through-bolt, washer and retained nut give replaceable threads. A captive pocket must resist turning while leaving an insertion route. For a removable cover with blind access, consider a threaded insert.
+**Can you reach the back?**  A through-bolt, washer and retained nut give you replaceable threads. Give a captive nut a way into its pocket and flats to keep it from spinning. If you can only reach the lid from outside, try a threaded insert.
 
-**Read the designation**  M3 × 0.5 means a nominal 3 mm major diameter and 0.5 mm pitch. The cover needs clearance. The receiving part may need a tap drill, a plastic screw pilot or an insert pocket. Those are three different holes.
+**Read the box**  M3 × 0.5 gives the nominal major diameter (3 mm) and pitch (0.5 mm). Give the cover a clearance hole. Underneath, a tap drill, a pilot for a screw driven into plastic and a pocket for an insert call for three different holes.
 
-**Make a boss strip**  Print a row of pockets around the specified starting size in production orientation. Follow the insert maker’s installation method. Allow displaced plastic somewhere to go. Section a spare to inspect fill around the knurls and remaining wall.
+**Print a strip of bosses**  Bracket the recommended pocket size with a few near neighbors. Print in the final orientation. Follow the maker’s installation method and leave room for displaced plastic. Slice a spare open. Check the fill around the knurls and the wall left over.
 
-> Reject cracks, rotation, a lifted rim or a screw that bottoms out before clamping. Verify screw length with the actual washer stack.
+> Try the real washer stack. Reject a cracked boss, a spinning insert, a raised rim or a screw that bottoms out before it clamps the lid.
 
 [SPIROL • Inserts](https://www.spirol.com/resources/white-papers/how-to-design-the-proper-hole-for-heat-ultrasonic-inserts/) · [ISO metric threads](https://www.engineeringtoolbox.com/metric-threads-d_777.html)
 
@@ -579,19 +581,19 @@ A screw only has to go in once to feel successful. Try taking it out five times.
 
 ### A fixture for the second hole
 
-The first hole is often easy. The interesting problem is putting the next nineteen in the same place without measuring them nineteen times.
+One blank, one hole, one pencil mark. Now someone wants nineteen more, all alike. Time for a few well-placed stops.
 
-![Plan and section. Three pads underneath establish the plane. Two side contacts and an end stop locate the blank.](workshop/fixture.png)
+![Top and side views. The blank rests on three pads, touches two stops along one edge and meets the third at its end.](workshop/fixture.png)
 
-*Plan and section. Three pads underneath establish the plane. Two side contacts and an end stop locate the blank.*
+*Top and side views. The blank rests on three pads, touches two stops along one edge and meets the third at its end.*
 
-**Locate before clamping**  Set a rectangular blank on three separated pads. Seat one long edge against two stops and slide the end to a third stop. Keep a relief gap in the corner for burrs. Mark the top face to prevent a mirrored second operation.
+**Give the blank a home**  Set a rectangular blank on three spaced pads. Snug one long edge against two stops, then slide the end to the third. Leave a little gap in the corner for burrs. Mark the top face so you can’t make a mirror image by mistake.
 
-**Hold against support**  Clamp above the pads so thin stock cannot bow into air. Secure the fixture to the machine and provide backing and exit clearance. Use a rated guide bushing where needed. Printed plastic alone wears quickly against a drill.
+**Clamp over the pads**  Thin stock bows if you clamp over empty space. Fasten the fixture to the machine. Allow for backing and a clear drill exit. If the bit needs a guide, fit a rated bushing. A printed hole wears out in a hurry.
 
-**Prove the setup**  With the machine stopped, check chuck and clamp clearance. Use eye protection, secure hair and remove gloves around rotation. Set speed for tool and stock per the machine data. Measure the first piece from both reference edges.
+**Check the first piece**  With the spindle stopped, check chuck and clamp clearance. Protect your eyes, tie back hair and take off gloves. Set speed for the bit and stock from machine data. Measure the hole from both reference edges.
 
-> Reseat the same blank three times and test location before making a batch. A chip under one pad becomes a tilt in every hole.
+> Lift and reseat the blank three times. Does it land in the same place? Brush the pads clean. One stray chip can tilt the whole batch.
 
 [CCOHS • Drilling](https://www.ccohs.ca/oshanswers/safety_haz/metalworking/drillpresses.html) · [Protolabs • CNC](https://www.hubs.com/knowledge-base/how-design-parts-cnc-machining/)
 
@@ -601,19 +603,19 @@ The first hole is often easy. The interesting problem is putting the next ninete
 
 ### Fit a laser-cut tab
 
-The laser takes a narrow ribbon of material with it. That ribbon makes the loose piece smaller and the opening larger. Cut them together and you can measure the loss.
+Keep the little square that drops out. The laser made the square smaller and the hole bigger. Together they’ll tell you how wide a path the beam cut.
 
 - **Drawn square** · 20.00 mm
 - **Loose piece** · 19.84 mm
 - **Opening** · 20.16 mm
 
-**Find kerf**  On an uncompensated centerline cut, estimate kerf as half the difference between opening and piece. Here it is 0.16 mm. Measure both axes at the same face. Taper, char and soft material can make a single number misleading.
+**Measure the kerf**  Cut on the line with compensation off. Subtract the square’s width from the opening and divide by two. Here the kerf is 0.16 mm. Measure both axes on the same face. Taper, char and soft edges can fool the calipers.
 
-**Make a comb**  Measure actual sheet thickness. For a 3.08 mm finished slot, start with 2.92 mm drawn if the tool adds 0.16 mm to the opening. Try neighboring widths in 0.05 mm steps. If software already offsets the path, specify finished size there instead.
+**Cut a comb**  Measure your sheet. If you need a 3.08 mm slot and the beam adds 0.16 mm, draw it 2.92 mm wide. Add slots on either side in 0.05 mm steps. If your software offsets the cut for you, enter finished sizes and let it do the arithmetic.
 
-**Keep a sample**  Use only positively identified material approved for that laser, with working extraction and continuous attendance. Exclude PVC and unknown coatings. Mark the sheet lot, face, focus, power and speed on the winning comb.
+**Label the keeper**  Use only known stock approved for your laser. Rule out PVC and mystery coatings. Run extraction and stay with the cut. Write the sheet lot, face, focus, power and speed on the comb beside the slot that fits.
 
-> Assemble a full corner. A comb tooth can flex more than a closed slot, and ten tight joints can split a panel.
+> Try a whole corner before cutting the set. A comb tooth can flex where a closed slot can’t. Ten snug tabs can split a panel.
 
 [MIT • Laser safety](https://ehs.mit.edu/workplace-safety-program/laser-cutter-safety/) · [Make: Design for CNC](https://www.makershed.com/products/make-design-for-cnc)
 
@@ -623,19 +625,19 @@ The laser takes a narrow ribbon of material with it. That ribbon makes the loose
 
 ### Plan a router path
 
-Your drawing contains an inside corner. Your cutter contains a circle. Decide where the extra crescent of material can go before asking the machine to remove it.
+Roll a coin into the corner of a little box. See that sliver of daylight? That’s the bit of stock a round cutter will leave in your square pocket.
 
 - **Example spindle** · 12,000 rpm
 - **2 flutes** · 0.04 mm/tooth
 - **Feed** · 960 mm/min
 
-**Clear the corners**  A 6 mm end mill leaves at least a 3 mm internal radius. Round the mating tab, add a local dogbone relief beyond the corner, or use a smaller tool where reach permits. Allow a little extra radius for a smooth path.
+**Make room for the tab**  A 6 mm end mill leaves an inside radius of at least 3 mm. Round the tab, cut a little relief past the corner (a dogbone), or use a smaller cutter if it can reach. A touch more radius gives the tool a smoother ride.
 
-**Relate speed and feed**  Feed = rpm × cutting edges × chip load. The example is arithmetic only. Start from toolmaker data for stock, engagement, stickout and machine rigidity. Slowing feed alone can make a cutter rub. Check chip evacuation and actual spindle speed.
+**Work out the feed**  Feed = rpm × cutting edges × chip load. These numbers show the math. Get starting values from the toolmaker for your stock, engagement, stickout and machine rigidity. Too little feed can make the bit rub. Check chip clearance and actual rpm.
 
-**Simulate the setup**  Set units, stock, work origin, tool length, hold-downs and safe heights. Cut pockets and internal features while the stock is supported. Verify tabs or another retention method before profiling. Follow the machine’s approved prove-out routine.
+**Rehearse the cut**  Simulate with the right units, stock, work origin, tool length, clamps and safe heights. Cut pockets and inside features while the stock has support. Check tabs or other hold-downs before cutting the outline. Use the machine’s prove-out procedure.
 
-> Check the first pocket before releasing the stock. Measure width, depth and corner fit while the datum still exists.
+> Leave the stock clamped while you check the first pocket for width, depth and corner fit. You still know exactly where zero is.
 
 [PreciseBits • Feeds](https://www.precisebits.com/tutorials/calibrating_feeds_n_speeds.htm) · [Protolabs • CNC](https://www.hubs.com/knowledge-base/how-design-parts-cnc-machining/)
 
@@ -645,19 +647,19 @@ Your drawing contains an inside corner. Your cutter contains a circle. Decide wh
 
 ### Let wood move
 
-A solid panel gets wider and narrower as humidity changes. A rigid printed rail screwed across the grain can turn that quiet movement into a crack.
+A solid panel can fit beautifully in February and split in July. The wood changes width with humidity. That printed rail across the grain would rather stay put.
 
-![One fixed center. End slots run across the grain. Washers must cover the slots throughout the motion.](workshop/grain.png)
+![Fix the center. Slot the ends across the grain. Keep each washer bearing on both sides of its slot all the way along.](workshop/grain.png)
 
-*One fixed center. End slots run across the grain. Washers must cover the slots throughout the motion.*
+*Fix the center. Slot the ends across the grain. Keep each washer bearing on both sides of its slot all the way along.*
 
-**Read the board**  Mark grain direction. Movement along grain is usually small compared with movement across it. Tangential movement commonly exceeds radial. Use service moisture range and species data. Published green-to-oven-dry shrinkage is a different quantity.
+**Read the end grain**  Mark the grain. Wood usually moves little along the fibers, more across them and more along the growth rings than across the rings. Use species data for the moisture range the piece will see. Green-to-oven-dry figures cover quite a different trip.
 
-**Design the travel**  Suppose a panel’s total width changes by 4 mm across the expected seasons. With its center fixed, each edge travels 2 mm from one extreme to the other. At midseason allow about 1 mm in each direction at that edge, plus assembly tolerance.
+**Share the travel**  Say the panel gains 4 mm in width from the driest to the dampest season. Fix the middle and each edge travels 2 mm. If you’re building halfway through that range, leave about 1 mm each way at each edge, plus fitting tolerance.
 
-**Keep it free**  Elongate the rail’s end holes along the travel direction. Use bearing heads or washers that span the slots without wedging. Choose a sliding attachment or shoulder hardware that retains without locking the joint. Avoid a continuous glue line across the moving interface.
+**Let the screws slide**  Lengthen the rail’s end holes in the direction of travel. Span each slot with a flat bearing head or washer that won’t wedge in it. Use sliding fittings or shoulder hardware that holds the rail without pinning it tight. Skip the continuous glue line here.
 
-> Make a slotted offcut. Slide to both extremes and check that the washer still bears on material and the rail clears its neighbors.
+> Slot a scrap and run the washer from end to end. Check that it bears on solid material and the rail misses its neighbors both ways.
 
 [Wood Database](https://www.wood-database.com/wood-articles/dimensional-shrinkage/) · [The Anarchist’s Tool Chest](https://lostartpress.com/products/the-anarchists-tool-chest)
 
@@ -667,19 +669,19 @@ A solid panel gets wider and narrower as humidity changes. A rigid printed rail 
 
 ### Glue that holds at the edge
 
-Lift a strip of tape from the end and it peels easily. Pull it along the bench and the whole strip resists. A bonded bracket deserves the same advantage.
+Stick a strip of tape to the bench. Peel one end up. Now stick it back down and pull along the bench. You’ve just met two very different jobs for the same glue.
 
 - **Peel** · Edge lifts
 - **Shear** · Faces slide
 - **Remedy** · Return flange
 
-**Change the geometry**  Give the joint overlap. A folded lip or shallow rebate can locate the parts and keep a free edge from peeling. A single lap under offset load still bends. Try a balanced double lap where alignment matters.
+**Put the overlap to work**  A folded lip or shallow rebate seats the parts and helps keep a free edge from peeling up. An offset pull can still bend a single lap joint. Try a balanced double lap if alignment matters.
 
-**Choose the chemistry**  Check substrate compatibility, service temperature and cure conditions. Some plastics need special primers or mechanical retention. Follow the adhesive’s specified cleaning and abrasion order. Use ventilation and the protection in its safety sheet. Do a hidden spot test.
+**Read the small print**  Check both materials, working temperature and cure conditions. Some plastics need a primer or a fastener. Test a hidden spot. Clean and abrade in the maker’s specified order. Follow the safety sheet for ventilation and protective gear.
 
-**Make a witness joint**  Prepare two offcuts with the same surface, mix ratio, bond thickness and clamp arrangement. Follow the full cure schedule. Clamp for contact without starving the joint. Inspect the coupon after a representative load and humidity cycle.
+**Glue two scraps alongside**  Match the surface prep, mix ratio, glue thickness and clamps on the real job. Bring the faces together without squeezing the joint dry. Allow the full cure. Test the scraps under the load and humidity the finished piece will see.
 
-> Clean separation at one face points toward adhesion trouble. A torn surface or split glue line points elsewhere. Record where failure began.
+> Where did the break start? A clean break at one face suggests poor adhesion. Torn fibers or glue left on both faces tell a different story.
 
 [WEST • Preparation](https://www.westsystem.com/instruction/epoxy-basics/surface-preparation/) · [WEST • Clamping](https://www.westsystem.com/us/instruction/epoxy-basics/bonding-and-clamping/)
 
@@ -689,19 +691,19 @@ Lift a strip of tape from the end and it peels easily. Pull it along the bench a
 
 ### Cast a flexible copy
 
-Turn the master upside down in your imagination and fill the underside with water. Every place that would keep a little puddle can trap air when the mold fills the other way.
+Imagine turning the master upside down and pouring water over it. Where would a little puddle sit? Turn it back over. You’ve found a likely place for air to hide.
 
 - **Open back** · One-piece mold
 - **Captured detail** · Split mold
 - **Last high point** · Vent
 
-**Choose a split**  For a flat-backed badge, fix the flat face to a sealed base and build a leakproof wall. For a shape enclosed on both sides, sketch the two withdrawal directions. Place a parting line away from the show face and add registration keys.
+**Find the way out**  For a flat-backed badge, fix the back to a sealed base and build a leakproof wall around it. For detail on both sides, draw an arrow for the way each mold half comes off. Keep the seam off the show face and add keys to align the halves.
 
-**Test the master**  Printed layers transfer faithfully. Finish one small area to the desired sheen and make a compatibility patch. Certain materials and incompletely cured resin prints inhibit some silicones. Follow the supplier’s cure, sealer and release instructions.
+**Try a patch**  Silicone has an excellent memory for layer lines. Finish one small area to the sheen you want and test it. Some materials, including partly cured resin prints, can keep silicone tacky. Follow the maker’s directions for curing, sealing and release.
 
-**Plan the pour**  Estimate material from box volume less master displacement, then use product density and an allowance for waste. Check whether the ratio is by volume or mass. Use dedicated tools, appropriate PPE and ventilation. Pour as specified and wait for full demold time.
+**Measure before mixing**  Subtract the volume of the master from the box volume. Use the product density to find the mass and allow for waste. Check whether to mix by weight or volume. Use dedicated tools, protective gear and ventilation. Follow the pour directions and allow the full demold time.
 
-> Inspect a first casting under side light. A recurring void in one spot suggests a trapped pocket. Distributed bubbles suggest mixing or pouring.
+> Light the casting from the side. The same missing corner every time suggests trapped air. Bubbles all over? Check the mix and the pour.
 
 [Formlabs • Molds](https://formlabs.com/blog/how-to-make-silicone-molds/)
 
@@ -711,19 +713,19 @@ Turn the master upside down in your imagination and fill the underside with wate
 
 ### Sew a soft circuit
 
-Cloth changes shape every time you pick it up. The real schematic of a wearable includes the crease at your elbow and the moment you pull it over your head.
+Lay a sleeve flat and you’ve got a fine place for a circuit. Bend your elbow and half the drawing folds over the other half. Let’s try that on a scrap first.
 
 - **Flat** · Measure Ω
 - **Bent** · Repeat Ω
 - **Worn** · Check isolation
 
-**Start on a swatch**  Use sewable pads and a current-limited LED module compatible with your removable low-voltage source. A bare LED needs a resistor. Stitch two separate paths on stable fabric. Use several snug passes through each pad and secure loose tails away from neighbors.
+**Thread the needle**  Choose sewable pads and a current-limited LED module to suit a removable low-voltage pack. A bare LED needs a resistor. Sew two separate paths on stable cloth. Take several snug stitches through each pad and tie off the tails well clear of the other path.
 
-**Count the resistance**  Measure the full outgoing and return paths disconnected from the electronics. If two traces total 30 Ω, then 10 mA costs 0.30 V. Fold the cloth and repeat. Use flexible insulated wire for higher current if the thread consumes too much voltage.
+**Measure the round trip**  Disconnect the electronics and measure both paths, out and back. At 30 Ω total, 10 mA drops 0.30 V along the thread. Fold the swatch and measure again. For more current, try flexible insulated wire if you lose too much voltage.
 
-**Design for care**  Keep opposing stitches apart even when folded. Insulate unavoidable crossings. Reinforce the transition from rigid board to cloth and make the battery pack removable. Remove power before cleaning and follow the component care instructions.
+**Plan for laundry**  Keep opposite stitches apart even in a fold. Insulate crossings you can’t avoid. Reinforce the spot where the stiff board meets soft cloth. Make the pack easy to remove. Disconnect power before cleaning and check care instructions for each part.
 
-> Flex the sample while checking for shorts without power. Then test brightness and switching across the full motion before sewing the garment.
+> Flex the unpowered cloth and check for shorts. Then power it up. Does the light stay bright and the switch behave all the way through the bend?
 
 [Adafruit • Thread](https://learn.adafruit.com/conductive-thread/overview) · [Make: Wearable Electronics](https://www.makershed.com/products/make-wearable-electronics)
 
@@ -733,19 +735,19 @@ Cloth changes shape every time you pick it up. The real schematic of a wearable 
 
 ### Trade speed for torque
 
-A gearbox makes a bargain. A smaller driver can make a larger wheel turn more forcefully, but the larger wheel must take longer to get around.
+Put a pencil dot on each gear. Turn the small one three times and watch the big one come around twice. That slower turn buys you more torque.
 
-![24 teeth drive 36. These schematic teeth show the ratio. Generate true conjugate tooth profiles for real gears.](workshop/gears.jpg)
+![24 teeth drive 36. These simplified teeth show the ratio. Generate proper conjugate tooth profiles for working gears.](workshop/gears.jpg)
 
-*24 teeth drive 36. These schematic teeth show the ratio. Generate true conjugate tooth profiles for real gears.*
+*24 teeth drive 36. These simplified teeth show the ratio. Generate proper conjugate tooth profiles for working gears.*
 
-**Count teeth**  For a single external pair, output speed = input speed × driver teeth / driven teeth. At 90 rpm a 24-tooth driver turns a 36-tooth gear at 60 rpm in the opposite direction. Ideal torque rises by 1.5×. Losses reduce it.
+**Count the teeth**  For two external gears, output speed = input speed × driver teeth / driven teeth. At 90 rpm a 24-tooth driver turns a 36-tooth gear at 60 rpm the other way. You’d get 1.5× the torque in a lossless pair. Losses trim that figure.
 
-**Set the centers**  For unshifted standard spur gears with matching module and pressure angle, pitch diameter = module × teeth. At module 1 mm the pair has 24 and 36 mm pitch diameters. Nominal center distance is half their sum, 30 mm.
+**Mark the centers**  For standard unshifted spur gears, match module and pressure angle. Pitch diameter = module × teeth. With a 1 mm module you get 24 and 36 mm pitch diameters. Half their sum gives the nominal center spacing, 30 mm.
 
-**Test the housing**  Print or cut a short center-distance fixture before building the case. Check free rotation over multiple revolutions with power off. Mark the tight spot. Once per turn suggests runout. Uniform binding suggests center distance or tooth thickness.
+**Try a scrap housing**  Print or cut a strip with both shaft holes. With power off, turn the pair through several revolutions. Mark any tight spot. Once per turn? Check for a gear running off center. Tight all the way? Check spacing and tooth thickness.
 
-> Check backlash on reversal with a pointer on the output. A freely turning display and a reversing positioner need different compromises.
+> Put a pointer on the output and reverse direction to check backlash. A display can forgive play that spoils a positioning jig.
 
 [KHK • Gear geometry](https://khkgears.net/new/gear_knowledge/gear_technical_reference/calculation_gear_dimensions.html) · [507 Mechanical Movements](https://507movements.com/)
 
@@ -755,19 +757,19 @@ A gearbox makes a bargain. A smaller driver can make a larger wheel turn more fo
 
 ### Make the invisible legible
 
-Windell Oskay and Eric Schlaepfer make an ordinary component worth a second look. Borrow their question for a print. What would someone understand if one wall could disappear?
+In Open Circuits, Windell Oskay and Eric Schlaepfer let us peer inside familiar things. Try the same trick with a print. Which wall would you like to see through?
 
-![A modeled roof with a deliberate opening. Use a view like the center sample to show where each road lands.](workshop/skin.jpg)
+![A cutaway roof. Follow a single line across the middle sample. Where does it touch down? Where does it cross air?](workshop/skin.jpg)
 
-*A modeled roof with a deliberate opening. Use a view like the center sample to show where each road lands.*
+*A cutaway roof. Follow a single line across the middle sample. Where does it touch down? Where does it cross air?*
 
-**Choose one mystery**  Take a part with a sunken top. In slicer preview, stop at the final infill layer, the first roof layer and the last roof layer. Export or sketch the same view three times. Keep one corner in the same position on the page.
+**Pick one puzzle**  Find a print with a sunken top. In the slicer, stop at the last infill layer, the first roof layer and the last roof layer. Save or sketch each view. Pin one corner to the same spot on the page so your eye can travel between them.
 
-**Give it depth**  Create a second CAD body with a window cut through the roof and side. Compare the section to preview. A physically printed window gains new perimeter walls, so label it a teaching model. The preview is the record of the original paths.
+**Open a window**  Copy the CAD body and cut a window through the roof and side. Compare it with the slicer views. Printing that window adds new perimeter walls. Label the cutaway as a teaching model and keep the original preview handy for the actual paths.
 
-**Light like an investigator**  Put the print on matte paper. Bring a broad light almost level with the surface. Turn the part a quarter turn. A ridge casts a shadow that travels with the light. A pigment change usually keeps its outline.
+**Borrow a desk lamp**  Set the print on matte paper. Skim a broad light across the face. Turn the print a quarter turn. A ridge gives itself away as its shadow changes. A streak of pigment usually keeps its outline.
 
-> Keep two frames, one whole and one close. A caption should name the feature and explain what changes because of it.
+> Keep one whole view and one close-up. Try a caption that explains a consequence. Try “The strand sags where it misses the rib.”
 
 [Open Circuits](https://nostarch.com/open-circuits)
 
@@ -777,19 +779,19 @@ Windell Oskay and Eric Schlaepfer make an ordinary component worth a second look
 
 ### Build the ugly hinge first
 
-Adam Savage makes a compelling case for reversible assembly. Here is a good place to practice it. Make the hinge, the cable and the lid before you make the box.
+Adam Savage likes an assembly you can take apart. Let’s see how far we can get with a hinge, a lid and a cable before we even have a box.
 
 - **Round one** · Card + tape
 - **Round two** · Two real screws
 - **Round three** · Actual cable
 
-**Find the expensive doubt**  Cut two scraps to the outside dimensions of a lid and back. Tape the proposed hinge line. Add a block the size of the largest plug. Mark the volume the lid sweeps as it opens. A cardboard collision is excellent news this early.
+**Make it collide**  Cut scraps to the outside sizes of the lid and back. Tape the hinge line. Add a block the size of the fattest plug. Swing the lid and trace the space it needs. If you hear cardboard crunch, you’ve just saved yourself a reprint.
 
-**Invite one change**  Move the hinge axis outward with temporary spacers. Try a removable cover beside it. Time how long it takes to reach the connector, unplug it and close the case. Count tools, loose parts and hands required.
+**Change one thing**  Shim the hinge axis outward. Try a lift-off cover alongside it. Time the trip in to the connector, out with the plug and back to a closed case. Count tools, loose parts and hands. Three hands is usually a design problem.
 
-**Spend precision late**  Replace the tape with the actual hinge or a small printed corner. Load it with the cable bundle and inspect the bend. Mark the preferred hole locations on the successful mock-up, then measure those features into CAD.
+**Now get out the calipers**  Swap the tape for the actual hinge or a small printed corner. Fit the real cable bundle. Watch the bend as you open the lid. When it clears, mark the holes on the mock-up and measure their positions for CAD.
 
-> Keep a photo of the rejected hinge with the collision circled. It can save a second design meeting six months later.
+> Photograph the version that jammed. Circle the collision. In six months someone will suggest that very hinge again. It might be you.
 
 [Every Tool’s a Hammer](https://www.simonandschuster.com/books/Every-Tools-a-Hammer/Adam-Savage/9781982113483)
 
@@ -799,19 +801,19 @@ Adam Savage makes a compelling case for reversible assembly. Here is a good plac
 
 ### Earn a place in the tool chest
 
-Christopher Schwarz builds a chest around a deliberately limited kit of working tools. Try scaling that idea down to the square foot beside your vise.
+Christopher Schwarz fits a workshop’s worth of carefully chosen tools into a chest. Try his idea on the square foot of bench beside your vise.
 
 - **Layout** · Square + scribe
 - **Hold** · Vise + soft jaws
 - **Verify** · Gauge + light
 
-**Choose one recurring job**  Make five identical small brackets. Lay out only the tools the first one actually needs. Each time you reach beyond the mat, write down the missing action. “Hold this vertical” tells you more than a shopping list headed “clamps.”
+**Watch where you reach**  Make five small brackets alike. Lay out just the tools the first one takes. Each time you reach beyond the mat, jot down what you needed to do. “Hold this upright while I mark it” gives you a better shopping list than “more clamps.”
 
-**Test quality in use**  Flip a square against a straight reference edge and compare the marks. Close clean caliper jaws, then check a known dimension. With the vise snug, look for bruising, lift and jaw skew. A tool can be beautifully made and unsuitable for this job.
+**Check your favorites**  Flip the square against a straight edge. Do the two marks agree? Close clean caliper jaws and check a known size. Snug up the vise. Look for bruises, a lifted workpiece or crooked jaws. Even a beautifully made tool can be wrong for the job.
 
-**Build the tray afterward**  Place frequent tools where either hand can return them. Give sharp tools protected slots. Leave an empty outline for the gauge that belongs with the part. Separate measuring surfaces from swarf, abrasives and adhesive.
+**Build the tray last**  Give the tools you use most a spot either hand can find. Protect sharp edges in slots. Trace around the matching gauge so its absence shows up at a glance. Keep measuring faces away from metal chips, grit and glue.
 
-> Repeat the job next week. Buy or build for the operation that still fails or causes repeated setup, then test again.
+> Make another bracket next week. Which step still goes wrong or takes two setups? Buy or build for that one step, then try again.
 
 [The Anarchist’s Tool Chest](https://lostartpress.com/products/the-anarchists-tool-chest) · [Engineers Black Book](https://www.engineersblackbook.com/)
 
@@ -821,19 +823,19 @@ Christopher Schwarz builds a chest around a deliberately limited kit of working 
 
 ### Collect motions, then mechanisms
 
-Henry T. Brown’s illustrated collection rewards browsing by motion. Give yourself a small design problem before opening it. Turn continuous rotation into a short, gentle push.
+Here’s a puzzle to take browsing through Henry T. Brown’s drawings. Your hand can turn a little wheel all day, but the job calls for a short, gentle push.
 
-![Slider-crank at the two ends of travel. The crank pin moves around the fixed center. The slider stays on the line.](workshop/crank.png)
+![One slider-crank at both ends of its stroke. The pin circles the fixed center. The slider travels in a straight line.](workshop/crank.png)
 
-*Slider-crank at the two ends of travel. The crank pin moves around the fixed center. The slider stays on the line.*
+*One slider-crank at both ends of its stroke. The pin circles the fixed center. The slider travels in a straight line.*
 
-**Sketch the output**  Draw the slider line and mark two stops 30 mm apart. For a centered slider-crank, a crank radius of 15 mm gives a 30 mm stroke. Choose a connecting rod much longer than the radius for the first card model. Try 75 mm between pins.
+**Draw the push**  Mark two points 30 mm apart on the slider’s line. With the crank center on that line, a 15 mm crank radius gives a 30 mm stroke. Start with a rod much longer than the radius. Try 75 mm between pins.
 
-**Build a paper mechanism**  Use a card crank, a strip with two pivot holes, paper fasteners and a folded channel. Turn it by hand. Trace the slider at eight equal angles. The pencil marks crowd near each end. Equal angular steps produce unequal travel.
+**Spend a sheet of card**  Cut a crank and a strip with two pivot holes. Join them with paper fasteners. Fold a channel for the slider. Turn the crank by hand, marking slider positions at eight equal angles. See how the marks bunch up at both ends?
 
-**Compare a second idea**  A cam can pause at one height. A screw gives precise travel over many turns. A crank repeats a stroke. Choose by the output motion, allowable side force and what happens when the input stops.
+**Shop for a different motion**  A cam can pause at one height. A screw gives fine travel over many turns. A crank repeats a stroke. How much sideways force can the guide take? Where should the slider stay when you let go?
 
-> Before adding power, sweep a full revolution on paper and check for collisions, pinch points and a blocked output.
+> Before adding power, trace one full turn on paper. Look for collisions and pinch points. What happens if something blocks the slider?
 
 [507 Mechanical Movements](https://507movements.com/) · [KHK • Gear geometry](https://khkgears.net/new/gear_knowledge/gear_technical_reference/calculation_gear_dimensions.html)
 
@@ -843,19 +845,19 @@ Henry T. Brown’s illustrated collection rewards browsing by motion. Give yours
 
 ### Turn a chair into a joint library
 
-The furniture in Make: Design for CNC invites a change of scale. Before thinking about a whole chair, examine one corner and ask which features make it possible to assemble.
+Pick a chair in Make: Design for CNC and cover up all but one corner. How did those parts get together? Try the joint on a little desk organizer.
 
 - **Locate** · Tab shoulder
 - **Lock** · Removable key
 - **Release** · Finger clearance
 
-**Dissect a corner**  Draw a tab passing through a side panel with a removable cross-key outside. Color the bearing faces, the locating faces and the surfaces that need clearance. Add arrows for each insertion direction. Make a small tabletop organizer as the test object.
+**Draw the way in**  Sketch a tab sticking through a side panel. Slip a removable cross-key through the bit that sticks out. Color the faces that bear weight, the ones that locate the tab and the ones that need breathing room. Add an arrow for each assembly move.
 
-**Cut a family**  Measure the sheet and make three short slots around its thickness. Label them in the waste margin. Transfer the best slot to a full corner with the real cutter radius and key. Test whether the key can still come out beside the next panel.
+**Cut three cousins**  Measure the sheet. Cut three short slots around that thickness and label them in the waste margin. Try the best fit in a whole corner with the real cutter radius and key. Add the next panel. Can you still get your fingers on the key?
 
-**Keep the dependency**  Drive all slots from one measured thickness parameter plus the selected fit. Keep tool compensation in one place. Save the actual sample with the stock supplier, date and process, including which face was up.
+**Save the recipe**  Give every slot the same measured thickness parameter plus your fit allowance. Apply cutter compensation in one place. Save the sample. Pencil the supplier, date, cutting process and which face was up right on the scrap.
 
-> A fitting corner proves assembly. Load-bearing furniture also needs structural design and testing. Keep this study at organizer scale.
+> The corner tells you the pieces go together. Keep this study at desk scale. A chair needs structural design and testing before anybody sits down.
 
 [Make: Design for CNC](https://www.makershed.com/products/make-design-for-cnc)
 
@@ -865,19 +867,19 @@ The furniture in Make: Design for CNC invites a change of scale. Before thinking
 
 ### Make the firmware confess
 
-Elecia White treats embedded behavior as a system design problem. Try making a troublesome button explain itself without relying on a human finger to repeat the same bounce.
+In the spirit of Elecia White’s work on embedded systems, give a button bug a repeatable test. Nobody’s thumb can bounce quite the same way twice.
 
 - **0 ms** · LOW
 - **5 ms** · HIGH
 - **12 ms onward** · LOW
 
-**Define the contract**  Begin released and stable HIGH. With a 20 ms stability requirement, the last transition starts a new interval at 12 ms. There should be no accepted press at 31 ms and exactly one by the first sample at or after 32 ms if LOW persists.
+**Predict the answer**  Start with the button released and steady HIGH. Require 20 ms of quiet. The change at 12 ms starts the clock again. At 31 ms you should still have zero presses. If LOW holds, count one on the first sample at or after 32 ms.
 
-**Separate the clock**  Put the decision in a function that takes time and a raw level. Feed the sequence above from a table. On failure print the sample, previous stable state, change time and actual event. No switch is needed for this test.
+**Lend it a clock**  Put the decision in a function that accepts a time and a raw pin level. Feed it the table above. If it fails, print the sample, last stable state, change time and event it reported. You can run the whole test with the switch in a drawer.
 
-**Put the board back**  Use the same logic with a real input. Capture a failing trace and replay it through the table. If replay succeeds while hardware fails, compare pin configuration, sample spacing, supply noise and the physical switch.
+**Invite the switch back**  Run the same logic on the board. Capture a misbehaving press and replay its readings through the table. If it passes on replay, check pin setup, time between samples, supply noise and the switch itself.
 
-> Save the failing trace as a permanent test. Add boot-held, long hold, quick release and a timer rollover to the set.
+> Keep that troublesome press as a test. Give it company with a button held at boot, a long hold, a quick release and a timer rollover.
 
 [Making Embedded Systems](https://www.oreilly.com/library/view/making-embedded-systems/9781098151539/) · [Arduino • Timing](https://raw.githubusercontent.com/arduino/arduino-examples/main/examples/02.Digital/BlinkWithoutDelay/BlinkWithoutDelay.ino)
 
@@ -887,19 +889,19 @@ Elecia White treats embedded behavior as a system design problem. Try making a t
 
 ### Design for a stranger’s hand
 
-Don Norman’s work makes a useful workshop test possible. Put the object in front of somebody who has never seen it. Keep your hands in your pockets.
+Borrow a question from Don Norman’s work. Can a newcomer tell what to do at a glance? Hand them your latest creation. Now put your hands in your pockets.
 
 - **Find** · Which control?
 - **Act** · Which direction?
 - **Confirm** · What changed?
 
-**Set one ordinary task**  Try “show that this bench is occupied.” Place two unpowered card mock-ups side by side. One has a switch at the back. The other has a labeled rocker next to a large indicator. Ask where the person would start and how they would tell it worked.
+**Give them one job**  “Show me that this bench is occupied.” Set out two unpowered card mock-ups. Put a switch on the back of one and a labeled rocker beside a big light on the other. Ask where they’d start and how they’d know it worked.
 
-**Watch the hesitation**  Note the first reach, any turn of the object and the words used to describe the light. If everyone calls it a power light, a tiny technical label may be fighting the form. Try a larger legend or move the light beside the thing it represents.
+**Resist the urge to help**  Watch the first reach. Do they turn the box over? What do they call the light? If everybody says “power light,” that tiny label has a lot of explaining to do. Enlarge the legend or put the light next to the thing it describes.
 
-**Redesign the feedback**  Add a tactile cue, a persistent position mark or a second readable state. Keep glare out of the normal view. Do not rely on a red versus green distinction alone. Repeat with a fresh observer and the final lighting.
+**Make the answer obvious**  Try a tactile cue, a mark that shows switch position or two clearly labeled states. Check for glare from the usual angle. Give people a clue besides red and green. Try again with a new pair of hands under the final lighting.
 
-> Keep a one-line record of the first wrong action. A design change earns its place when that action disappears.
+> Record the first unexpected move in one line. You’ll know the change helped when the next person goes straight to the right control.
 
 [The Design of Everyday Things](https://www.nngroup.com/books/design-everyday-things-revised/)
 
@@ -909,19 +911,19 @@ Don Norman’s work makes a useful workshop test possible. Put the object in fro
 
 ### Make a swatch before a garment
 
-Make: Wearable Electronics pairs material experiments with larger builds. Turn a spare cuff into a small library of ways to close a circuit.
+Kate Hartman’s Make: Wearable Electronics starts small and builds up. Fish a cuff out of the scrap bin. How many ways can you close a circuit with it?
 
 - **Touch** · Two fabric pads
 - **Press** · Foam spacer
 - **Fasten** · Conductive snap
 
-**Sew three switches**  Use two conductive fabric pads facing one another. Try a hinged flap, a perforated insulating spacer between pads and a sew-on metal snap. Give each pair two labeled tails. Leave the electronics disconnected.
+**Sew three switches**  Try two facing pads of conductive cloth on a hinged flap. Put a perforated insulating spacer between a second pair. For the third switch, sew on a metal snap. Label both tails of each switch. Leave the electronics disconnected.
 
-**Record real behavior**  Measure open and closed resistance while flat and around a sleeve. Write down accidental closures during bending, how much pressure feels comfortable and whether release is reliable. A quiet snap on the bench may chatter on a moving wrist.
+**Give the cuff a wrist**  Measure open and closed resistance on the bench, then around a sleeve. Bend your wrist. Does anything close by accident? How hard do you have to press? Does it release every time? A snap can be quiet on the bench and chatter on a walk.
 
-**Choose the input**  For a compatible low-voltage pull-up input, check that closed resistance produces a valid LOW. With a 10 kΩ external pull-up to 3.3 V and 1 kΩ closed to ground, the input is about 0.30 V. Compare with the actual input limits.
+**Check what the pin sees**  Will the closed switch pull your low-voltage input down to a valid LOW? With a 10 kΩ external pull-up to 3.3 V and 1 kΩ through the switch to ground, the pin sees about 0.30 V. Check your board’s input limits.
 
-> Sew the winning sample into a removable patch. Keep the other two, with measurements, as the beginning of a material reference.
+> Sew the winner into a removable patch. Pin the other two to a card with your readings. That’s the first page of your own fabric sample book.
 
 [Make: Wearable Electronics](https://www.makershed.com/products/make-wearable-electronics) · [Adafruit • Thread](https://learn.adafruit.com/conductive-thread/overview)
 
@@ -931,19 +933,19 @@ Make: Wearable Electronics pairs material experiments with larger builds. Turn a
 
 ### Build a bench beacon
 
-A small red light can mean “recording” or “please let this glue cure.” Give it a label only when you know what you need it to say. The power pack stays outside.
+One red light, several useful messages. “Recording.” “Glue still wet.” “I’ve counted those screws.” Pick a label and leave the battery pack outside the box.
 
-![Rendered directly from the supplied base, lid and gauge geometry. Overall box size is 64 × 36 × 20.4 mm.](workshop/project.jpg)
+![The supplied base, lid and gauge, rendered from their files. The closed box measures 64 × 36 × 20.4 mm.](workshop/project.jpg)
 
-*Rendered directly from the supplied base, lid and gauge geometry. Overall box size is 64 × 36 × 20.4 mm.*
+*The supplied base, lid and gauge, rendered from their files. The closed box measures 64 × 36 × 20.4 mm.*
 
-**Collect the parts**  Use the page 95 circuit with a flanged red 5 mm LED, switched 3 × AA alkaline holder and 470 Ω, ¼ W resistor. Add flexible insulated leads, heat shrink, a small cable tie, compatible nonconductive adhesive, two M3 × 20 mm pan-head screws and two M3 nuts.
+**Raid the parts drawer**  For the circuit on page 95, find a flanged red 5 mm LED, switched 3 × AA alkaline holder and 470 Ω, ¼ W resistor. Add flexible insulated wire, heat shrink, a small cable tie, suitable nonconductive glue, two M3 × 20 mm pan-head screws and two M3 nuts.
 
-**Print the gauge first**  From the end opposite the hex, try 5.1, 5.3 and 5.5 mm holes. The LED lens should pass while the flange stays behind. Check the 3.5 mm screw hole and 5.8 mm across-flats nut seat. Adjust Beacon.scad for your hardware before printing.
+**Print the little gauge**  Start opposite the hex. Try the lens in the 5.1, 5.3 and 5.5 mm holes. It should slip through and stop at the flange. Check the 3.5 mm screw hole and 5.8 mm nut seat across flats. Tune Beacon.scad to your parts before printing the box.
 
-**Slice the shell**  Try PLA for a cool indoor desk, 0.4 mm nozzle, 0.20 mm layers and three walls. Place the open base upward and the lid flat. Inspect the short bridges over the underside nut pockets. Keep supports out of the screw bores where possible.
+**Slice the shell**  For a cool indoor desk, try PLA, a 0.4 mm nozzle, 0.20 mm layers and three walls. Set the base open side up and the lid flat. Preview the short bridges over the nut pockets underneath. Keep supports out of screw holes if you can.
 
-> Dry fit the unpowered assembly. Check the cable through the 8 × 5 mm notch and confirm both screws engage without protruding.
+> Dry fit with the cells out. Does the cable clear the 8 × 5 mm notch? Check that both screws catch the nuts and neither tip pokes out.
 
 [Adafruit • LEDs](https://learn.adafruit.com/all-about-leds/forward-voltage-and-kvl) · [Adafruit • Wiring](https://learn.adafruit.com/wires-and-connections)
 
@@ -955,19 +957,19 @@ A small red light can mean “recording” or “please let this glue cure.” G
 
 ### Wire, close and verify
 
-Make the lamp work in the open first. When you know what a good circuit measures, the last two screws become a useful experiment.
+Light it up with the lid off first. Write down a couple of voltages while everything works. If the lamp goes dark when you close it, you’ll have clues.
 
-![The switch lives in the external holder. No controller, charger or connection to mains power is needed.](workshop/loop.png)
+![The external battery holder has its own switch. You can leave the controller, charger and mains power out of this one.](workshop/loop.png)
 
-*The switch lives in the external holder. No controller, charger or connection to mains power is needed.*
+*The external battery holder has its own switch. You can leave the controller, charger and mains power out of this one.*
 
-**Wire on the lid**  Remove cells. Feed the LED through from underneath, mark polarity and secure the flange with a small compatible adhesive bead. Let it cure. Sleeve the leads separately. Solder switched positive through 470 Ω to the anode and negative to the cathode.
+**Wire the lid**  Take out the cells. Pop the LED through from below, mark polarity and glue the flange with a small bead of compatible adhesive. Let it cure. Slip a sleeve onto each lead. Solder switched positive through 470 Ω to the anode and negative to the cathode.
 
-**Dress and test**  Allow room for the joints to lie sideways without stressing the LED body. Shrink the sleeves away from the printed plastic. Inspect for bridges and bare ends. Fit cells and switch on. Compare the voltage drops to page 95, then remove cells again.
+**Try it open**  Let the joints lie sideways without pulling on the LED. Shrink the sleeves well away from the printed shell. Check for solder bridges and bare ends. Fit the cells and switch on. Compare voltage drops with page 95, then take the cells out again.
 
-**Close in stages**  Smooth the notch and protect the jacket. Fit an internal stop larger than the notch around a sleeved pair, without crushing insulation. Seat the nuts from below. Close with the loop clear of the posts. Tighten gently by hand and inspect the underside.
+**Tuck in the loop**  Smooth the notch and protect the jacket. Fit a stop inside, wider than the notch, around the sleeved pair. Don’t crush the insulation. Seat the nuts from below. Keep the wire loop clear of both posts as you close. Snug the screws by hand and check underneath.
 
-> Reinstall cells. Cycle the switch ten times and gently move the cable. Reject flicker, exposed wire or a shifting cord. This is a desk indicator, never a safety signal.
+> Refit cells. Cycle the switch ten times and gently wiggle the cord. Fix flicker, bare wire or cord slip. Never use this light as a safety signal.
 
 [Adafruit • LEDs](https://learn.adafruit.com/all-about-leds/forward-voltage-and-kvl) · [Adafruit • Solder](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems) · [Adafruit • Meters](https://learn.adafruit.com/multimeters/overview)
 

@@ -1,60 +1,60 @@
 # Failed-print atlas
 
-Find the lowest damaged layer. Tap the closest photograph and compare its neighbor. Check the likely cause before changing one setting, then repeat the same part.
+A print keeps a diary, one layer at a time. Read from the bottom. When you spot the first thing that went wrong, tap its picture and compare the two samples. Change one thing and try the same part again.
 
 [Slicer dictionary](#slicer-dictionary) · [Engineering](#engineering) · [Machine guides](#machine-guides) · [Binder PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf)
 
-All 24 photos are credited below under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Layout crops and rescaling carry the same license. Marks within the photos are from the sources. The checks and adjustments are editorial suggestions. A photograph alone cannot confirm the cause.
+All 24 photos are credited below under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Layout crops and rescaling carry the same license. Marks within the photos are from the sources. A photo gives you a hunch. The checks below are our suggestions for testing it.
 
 ## Photo index
 
 [F01 · Loose starts](#f01) | [F02 · Ripples in a solid patch](#f02)
 ---|---
-[![The purple loops have little knots at the same corner. A line cuts across open space.](photos/50.jpg)](#f01) | [![Waves build across a broad patch. The strands touch, but the surface buckles.](photos/71.jpg)](#f02)
+[![Follow the purple loops. Each has a little knot at the same corner.](photos/50.jpg)](#f01) | [![See how the patch buckles into ripples where the lines meet.](photos/71.jpg)](#f02)
 
 [F03 · Corner peeling up](#f03) | [F04 · Bulging lower layers](#f04)
 ---|---
-[![Daylight opens beneath the left edge. The skirt still lies flat.](photos/13.jpg)](#f03) | [![Look at the shoulders near the base of the blue clip. Compare their width with the walls above.](photos/130.jpg)](#f04)
+[![Look for daylight under the left corner. The skirt next to it is still flat.](photos/13.jpg)](#f03) | [![Sight along the blue clip. See how the walls widen into little shoulders near the base?](photos/130.jpg)](#f04)
 
 [F05 · A nest above the print](#f05) | [F06 · Support tears the face](#f06)
 ---|---
-[![Loose curls surround the last recognizable shape. The tangle hides where failure started.](photos/28.jpg)](#f05) | [![A ragged strip remains stuck to the gray part along a contact surface.](photos/97.jpg)](#f06)
+[![Look under the tangle. The last bit you can still recognize is the best clue.](photos/28.jpg)](#f05) | [![A rough strip clings to the gray face where the support used to sit.](photos/97.jpg)](#f06)
 
 [F07 · Staircase shift](#f07) | [F08 · Echoes after a corner](#f08)
 ---|---
-[![Upper sections walk sideways in steps. The displacement persists above each step.](photos/110.jpg)](#f07) | [![Look for faint repeats beside the lettering and sharp edges. The original outline stays in place.](photos/0.jpg)](#f08)
+[![Follow one edge upward. Each sideways step shifts every layer above it.](photos/110.jpg)](#f07) | [![Look beside the letters for faint copies of their edges. The outline itself stays put.](photos/0.jpg)](#f08)
 
 [F09 · Fine vertical ripples](#f09) | [F10 · Band at a feature](#f10)
 ---|---
-[![Closely spaced stripes run across the gray face, well away from its holes.](photos/53.jpg)](#f09) | [![The original red marks flag fine lines at heights where the shape changes.](photos/106.jpg)](#f10)
+[![Scan the space between the holes. The gray wall has fine, evenly spaced stripes.](photos/53.jpg)](#f09) | [![The red marks pick out faint lines. Notice how they line up with changes in shape.](photos/106.jpg)](#f10)
 
 [F11 · One line of pimples](#f11) | [F12 · Beads along an edge](#f12)
 ---|---
-[![A narrow trail climbs the inside of the red vase. The neighboring wall is smooth.](photos/89.jpg)](#f11) | [![Small raised beads cluster on the shiny orange edge. Inspect where each line turns.](photos/46.png)](#f12)
+[![Look inside the red vase. One tidy trail of bumps climbs a smooth wall.](photos/89.jpg)](#f11) | [![Tiny beads catch the light on the orange edge. Look closely at the turns.](photos/46.png)](#f12)
 
 [F13 · Fine webs](#f13) | [F14 · Branches from a post](#f14)
 ---|---
-[![Thin strands connect the white posts across open air. Most walls remain intact.](photos/23.jpg)](#f13) | [![Thick crooked stems grow inward. Each new crossing adds material to an earlier deposit.](photos/116.jpg)](#f14)
+[![A few fine hairs span the white posts. The walls on either side look sound.](photos/23.jpg)](#f13) | [![Crooked twigs sprout from the posts, each new pass adding to the last.](photos/116.jpg)](#f14)
 
 [F15 · Starved restart](#f15) | [F16 · Porous walls](#f16)
 ---|---
-[![Small openings repeat beside the same blue edge. Most of each long line is intact.](photos/39.jpg)](#f15) | [![The black walls look like open mesh. Even the middle of long roads is affected.](photos/38.jpg)](#f16)
+[![Tiny holes hug one blue edge. Follow a line past them and it fills out again.](photos/39.jpg)](#f15) | [![The black wall looks like mesh even halfway along a straight run.](photos/38.jpg)](#f16)
 
 [F17 · Filament chewed flat](#f17) | [F18 · Pits in a purge line](#f18)
 ---|---
-[![The drive has cut into the strand. Plastic dust fills the gear teeth at right.](photos/3.jpg)](#f17) | [![Tiny craters interrupt a straight purge line. The original author circled three examples.](photos/126.jpg)](#f18)
+[![Find the notch in the strand, then look for the missing plastic in the gear teeth at right.](photos/3.jpg)](#f17) | [![The maker circled three tiny craters in an otherwise straight purge line.](photos/126.jpg)](#f18)
 
 [F19 · Pattern showing through](#f19) | [F20 · Rucked-up roof lines](#f20)
 ---|---
-[![Both yellow lids show repeated openings in the same directions as the sparse fill.](photos/41.jpg)](#f19) | [![Parallel strands bunch and fold on the first solid pass above infill.](photos/113.jpg)](#f20)
+[![You can trace the infill through both yellow lids by following the rows of holes.](photos/41.jpg)](#f19) | [![The first solid lines over the infill bunch into little pleats.](photos/113.jpg)](#f20)
 
 [F21 · A dark horizontal slit](#f21) | [F22 · A band of broken roads](#f22)
 ---|---
-[![One nearly straight opening divides otherwise regular layers. The two sides remain aligned.](photos/159.jpg)](#f21) | [![Several layers contain short gaps. The wall resumes above the damaged zone.](photos/112.jpg)](#f22)
+[![A single dark slit cuts across neat layers. The edges above and below still line up.](photos/159.jpg)](#f21) | [![Gaps pepper several layers. Just above them, the wall looks healthy again.](photos/112.jpg)](#f22)
 
 [F23 · Broken sloping shoulder](#f23) | [F24 · Loose bridge strands](#f24)
 ---|---
-[![The widening shoulder is rough and partly detached around the gray upright.](photos/61.jpg)](#f23) | [![Separate strands hang across the white opening. A sloped ceiling can create new unsupported starts above the first span.](photos/185.jpg)](#f24)
+[![Follow the gray upright down to the shoulder. Its rough edge has started to peel.](photos/61.jpg)](#f23) | [![Strands dangle across the white opening. Look just above the first span as the ceiling widens.](photos/185.jpg)](#f24)
 
 ## A loose start or a crowded surface?
 
@@ -62,17 +62,17 @@ All 24 photos are credited below under [CC BY-SA 4.0](https://creativecommons.or
 
 **Loose starts** · p. 60 · [Compare F02 · Ripples in a solid patch](#f02)
 
-![The purple loops have little knots at the same corner. A line cuts across open space.](photos/50.jpg)
+![Follow the purple loops. Each has a little knot at the same corner.](photos/50.jpg)
 
-The purple loops have little knots at the same corner. A line cuts across open space.
+Follow the purple loops. Each has a little knot at the same corner.
 
-**Likely causes**  First contact is weak, or the nozzle starts moving before the line anchors.
+**Likely causes**  The first bit of plastic may barely grip the plate before the nozzle pulls away.
 
-**Check first**  Print a filled square. If all lines peel apart, check the plate and gap. If only the starts lift, watch the prime line.
+**Check first**  Print a filled square. If the lines peel apart, check the plate and gap. Just the starts? Watch the prime line.
 
-**Try this**  Clean the approved surface and slow the first perimeter. Adjust the gap only if the whole patch calls for it.
+**Try this**  Clean the plate as its maker directs. Slow the first perimeter. Let the whole square guide any gap adjustment.
 
-**Pass**  The start stays down through the first turn.
+**Look for**  The first line stays put around the bend.
 
 Photo by [Philipp Wacker](https://3dprinting.stackexchange.com/questions/19098/blobs-at-beginning-and-end-of-layer-and-no-adhesion) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -82,17 +82,17 @@ Photo by [Philipp Wacker](https://3dprinting.stackexchange.com/questions/19098/b
 
 **Ripples in a solid patch** · p. 60 · [Compare F01 · Loose starts](#f01)
 
-![Waves build across a broad patch. The strands touch, but the surface buckles.](photos/71.jpg)
+![See how the patch buckles into ripples where the lines meet.](photos/71.jpg)
 
-Waves build across a broad patch. The strands touch, but the surface buckles.
+See how the patch buckles into ripples where the lines meet.
 
-**Likely causes**  The tip may be plowing surplus plastic. Local bed height or a dirty spot can mimic overfill.
+**Likely causes**  The tip may plow through excess plastic. A high spot or dirt can give the same effect.
 
-**Check first**  Move a small patch from the good area to the bad one. See whether the ridges stay at the same bed coordinates.
+**Check first**  Print the same patch in a smooth spot and a rough one. Do the ridges always turn up at the same spot on the bed?
 
-**Try this**  Reseat the plate and check the mesh. For uniform plowing on a manual machine, increase the gap one supported step.
+**Try this**  Reseat the plate and check the mesh. On a manual machine, open the gap one small step if the whole patch buckles.
 
-**Pass**  The patch peels as one sheet without raised waves.
+**Look for**  The square peels off in one piece and lies flat.
 
 Photo by [Kevin](https://3dprinting.stackexchange.com/questions/7229/what-causes-ripples-on-part-of-first-layer) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -104,17 +104,17 @@ Photo by [Kevin](https://3dprinting.stackexchange.com/questions/7229/what-causes
 
 **Corner peeling up** · p. 61 · [Compare F04 · Bulging lower layers](#f04)
 
-![Daylight opens beneath the left edge. The skirt still lies flat.](photos/13.jpg)
+![Look for daylight under the left corner. The skirt next to it is still flat.](photos/13.jpg)
 
-Daylight opens beneath the left edge. The skirt still lies flat.
+Look for daylight under the left corner. The skirt next to it is still flat.
 
-**Likely causes**  Contraction has pulled a previously attached corner away, or contact was weak there from the start.
+**Likely causes**  That corner may have had a poor grip all along, or the cooling part shrank and pulled it up.
 
-**Check first**  Watch the first perimeter. If it never sticks, start with F01. If it lifts later, check for drafts and sharp corners.
+**Check first**  Watch the first trip around the edge. Never stuck? See F01. Lifted later? Look for a draft or a sharp corner.
 
-**Try this**  Restore the recommended bed profile. Test a brim on that edge. Keep ventilation effective while reducing direct drafts.
+**Try this**  Restore the recommended bed settings. Try a brim along that edge. Keep the space ventilated but shield the part from drafts.
 
-**Pass**  The underside stays flat after cooling and removal.
+**Look for**  The corner still sits flat once the part cools and comes off.
 
 Photo by [Mark](https://3dprinting.stackexchange.com/questions/14167/petg-warping-adhesion-or-temperature-too-high) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -124,17 +124,17 @@ Photo by [Mark](https://3dprinting.stackexchange.com/questions/14167/petg-warpin
 
 **Bulging lower layers** · p. 61 · [Compare F03 · Corner peeling up](#f03)
 
-![Look at the shoulders near the base of the blue clip. Compare their width with the walls above.](photos/130.jpg)
+![Sight along the blue clip. See how the walls widen into little shoulders near the base?](photos/130.jpg)
 
-Look at the shoulders near the base of the blue clip. Compare their width with the walls above.
+Sight along the blue clip. See how the walls widen into little shoulders near the base?
 
-**Likely causes**  Excess first-layer compression can spread the base. Several swollen layers also suggest a thermal or Z-motion issue.
+**Likely causes**  Too much squish spreads the foot. If several layers bulge, look at heat and Z travel too.
 
-**Check first**  Measure across a cooled square at its base and halfway up. Check flatness before compensating.
+**Check first**  Let a test square cool. Measure across the base and halfway up. Check that it sits flat.
 
-**Try this**  Correct the gap first. For a flat base alone measuring 0.20 mm wide of target, trial 0.10 mm inward per side. Check sign.
+**Try this**  Set the gap first. If only the flat base is 0.20 mm too wide, try 0.10 mm inward per side. Check the sign.
 
-**Pass**  The foot clears its mate without shrinking the rest.
+**Look for**  The foot slips into place and the rest still fits.
 
 Photo by [Nathan Headley](https://3dprinting.stackexchange.com/questions/8493/how-to-fix-bulging-first-layers-of-print) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -146,17 +146,17 @@ Photo by [Nathan Headley](https://3dprinting.stackexchange.com/questions/8493/ho
 
 **A nest above the print** · p. 62 · [Compare F06 · Support tears the face](#f06)
 
-![Loose curls surround the last recognizable shape. The tangle hides where failure started.](photos/28.jpg)
+![Look under the tangle. The last bit you can still recognize is the best clue.](photos/28.jpg)
 
-Loose curls surround the last recognizable shape. The tangle hides where failure started.
+Look under the tangle. The last bit you can still recognize is the best clue.
 
-**Likely causes**  The part moved, a support fell or a new island began in air.
+**Likely causes**  The part slipped, a support toppled or a new island started in midair.
 
-**Check first**  Check whether the base is still bonded. Match the last solid layer to preview. Find the first path with nothing underneath.
+**Check first**  Is the base still stuck? Find the last good layer in preview. Step forward until a line has nothing to land on.
 
-**Try this**  Cancel a loose job. Restore contact if it moved. Otherwise reorient or support the first unsupported island.
+**Try this**  Cancel a loose print. If it slipped, fix bed adhesion. Otherwise turn the part or support that first island.
 
-**Pass**  A short test passes the first failed layer intact.
+**Look for**  A short test clears the spot where the nest began.
 
 Photo by [Daan Broux](https://3dprinting.stackexchange.com/questions/19595/print-turns-into-spaghetti-on-ender-3-pro) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -166,17 +166,17 @@ Photo by [Daan Broux](https://3dprinting.stackexchange.com/questions/19595/print
 
 **Support tears the face** · p. 62 · [Compare F05 · A nest above the print](#f05)
 
-![A ragged strip remains stuck to the gray part along a contact surface.](photos/97.jpg)
+![A rough strip clings to the gray face where the support used to sit.](photos/97.jpg)
 
-A ragged strip remains stuck to the gray part along a contact surface.
+A rough strip clings to the gray face where the support used to sit.
 
-**Likely causes**  The interface may have fused to the part. Side contact can also trap a support.
+**Likely causes**  The support may have fused to the underside or caught against a side wall.
 
-**Check first**  Find the scar in preview. A scar under a shelf implicates top Z gap. A vertical scar points to XY clearance.
+**Check first**  Find the scar in preview. Under a shelf? Check the top Z gap. Up a wall? Check XY clearance.
 
-**Try this**  For same-material support, enlarge only the offending gap by one effective step. Verify rounding and test a cropped shelf.
+**Try this**  For matching materials, open just that gap one step. Check how the slicer rounds it. Print only the shelf to test.
 
-**Pass**  Support releases without pulling out the skin.
+**Look for**  The support comes away and leaves the skin behind.
 
 Photo by [BanksySan](https://3dprinting.stackexchange.com/questions/7989/difficult-to-remove-support-material) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -188,17 +188,17 @@ Photo by [BanksySan](https://3dprinting.stackexchange.com/questions/7989/difficu
 
 **Staircase shift** · p. 63 · [Compare F08 · Echoes after a corner](#f08)
 
-![Upper sections walk sideways in steps. The displacement persists above each step.](photos/110.jpg)
+![Follow one edge upward. Each sideways step shifts every layer above it.](photos/110.jpg)
 
-Upper sections walk sideways in steps. The displacement persists above each step.
+Follow one edge upward. Each sideways step shifts every layer above it.
 
-**Likely causes**  The drive lost position, the nozzle struck a curled edge or the part slid.
+**Likely causes**  A drive lost position, the nozzle caught a curled edge or the base slid.
 
-**Check first**  Check the base, then look at the first step for impact scars. Inspect belts, pulleys and cable clearance with power isolated.
+**Check first**  Check the base and look for a nick at the first step. Isolate power before checking belts, pulleys and cable clearance.
 
-**Try this**  Resolve the obstruction or loose hardware per the manual. Repeat at lower acceleration while watching that height.
+**Try this**  Clear any snag and tighten loose parts as directed. Try less acceleration and watch the old trouble spot.
 
-**Pass**  Edges stay aligned through the old failure height.
+**Look for**  The edge runs straight through that height.
 
 Photo by [Lithanium](https://3dprinting.stackexchange.com/questions/20466/major-y-axis-skipping-anycubic-kobra) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -208,17 +208,17 @@ Photo by [Lithanium](https://3dprinting.stackexchange.com/questions/20466/major-
 
 **Echoes after a corner** · p. 63 · [Compare F07 · Staircase shift](#f07)
 
-![Look for faint repeats beside the lettering and sharp edges. The original outline stays in place.](photos/0.jpg)
+![Look beside the letters for faint copies of their edges. The outline itself stays put.](photos/0.jpg)
 
-Look for faint repeats beside the lettering and sharp edges. The original outline stays in place.
+Look beside the letters for faint copies of their edges. The outline itself stays put.
 
-**Likely causes**  The motion system vibrates after changing direction.
+**Likely causes**  The carriage or bed keeps vibrating after a turn.
 
-**Check first**  Shine light across the wall. Check whether the repeats fade with distance. Even ripples across the entire face suggest F09.
+**Check first**  Shine a lamp across the face. Do the copies fade as you look farther from the corner? Even stripes suggest F09.
 
-**Try this**  Remove play first. Repeat the same tower at half the outer-wall acceleration before tuning resonance compensation.
+**Try this**  Take out any play. Try the same tower at half the outer-wall acceleration before tuning resonance compensation.
 
-**Pass**  The echoes diminish on the same face under the same light.
+**Look for**  Under the same lamp, the echoes on that face fade.
 
 Photo by [Teaching Tech](https://github.com/teachingtechYT/teachingtechYT.github.io/blob/master/img/ghosting.jpg) · Teaching Tech · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -230,17 +230,17 @@ Photo by [Teaching Tech](https://github.com/teachingtechYT/teachingtechYT.github
 
 **Fine vertical ripples** · p. 64 · [Compare F10 · Band at a feature](#f10)
 
-![Closely spaced stripes run across the gray face, well away from its holes.](photos/53.jpg)
+![Scan the space between the holes. The gray wall has fine, evenly spaced stripes.](photos/53.jpg)
 
-Closely spaced stripes run across the gray face, well away from its holes.
+Scan the space between the holes. The gray wall has fine, evenly spaced stripes.
 
-**Likely causes**  A drive or motor resonance can leave vertical fine artifacts at particular wall speeds.
+**Likely causes**  At certain wall speeds the motor or drive can vibrate enough to leave these marks.
 
-**Check first**  Compare a straight wall at several speeds and angles. Confirm actual speed in preview. A fading pattern belongs with F08.
+**Check first**  Try a straight wall at several speeds and angles. Check speeds in preview. For ripples that fade, see F08.
 
-**Try this**  Check belt condition and pulley alignment. Try a clean speed band on the visible wall while staying below the flow ceiling.
+**Try this**  Check belts and pulley alignment. Choose a speed that gave a clean wall and stays under the flow limit.
 
-**Pass**  The full face improves without changing its dimensions.
+**Look for**  The whole wall looks smoother and still measures true.
 
 Photo by [Pegasis](https://3dprinting.stackexchange.com/questions/19433/wavy-walls-on-one-axis-not-ringing) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -250,17 +250,17 @@ Photo by [Pegasis](https://3dprinting.stackexchange.com/questions/19433/wavy-wal
 
 **Band at a feature** · p. 64 · [Compare F09 · Fine vertical ripples](#f09)
 
-![The original red marks flag fine lines at heights where the shape changes.](photos/106.jpg)
+![The red marks pick out faint lines. Notice how they line up with changes in shape.](photos/106.jpg)
 
-The original red marks flag fine lines at heights where the shape changes.
+The red marks pick out faint lines. Notice how they line up with changes in shape.
 
-**Likely causes**  A ledge, floor or hole changes cooling time, speed or shrinkage. A mechanical Z fault tends to recur at fixed intervals.
+**Likely causes**  A ledge or hole can change speed, cooling time or shrinkage. A Z fault often leaves evenly spaced bands.
 
-**Check first**  Compare the band height with speed and layer-time preview. Print a plain tower at the same height.
+**Check first**  Find that height in the speed and layer-time previews. Print a plain tower just as tall.
 
-**Try this**  Test a steady outer-wall speed through the transition. If the plain tower also bands periodically, check Z motion.
+**Try this**  Keep the outer wall at steady speed past the feature. If regular stripes turn up on the tower too, check Z travel.
 
-**Pass**  The line weakens where the geometry changes.
+**Look for**  The line fades where the shape changes.
 
 Photo by [GmodCake](https://3dprinting.stackexchange.com/questions/15361/horizontal-lines-on-feature-geometry-density-change) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -272,17 +272,17 @@ Photo by [GmodCake](https://3dprinting.stackexchange.com/questions/15361/horizon
 
 **One line of pimples** · p. 65 · [Compare F12 · Beads along an edge](#f12)
 
-![A narrow trail climbs the inside of the red vase. The neighboring wall is smooth.](photos/89.jpg)
+![Look inside the red vase. One tidy trail of bumps climbs a smooth wall.](photos/89.jpg)
 
-A narrow trail climbs the inside of the red vase. The neighboring wall is smooth.
+Look inside the red vase. One tidy trail of bumps climbs a smooth wall.
 
-**Likely causes**  Start and stop points stack into a seam. Pressure timing affects the size of each dot.
+**Likely causes**  The lines all start and stop along one seam. Nozzle pressure affects each bump.
 
-**Check first**  Compare seam markers with the trail. Move the seam to the other side on a short ring.
+**Check first**  Do the seam markers fit the trail? Print a short ring with the seam moved across it.
 
-**Try this**  Hide it at a rear edge. If the dots still stand proud, check pressure advance and restart behavior.
+**Try this**  Tuck the seam along a back edge. If dots still stick up, check pressure advance and restarts.
 
-**Pass**  The trail follows the chosen location and stays flush.
+**Look for**  The seam moves where you asked and sits flush.
 
 Photo by [dotswe](https://3dprinting.stackexchange.com/questions/15776/how-to-get-less-z-seam) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -292,17 +292,17 @@ Photo by [dotswe](https://3dprinting.stackexchange.com/questions/15776/how-to-ge
 
 **Beads along an edge** · p. 65 · [Compare F11 · One line of pimples](#f11)
 
-![Small raised beads cluster on the shiny orange edge. Inspect where each line turns.](photos/46.png)
+![Tiny beads catch the light on the orange edge. Look closely at the turns.](photos/46.png)
 
-Small raised beads cluster on the shiny orange edge. Inspect where each line turns.
+Tiny beads catch the light on the orange edge. Look closely at the turns.
 
-**Likely causes**  Extra plastic can collect at turns, along a top boundary or on a dirty tip.
+**Likely causes**  Plastic can build up on a dirty tip, at a turn or along the rim of a top layer.
 
-**Check first**  Match bumps to seam markers. If they miss, compare the center of a solid tile with its perimeter.
+**Check first**  Check the seam markers. If the bumps fall elsewhere, compare rim and center on a solid test tile.
 
-**Try this**  Clean the tip as directed. If only turns swell, test pressure response. If the entire tile ridges, check flow first.
+**Try this**  Clean the tip as directed. Puffy turns alone? Test pressure advance. Ridges right across the tile? Check flow.
 
-**Pass**  The edge is smooth without gaps just inside it.
+**Look for**  The edge feels smooth and the lines inside it meet.
 
 Photo by [whackamadoodle3000](https://3dprinting.stackexchange.com/questions/16430/how-do-i-fix-mini-blobs-on-the-edge-of-a-part) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -314,17 +314,17 @@ Photo by [whackamadoodle3000](https://3dprinting.stackexchange.com/questions/164
 
 **Fine webs** · p. 66 · [Compare F14 · Branches from a post](#f14)
 
-![Thin strands connect the white posts across open air. Most walls remain intact.](photos/23.jpg)
+![A few fine hairs span the white posts. The walls on either side look sound.](photos/23.jpg)
 
-Thin strands connect the white posts across open air. Most walls remain intact.
+A few fine hairs span the white posts. The walls on either side look sound.
 
-**Likely causes**  Melt leaks during travel. Moisture, temperature and retraction can each contribute.
+**Likely causes**  The nozzle oozes on its way across. Moisture, heat and retraction all play a part.
 
-**Check first**  Run the same two-post test with known-dry material. Compare temperature bands for both hairs and bonding.
+**Check first**  Try the same two posts with dry filament. For each temperature band, check the web and the layer bond.
 
-**Try this**  Keep the clean bonded temperature. Then choose the least retraction that clears the gap without starving the restart.
+**Try this**  Pick the cleanest band with a good bond. Then try the shortest retraction that clears the gap and restarts cleanly.
 
-**Pass**  No new web forms and both posts start solidly.
+**Look for**  The gap stays clear. Each post starts with a full line.
 
 Photo by [Fredo Corleone](https://3dprinting.stackexchange.com/questions/8194/question-about-retraction-distance-and-stringing-print-quality-with-petg) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -334,17 +334,17 @@ Photo by [Fredo Corleone](https://3dprinting.stackexchange.com/questions/8194/qu
 
 **Branches from a post** · p. 66 · [Compare F13 · Fine webs](#f13)
 
-![Thick crooked stems grow inward. Each new crossing adds material to an earlier deposit.](photos/116.jpg)
+![Crooked twigs sprout from the posts, each new pass adding to the last.](photos/116.jpg)
 
-Thick crooked stems grow inward. Each new crossing adds material to an earlier deposit.
+Crooked twigs sprout from the posts, each new pass adding to the last.
 
-**Likely causes**  Repeated ooze or nozzle pickup can build a rigid branch. A leak above the heater needs service.
+**Likely causes**  Ooze or plastic on the tip can build a branch. A leak above the heater needs service.
 
-**Check first**  Inspect the cold hotend for deposits above the nozzle. Compare the branches to travel paths and check for overfilled tops.
+**Check first**  With the hotend cold, check for buildup above the nozzle. Match twigs to travel moves. Look for overfilled tops.
 
-**Try this**  Clear external residue per the manual. Use dry filament, check flow, then tune travel and retraction one at a time.
+**Try this**  Clean residue per the manual. Use dry filament and check flow. Test travel and retraction separately.
 
-**Pass**  The branch stops growing through repeated crossings.
+**Look for**  The nozzle can cross again and again without adding a twig.
 
 Photo by [ozhogin](https://3dprinting.stackexchange.com/questions/24291/can-t-solve-stringing-issue) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -356,17 +356,17 @@ Photo by [ozhogin](https://3dprinting.stackexchange.com/questions/24291/can-t-so
 
 **Starved restart** · p. 67 · [Compare F16 · Porous walls](#f16)
 
-![Small openings repeat beside the same blue edge. Most of each long line is intact.](photos/39.jpg)
+![Tiny holes hug one blue edge. Follow a line past them and it fills out again.](photos/39.jpg)
 
-Small openings repeat beside the same blue edge. Most of each long line is intact.
+Tiny holes hug one blue edge. Follow a line past them and it fills out again.
 
-**Likely causes**  Pressure recovers late after a travel. Excess retraction or wipe can delay restart.
+**Likely causes**  Pressure builds back too slowly after travel. A long retraction or wipe can delay the next line.
 
-**Check first**  Overlay travel endpoints. Move the seam on a duplicate. Do the holes move with the starts?
+**Check first**  Show travel ends in preview. Move the seam on a copy. Do the holes follow the starts?
 
-**Try this**  Return to the matching retraction preset. Test a small reduction in distance before changing extra prime or flow.
+**Try this**  Restore the matching retraction preset. Try a little less distance before changing extra prime or flow.
 
-**Pass**  Starts fill in without adding a blob at the seam.
+**Look for**  The holes fill in without a new bump at the seam.
 
 Photo by [teovall](https://3dprinting.stackexchange.com/questions/23122/what-is-causing-this-under-extrusion-that-only-happens-after-travel-moves) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -376,17 +376,17 @@ Photo by [teovall](https://3dprinting.stackexchange.com/questions/23122/what-is-
 
 **Porous walls** · p. 67 · [Compare F15 · Starved restart](#f15)
 
-![The black walls look like open mesh. Even the middle of long roads is affected.](photos/38.jpg)
+![The black wall looks like mesh even halfway along a straight run.](photos/38.jpg)
 
-The black walls look like open mesh. Even the middle of long roads is affected.
+The black wall looks like mesh even halfway along a straight run.
 
-**Likely causes**  Filament delivery cannot meet demand. Suspect drag, a partial clog or excessive melt rate.
+**Likely causes**  The hotend can’t keep up. Look for spool drag, a partial clog or too much plastic to melt at once.
 
-**Check first**  Check spool rotation and the feed path. Repeat at half the current flow cap. Stop for repeated clicking.
+**Check first**  Check that the spool turns freely and the path is clear. Try half the flow limit. Stop if clicking persists.
 
-**Try this**  Resolve drag first. If a slower wall closes, retest flow capacity. Persistent slow gaps call for a nozzle and drive check.
+**Try this**  Free up the feed first. If slower walls fill in, retest the flow limit. Still gaps at low speed? Check nozzle and drive.
 
-**Pass**  A sustained wall is continuous at the chosen rate.
+**Look for**  The longest wall fills in at the chosen flow rate.
 
 Photo by [Tinkerman255](https://3dprinting.stackexchange.com/questions/8439/ender-3-severe-under-extrusion) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -398,17 +398,17 @@ Photo by [Tinkerman255](https://3dprinting.stackexchange.com/questions/8439/ende
 
 **Filament chewed flat** · p. 68 · [Compare F18 · Pits in a purge line](#f18)
 
-![The drive has cut into the strand. Plastic dust fills the gear teeth at right.](photos/3.jpg)
+![Find the notch in the strand, then look for the missing plastic in the gear teeth at right.](photos/3.jpg)
 
-The drive has cut into the strand. Plastic dust fills the gear teeth at right.
+Find the notch in the strand, then look for the missing plastic in the gear teeth at right.
 
-**Likely causes**  Back pressure or a snag made the drive slip repeatedly. The notch now prevents reliable feeding.
+**Likely causes**  A snag or back pressure made the drive slip. Once it chews a groove, it has little left to grip.
 
-**Check first**  Stop retries. Check reel drag, tube bends and whether the nozzle is blocked or pressed into the plate.
+**Check first**  Stop retrying. Check the spool and tube bends. Is the nozzle blocked or pressed into the plate?
 
-**Try this**  Unload by the approved procedure. Remove the damaged section, clean the cold drive as directed and retry a slow purge.
+**Try this**  Follow the unload procedure. Cut out the notch. Clean the cold drive as directed, then try a slow purge.
 
-**Pass**  Fresh filament advances without grinding a new notch.
+**Look for**  Fresh filament feeds without a new bite mark.
 
 Photo by [Teaching Tech](https://github.com/teachingtechYT/teachingtechYT.github.io/blob/master/img/strippedfilament.jpg) · Teaching Tech · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -418,17 +418,17 @@ Photo by [Teaching Tech](https://github.com/teachingtechYT/teachingtechYT.github
 
 **Pits in a purge line** · p. 68 · [Compare F17 · Filament chewed flat](#f17)
 
-![Tiny craters interrupt a straight purge line. The original author circled three examples.](photos/126.jpg)
+![The maker circled three tiny craters in an otherwise straight purge line.](photos/126.jpg)
 
-Tiny craters interrupt a straight purge line. The original author circled three examples.
+The maker circled three tiny craters in an otherwise straight purge line.
 
-**Likely causes**  Moisture is one possibility. Start-up air, residue or intermittent delivery can look similar.
+**Likely causes**  Moist filament can do this. So can trapped air at startup, old plastic or uneven feeding.
 
-**Check first**  Compare a second purge after steady flow begins, then the same file with known-dry filament. Listen for pops.
+**Check first**  Once flow steadies, purge again. Then run the same file with dry filament. Listen for pops both times.
 
-**Try this**  If drying helps, use the grade-specific cycle. If dry material still pits, inspect feed continuity and nozzle condition.
+**Try this**  If the dry spool helps, use the drying cycle for your grade. Still pitted? Check for feed interruptions and a dirty tip.
 
-**Pass**  Repeated purges and a small wall both run smoothly.
+**Look for**  The next few purges and a small wall come out smooth.
 
 Photo by [Diesel](https://3dprinting.stackexchange.com/questions/3431/what-causes-bubbles-in-extruded-filament) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -440,17 +440,17 @@ Photo by [Diesel](https://3dprinting.stackexchange.com/questions/3431/what-cause
 
 **Pattern showing through** · p. 69 · [Compare F20 · Rucked-up roof lines](#f20)
 
-![Both yellow lids show repeated openings in the same directions as the sparse fill.](photos/41.jpg)
+![You can trace the infill through both yellow lids by following the rows of holes.](photos/41.jpg)
 
-Both yellow lids show repeated openings in the same directions as the sparse fill.
+You can trace the infill through both yellow lids by following the rows of holes.
 
-**Likely causes**  The first roof may span too far or the lid may have too few solid layers. Global underfeed also leaves gaps.
+**Likely causes**  The roof may have too few layers or too far to span. Too little flow can leave holes anywhere.
 
-**Check first**  Compare a fully solid patch. If it closes, inspect the spacing one layer below the lid.
+**Check first**  Try a solid patch. If it closes, look one layer below the roof and check the spacing.
 
-**Try this**  Add two top layers at 0.20 mm or test closer local fill. Change one variable and keep the other lid as a control.
+**Try this**  Save one lid for comparison. Add two top layers at 0.20 mm or try closer fill under the lid. Change one thing.
 
-**Pass**  The cooled roof is opaque to direct holes under backlight.
+**Look for**  Hold the cool lid to a lamp. No pinpricks of light.
 
 Photo by [tjcaul](https://3dprinting.stackexchange.com/questions/17900/patterned-under-extrusion-on-ender-3-pro) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -460,17 +460,17 @@ Photo by [tjcaul](https://3dprinting.stackexchange.com/questions/17900/patterned
 
 **Rucked-up roof lines** · p. 69 · [Compare F19 · Pattern showing through](#f19)
 
-![Parallel strands bunch and fold on the first solid pass above infill.](photos/113.jpg)
+![The first solid lines over the infill bunch into little pleats.](photos/113.jpg)
 
-Parallel strands bunch and fold on the first solid pass above infill.
+The first solid lines over the infill bunch into little pleats.
 
-**Likely causes**  Poor anchoring, sag or nozzle pickup can disrupt that first crossing. The texture alone cannot establish excess flow.
+**Likely causes**  One end may have slipped, the middle sagged or the tip caught a line. Check the span before changing flow.
 
-**Check first**  Watch the first roof pass. Compare its direction with the last infill lines. Check if the strands land on both ends.
+**Check first**  Watch the first roof lines cross the last infill lines. Which way do they run? Do both ends land?
 
-**Try this**  Shorten the span locally or rotate the infill. Test bridge cooling within material limits and check the following pass.
+**Try this**  Shorten the span there or turn the infill. Try bridge cooling within the material’s limits. Watch the next pass.
 
-**Pass**  The first crossing stays anchored as the next layer arrives.
+**Look for**  The first lines stay put as the next layer goes down.
 
 Photo by [Mauro](https://3dprinting.stackexchange.com/questions/24430/first-layer-after-infill-do-not-stick) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -482,17 +482,17 @@ Photo by [Mauro](https://3dprinting.stackexchange.com/questions/24430/first-laye
 
 **A dark horizontal slit** · p. 70 · [Compare F22 · A band of broken roads](#f22)
 
-![One nearly straight opening divides otherwise regular layers. The two sides remain aligned.](photos/159.jpg)
+![A single dark slit cuts across neat layers. The edges above and below still line up.](photos/159.jpg)
 
-One nearly straight opening divides otherwise regular layers. The two sides remain aligned.
+A single dark slit cuts across neat layers. The edges above and below still line up.
 
-**Likely causes**  A missed extrusion interval and a bond that cracked later can look alike.
+**Likely causes**  A skipped line and a bond that split later can leave much the same gap.
 
-**Check first**  Check whether the slit appeared during deposition or opened on cooling. Look for intact strands on each side.
+**Check first**  Was the slit there as the line went down, or did it open as the part cooled? Look for intact lines on either side.
 
-**Try this**  For a missed pass check feeding. For a later split test lower cooling or a warmer bonded setting within limits, one at a time.
+**Try this**  For a missed line, check feed. For a split, try less fan or a warmer nozzle within limits. Change one at a time.
 
-**Pass**  A duplicate stays closed after cooling. Reject the damaged part.
+**Look for**  A fresh copy stays closed as it cools. Discard the split part.
 
 Photo by [TreeBarkEater](https://3dprinting.stackexchange.com/questions/19057/prusa-i3mk3s-layer-skip-with-polycarbonate-overheating) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -502,17 +502,17 @@ Photo by [TreeBarkEater](https://3dprinting.stackexchange.com/questions/19057/pr
 
 **A band of broken roads** · p. 70 · [Compare F21 · A dark horizontal slit](#f21)
 
-![Several layers contain short gaps. The wall resumes above the damaged zone.](photos/112.jpg)
+![Gaps pepper several layers. Just above them, the wall looks healthy again.](photos/112.jpg)
 
-Several layers contain short gaps. The wall resumes above the damaged zone.
+Gaps pepper several layers. Just above them, the wall looks healthy again.
 
-**Likely causes**  Temporary feed loss, heat creep or a throughput spike can interrupt several lines in succession.
+**Likely causes**  A brief snag, heat creep or a jump in demand can starve several lines in a row.
 
-**Check first**  Compare speed and flow at that height. Across different models, note whether failure follows elapsed time or feature height.
+**Check first**  Check speed and flow at that layer. On other shapes, does it happen at the same height or after the same time?
 
-**Try this**  Check spool drag and heatsink airflow. Retest the same height below the flow cap. Inspect a thin wall in preview for missing paths.
+**Try this**  Check spool drag and heatsink airflow. Repeat below the flow limit. For thin walls, look for missing paths in preview.
 
-**Pass**  The complete band prints solid twice in succession.
+**Look for**  That band fills in on two runs in a row.
 
 Photo by [Mauro](https://3dprinting.stackexchange.com/questions/24411/incomplete-layers-in-the-middle-of-prints) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -524,17 +524,17 @@ Photo by [Mauro](https://3dprinting.stackexchange.com/questions/24411/incomplete
 
 **Broken sloping shoulder** · p. 71 · [Compare F24 · Loose bridge strands](#f24)
 
-![The widening shoulder is rough and partly detached around the gray upright.](photos/61.jpg)
+![Follow the gray upright down to the shoulder. Its rough edge has started to peel.](photos/61.jpg)
 
-The widening shoulder is rough and partly detached around the gray upright.
+Follow the gray upright down to the shoulder. Its rough edge has started to peel.
 
-**Likely causes**  Each layer projects beyond its neighbor. The exposed edge may sag or curl into the nozzle.
+**Likely causes**  Each line reaches past the one below. The free edge can sag or curl up into the nozzle.
 
-**Check first**  Check for a ledge growing from one side. Rotate a test 180° to see whether the damage follows the cooling direction.
+**Check first**  Does the ledge grow from one side? Turn the test 180°. Does the damage follow the part or the airflow?
 
-**Try this**  Try thinner layers to increase overlap. If still marginal, add local support or redesign the slope as a printable chamfer.
+**Try this**  Try thinner layers for more overlap. If the edge still curls, support just that spot or draw a gentler chamfer.
 
-**Pass**  The shoulder holds its outline without curled edges.
+**Look for**  The shoulder keeps its shape right to the edge.
 
 Photo by [LucasN](https://3dprinting.stackexchange.com/questions/10426/damaged-overhang) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -544,17 +544,17 @@ Photo by [LucasN](https://3dprinting.stackexchange.com/questions/10426/damaged-o
 
 **Loose bridge strands** · p. 71 · [Compare F23 · Broken sloping shoulder](#f23)
 
-![Separate strands hang across the white opening. A sloped ceiling can create new unsupported starts above the first span.](photos/185.jpg)
+![Strands dangle across the white opening. Look just above the first span as the ceiling widens.](photos/185.jpg)
 
-Separate strands hang across the white opening. A sloped ceiling can create new unsupported starts above the first span.
+Strands dangle across the white opening. Look just above the first span as the ceiling widens.
 
-**Likely causes**  Bridge paths may miss one anchor or a later widening layer may be treated as ordinary fill.
+**Likely causes**  One end may miss its landing. The slicer may treat a later, wider span as ordinary fill.
 
-**Check first**  Scrub through the first crossing and the next two layers. Confirm each new path has two landing points.
+**Check first**  Step through the first crossing and the next two layers. Does each new line have a place to land at both ends?
 
-**Try this**  Orient the path across the short gap. Add a midpoint support for a long span or local support beneath a widening step.
+**Try this**  Bridge the short way across. Support the middle of a long span or the step where the opening widens.
 
-**Pass**  Both ends stay attached and the next pass clears the span.
+**Look for**  Both ends hold and the next pass clears the bridge.
 
 Photo by [Victor Oliva](https://3dprinting.stackexchange.com/questions/11982/sloped-bridges-in-cura) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -568,7 +568,7 @@ Photo by [Victor Oliva](https://3dprinting.stackexchange.com/questions/11982/slo
 
 **Walls and surfaces**
 
-Compare the same path in preview. A count of walls or solid layers changes physical thickness when width or height changes.
+Count the paths in preview, then check their size. Five layers can make a thick lid or a very thin one.
 
 #### First layer
 
@@ -577,7 +577,7 @@ Compare the same path in preview. A count of walls or solid layers changes physi
 - **OrcaSlicer** · First layer height
 - **Bambu Studio** · Initial layer height
 
-mm in many profiles. Keep the patch exactly one layer tall.
+Often in mm. Make the test patch just one layer tall.
 
 #### Wall count
 
@@ -586,7 +586,7 @@ mm in many profiles. Keep the patch exactly one layer tall.
 - **OrcaSlicer** · Wall loops
 - **Bambu Studio** · Wall loops
 
-Count around each boundary. A narrow rib may have no sparse center.
+Count around each edge. On a slim rib, the walls may meet in the middle.
 
 #### Default width
 
@@ -595,7 +595,7 @@ Count around each boundary. A narrow rib may have no sparse center.
 - **OrcaSlicer** · Line width · Default
 - **Bambu Studio** · Line width · Default
 
-Check whether the field uses mm or a percentage. Outer paths can override it.
+Check for mm or percent. The outer wall may have its own width.
 
 #### Roof
 
@@ -604,7 +604,7 @@ Check whether the field uses mm or a percentage. Outer paths can override it.
 - **OrcaSlicer** · Top shell layers
 - **Bambu Studio** · Top shell layers
 
-A thickness minimum can add passes. Count the actual roof in preview.
+Count the roof layers in preview. A minimum thickness can add a few.
 
 #### Top finish
 
@@ -613,7 +613,7 @@ A thickness minimum can add passes. Count the actual roof in preview.
 - **OrcaSlicer** · Top surface pattern
 - **Bambu Studio** · Top surface pattern
 
-This changes visible paths. Inspect the first solid pass separately for sag.
+This sets the pattern you see. For sag, look at the first solid pass underneath.
 
 #### Seam
 
@@ -622,9 +622,9 @@ This changes visible paths. Inspect the first solid pass separately for sag.
 - **OrcaSlicer** · Seam position
 - **Bambu Studio** · Seam position
 
-Check start points before and after moving the seam. Random spreads the dots.
+Move the seam and watch the starts in preview. Random scatters the dots.
 
-A 1.0 mm roof needs five 0.20 mm layers or nine 0.12 mm layers to reach at least the target. Check adaptive layers in section view.
+For at least 1.0 mm of roof, count five layers at 0.20 mm or nine at 0.12 mm. Using adaptive layers? Check the section view.
 
 [PrusaSlicer 2.9.4](https://github.com/prusa3d/PrusaSlicer/blob/version_2.9.4/src/libslic3r/PrintConfig.cpp) · [UltiMaker Cura](https://github.com/Ultimaker/Cura/blob/main/resources/definitions/fdmprinter.def.json) · [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer/blob/main/src/libslic3r/PrintConfig.cpp) · [Bambu Studio](https://github.com/bambulab/BambuStudio/blob/master/src/libslic3r/PrintConfig.cpp)
 
@@ -634,7 +634,7 @@ A 1.0 mm roof needs five 0.20 mm layers or nine 0.12 mm layers to reach at least
 
 **Material and speed**
 
-Look in the filament profile for material limits. Check the process profile for speeds. The more restrictive active limit usually wins.
+Look up limits in the filament profile and speeds in the process profile. The tighter limit usually gets the last word.
 
 #### Steady dose
 
@@ -643,7 +643,7 @@ Look in the filament profile for material limits. Check the process profile for 
 - **OrcaSlicer** · Flow ratio
 - **Bambu Studio** · Flow ratio
 
-0.98 is 98%. Check object and feature overrides before applying a second correction.
+0.98 means 98%. Check object and feature overrides so you avoid correcting twice.
 
 #### Melt rate cap
 
@@ -652,7 +652,7 @@ Look in the filament profile for material limits. Check the process profile for 
 - **OrcaSlicer** · Max volumetric speed
 - **Bambu Studio** · Max volumetric speed
 
-mm³/s. In Cura check actual speeds and material limits. Flow % changes the dose.
+Use mm³/s. In Cura check speed and material limits. Flow % adjusts the amount per move.
 
 #### Outer speed
 
@@ -661,7 +661,7 @@ mm³/s. In Cura check actual speeds and material limits. Flow % changes the dose
 - **OrcaSlicer** · Outer wall
 - **Bambu Studio** · Outer wall
 
-Under Speed, in mm/s. Acceleration and cooling may prevent reaching it.
+Look under Speed for mm/s. Cooling and acceleration can keep you shy of the target.
 
 #### Bridge speed
 
@@ -670,7 +670,7 @@ Under Speed, in mm/s. Acceleration and cooling may prevent reaching it.
 - **OrcaSlicer** · Bridge
 - **Bambu Studio** · Bridge
 
-Cura also separates bridge skin. Check bridge detection before editing.
+Check that the slicer sees a bridge. Cura has a separate setting for bridge skin.
 
 #### Fill fraction
 
@@ -679,7 +679,7 @@ Cura also separates bridge skin. Check bridge detection before editing.
 - **OrcaSlicer** · Sparse infill density
 - **Bambu Studio** · Sparse infill density
 
-Changing the pattern can change mass at the same percentage.
+Same percentage, new pattern? Check the weight again.
 
 #### Fill geometry
 
@@ -688,9 +688,9 @@ Changing the pattern can change mass at the same percentage.
 - **OrcaSlicer** · Sparse infill pattern
 - **Bambu Studio** · Sparse infill pattern
 
-Inspect intersections on a single layer. Do not confuse this with the visible roof pattern.
+Check where lines cross on one layer. The pattern on the lid has its own setting.
 
-At 0.45 × 0.20 mm and 100 mm/s, a rectangular estimate gives 9 mm³/s. If the tested cap is 7 mm³/s, trial 75 mm/s, then check the actual flow preview.
+A 0.45 × 0.20 mm rectangle at 100 mm/s gives roughly 9 mm³/s. With a tested cap of 7 mm³/s, try 75 mm/s and check flow in preview.
 
 [PrusaSlicer 2.9.4](https://github.com/prusa3d/PrusaSlicer/blob/version_2.9.4/src/libslic3r/PrintConfig.cpp) · [UltiMaker Cura](https://github.com/Ultimaker/Cura/blob/main/resources/definitions/fdmprinter.def.json) · [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer/blob/main/src/libslic3r/PrintConfig.cpp) · [Bambu Studio](https://github.com/bambulab/BambuStudio/blob/master/src/libslic3r/PrintConfig.cpp)
 
@@ -700,7 +700,7 @@ At 0.45 × 0.20 mm and 100 mm/s, a rectangular estimate gives 9 mm³/s. If the t
 
 **Travel and supports**
 
-Use these as English search terms. Some controls appear only with advanced visibility, retraction or supports enabled.
+Search for these English labels. Can’t find one? Try advanced mode or check that retraction or supports are on.
 
 #### Retract
 
@@ -709,7 +709,7 @@ Use these as English search terms. Some controls appear only with advanced visib
 - **OrcaSlicer** · Retraction · Length
 - **Bambu Studio** · Retraction · Length
 
-mm of filament. Tool changes can have a separate distance.
+Measured in mm of filament. Tool changes may use a different length.
 
 #### Lift
 
@@ -718,7 +718,7 @@ mm of filament. Tool changes can have a separate distance.
 - **OrcaSlicer** · Z-hop height
 - **Bambu Studio** · Z hop when retract
 
-Look for the enable switch and hop type. Additional travel time can increase ooze.
+Check the hop switch and type. Extra time in the air can mean more ooze.
 
 #### Travel route
 
@@ -727,7 +727,7 @@ Look for the enable switch and hop type. Additional travel time can increase ooz
 - **OrcaSlicer** · Avoid crossing walls
 - **Bambu Studio** · Avoid crossing wall
 
-Related routing controls. Cura combing changes where travel stays inside the model.
+These steer travel differently. Cura combing tries to keep moves inside the print.
 
 #### Support ceiling
 
@@ -736,7 +736,7 @@ Related routing controls. Cura combing changes where travel stays inside the mod
 - **OrcaSlicer** · Top Z distance
 - **Bambu Studio** · Top Z distance
 
-Gap under a shelf. Check effective layer rounding. Zero can fuse same-material parts.
+Gap under a shelf. Check rounding to layers. Zero can weld matching plastics together.
 
 #### Support floor
 
@@ -745,7 +745,7 @@ Gap under a shelf. Check effective layer rounding. Zero can fuse same-material p
 - **OrcaSlicer** · Bottom Z distance
 - **Bambu Studio** · Bottom Z distance
 
-Gap beneath a support that begins on the part. It cannot fix a scar above the tower.
+Gap where a support starts on the part. A scar at the top needs a different fix.
 
 #### Contact skin
 
@@ -754,9 +754,9 @@ Gap beneath a support that begins on the part. It cannot fix a scar above the to
 - **OrcaSlicer** · Top interface layers
 - **Bambu Studio** · Top interface layers
 
-Counts versus mm. In Cura inspect roof-specific overrides and resulting layers.
+Check layers versus mm. In Cura, check roof overrides and count the layers in preview.
 
-For an underside that sags and also welds in spots, look for an uneven or unstable support first. Compare one cropped shelf at two actual gaps.
+A shelf can sag in one spot and weld in another. Check for wobbly or uneven support. Print just that shelf at two gaps you can see in preview.
 
 [PrusaSlicer 2.9.4](https://github.com/prusa3d/PrusaSlicer/blob/version_2.9.4/src/libslic3r/PrintConfig.cpp) · [UltiMaker Cura](https://github.com/Ultimaker/Cura/blob/main/resources/definitions/fdmprinter.def.json) · [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer/blob/main/src/libslic3r/PrintConfig.cpp) · [Bambu Studio](https://github.com/bambulab/BambuStudio/blob/master/src/libslic3r/PrintConfig.cpp)
 
@@ -766,7 +766,7 @@ For an underside that sags and also welds in spots, look for an uneven or unstab
 
 **Fit and contact**
 
-Use a dimensioned coupon. Compare the base, mid-height, holes and outside outline before deciding which contour to change.
+Measure a test piece with known dimensions. Try the base, halfway up, inside a hole and around the outside. Which one’s off?
 
 #### Base flare
 
@@ -775,7 +775,7 @@ Use a dimensioned coupon. Compare the base, mid-height, holes and outside outlin
 - **OrcaSlicer** · Elephant foot compensation
 - **Bambu Studio** · Elephant foot compensation
 
-In Cura shrink with a negative initial expansion. Positive compensation commonly shrinks the foot elsewhere.
+Shrink the foot with negative initial expansion in Cura, often positive compensation elsewhere.
 
 #### Outer outline
 
@@ -784,7 +784,7 @@ In Cura shrink with a negative initial expansion. Positive compensation commonly
 - **OrcaSlicer** · X-Y contour compensation
 - **Bambu Studio** · X-Y contour compensation
 
-A positive global offset can shrink voids as solid regions grow. Inspect a hole too.
+A positive global offset can grow the part and shrink the hole. Check both.
 
 #### Bore only
 
@@ -793,7 +793,7 @@ A positive global offset can shrink voids as solid regions grow. Inspect a hole 
 - **OrcaSlicer** · X-Y hole compensation
 - **Bambu Studio** · X-Y hole compensation
 
-PrusaSlicer 2.9.4 has a global XY control. For a bore alone, edit CAD. Check other slicers for hole filters.
+PrusaSlicer 2.9.4 adjusts XY globally. To change just a hole, edit CAD. Elsewhere, check hole filters.
 
 #### Brim
 
@@ -802,7 +802,7 @@ PrusaSlicer 2.9.4 has a global XY control. For a bore alone, edit CAD. Check oth
 - **OrcaSlicer** · Brim width
 - **Bambu Studio** · Brim width
 
-Enable the right adhesion type first. Check the brim-to-part gap and actual joined edges.
+Select brim first. Check the gap in preview. Which edges actually touch the brim?
 
 #### Support sides
 
@@ -811,7 +811,7 @@ Enable the right adhesion type first. Check the brim-to-part gap and actual join
 - **OrcaSlicer** · Support/object XY distance
 - **Bambu Studio** · Support/object xy distance
 
-Horizontal clearance. Excessive spacing can lose support near corners.
+Side clearance. Too much can leave a corner hanging in midair.
 
 #### Fill to wall
 
@@ -820,9 +820,9 @@ Horizontal clearance. Excessive spacing can lose support near corners.
 - **OrcaSlicer** · Infill/wall overlap
 - **Bambu Studio** · Infill/Wall overlap
 
-Check the reference width. A separate skin or solid overlap may control the gap on top.
+Check which width sets the overlap. For a top gap, look for a separate skin or solid overlap.
 
-For a 9.80 mm test bore against a 10.00 mm target, trial 0.10 mm radial enlargement. Recheck the outside contour and the tightest spot, then print a second coupon.
+Bore measures 9.80 mm instead of 10.00 mm? Try adding 0.10 mm to the radius. Print a second test. Measure the outside and the tightest spot again.
 
 [PrusaSlicer 2.9.4](https://github.com/prusa3d/PrusaSlicer/blob/version_2.9.4/src/libslic3r/PrintConfig.cpp) · [UltiMaker Cura](https://github.com/Ultimaker/Cura/blob/main/resources/definitions/fdmprinter.def.json) · [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer/blob/main/src/libslic3r/PrintConfig.cpp) · [Bambu Studio](https://github.com/bambulab/BambuStudio/blob/master/src/libslic3r/PrintConfig.cpp)
 
@@ -836,23 +836,23 @@ For a 9.80 mm test bore against a 10.00 mm target, trial 0.10 mm radial enlargem
 
 **A bracket that bends**
 
-Measure the lever arm before adding material. A short, deep section often helps more than filling a long, shallow one solid.
+Before you fill that bracket solid, reach for a ruler. A shorter arm or a little more depth can buy you a stiffer shelf.
 
 > **ROOT MOMENT** · 10 N × 60 mm · 600 N·mm
 
 > **HALF THE REACH** · 10 N × 30 mm · 300 N·mm
 
-**Trace the force**  Sketch a shelf tab fixed at one end. A downward force at the tip puts the top of the root in tension. Follow those top roads back into the mounting face. A seam or a stack of interfaces at that turn deserves attention.
+**Trace the force**  Sketch a shelf tab fixed at one end. Push down on the tip. The top stretches where the tab meets the wall. In preview, follow those top lines into the mount. Watch for a seam or a stack of layer joints right at the bend.
 
-**Estimate the trend**  For a uniform solid rectangular cantilever, root stress is 6FL/(bh²). F is tip force, L is reach, b is width and h is vertical depth. In N and mm the result is N/mm², or MPa.
+**Estimate the trend**  For a solid rectangular arm fixed at one end, root stress = 6FL/(bh²). F is tip force, L the reach, b the width and h the depth. Use N and mm to get N/mm², or MPa.
 
-**Try a section**  With F = 10 N, L = 60 mm, b = 20 mm and h = 6 mm, ideal stress is 5 MPa. At 9 mm depth it falls to about 2.22 MPa. In the same ideal beam, tip deflection scales with L³/h³ at fixed width and material.
+**Try a section**  Try F = 10 N, L = 60 mm, b = 20 mm and h = 6 mm. That gives 5 MPa. At 9 mm deep, it drops to about 2.22 MPa. Ideal tip deflection scales with L³/h³ at fixed width, material and load.
 
-**Apply it to a print**  A sparse shell lacks a solid section. Treat those numbers as a comparison only. Add a root radius, move the load inward or deepen the section. Inspect continuous walls through the bend in preview.
+**Apply it to a print**  A sparse core changes the answer. Use the math to compare shapes. Round the root, move the load inward or deepen the arm. Check that wall lines run through the bend in preview.
 
-**Verify**  Print two versions for a low-risk fixture. Hold orientation and material constant. Measure tip displacement under the same modest load and after unloading. Reject any that crack or retain unacceptable set.
+**Verify**  For a low-risk fixture, print both shapes in the same material and orientation. Measure tip movement under the same light load and again after unloading. Reject cracks or too much permanent bend.
 
-These equations assume a slender, elastic, homogeneous beam. A printed bracket with holes, creep and layer interfaces needs testing. The example gives no load rating.
+The math assumes a slender, uniform, elastic beam. Holes, creep and layer joints matter. Test the print. The example gives no load rating.
 
 [MIT · Beam deflection](https://web.mit.edu/course/3/3.11/www/modules/bdisp.pdf) · [MIT · Beam stress](https://web.mit.edu/course/3/3.11/www/modules/bstress.pdf) · [Prusa · Part orientation](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135)
 
@@ -862,23 +862,23 @@ These equations assume a slender, elastic, homogeneous beam. A printed bracket w
 
 **Creep, heat and relaxation**
 
-A hook can keep bending under constant weight. A clip held at one opening can lose its grip even when its shape appears unchanged.
+Hang the same coat on the same hook all winter and the hook can keep bending. A clip can lose its grip without changing shape.
 
 > **FIXED FORCE** · Watch displacement · Creep
 
 > **FIXED OPENING** · Watch clamping force · Relaxation
 
-**Define failure first**  For a cable tray, set a maximum sag before it touches anything. For a clip, choose the minimum retention you can accept. Define the warmest expected environment and how long the load stays on.
+**Define failure first**  How far can the cable tray sag before it touches something? How much grip does the clip need? Write down those limits, the highest temperature you expect and how long it has to carry the load.
 
-**Run a screen**  Use a sacrificial duplicate in a low-risk fixture. Mark a reference point and measure unloaded, just after loading, then at 1 hour, 24 hours and 7 days. Record ambient conditions and use a control at room temperature.
+**Run a screen**  Mount a spare where failure does no harm. Mark a point and measure there unloaded, just after loading and again at 1 hour, 24 hours and 7 days. Log the conditions. Keep a loaded twin at room temperature.
 
-**Read the curve**  Immediate movement is the initial deflection. Additional movement under the same load is creep. If sag goes from 0.6 to 1.4 mm, the extra 0.8 mm matters. Measure again after removing the load and allowing recovery.
+**Read the curve**  The first bend is the initial deflection. If sag then grows from 0.6 to 1.4 mm under the same weight, the extra 0.8 mm is creep. Take the weight off, give the part time to recover and measure again.
 
-**Read a data sheet**  Glass transition describes a change in polymer mobility. Heat deflection temperature reports a specified deflection under a stated test load. Neither sets a continuous service limit for a printed hook. Compare matched test methods and stresses.
+**Read a data sheet**  As a plastic warms through its glass transition, polymer chains move more freely. Heat deflection temperature is the temperature at which a sample bends a set amount under a stated load. Neither gives a hook’s continuous service limit. Compare like tests and stresses.
 
-**Change the design**  Shorten the arm, enlarge the load-bearing area, add a stop or transfer sustained clamping to a spring or metal fastening system. Repeat at realistic humidity for moisture-sensitive polymers.
+**Change the design**  Shorten the arm, spread the load or add a stop. Let a spring or metal fastener do the long-term clamping. If the plastic absorbs moisture, repeat the test at the humidity it will see in use.
 
-A week of stable readings does not establish a multi-year life. If failure can injure someone, use rated hardware. Never heat test parts in food equipment.
+One steady week can’t predict years of use. Use rated hardware if failure could hurt someone. Keep heat tests out of food equipment.
 
 [MIT · Viscoelasticity](https://web.mit.edu/course/3/3.11/www/modules/visco.pdf) · [HDT overview](https://en.wikipedia.org/wiki/Heat_deflection_temperature)
 
@@ -888,23 +888,23 @@ A week of stable readings does not establish a multi-year life. If failure can i
 
 **A latch that cracks after use**
 
-A single hard pull tests one event. A repeatedly flexed arm can fail at a lower load, especially at a sharp root or a layer boundary.
+A latch may survive one heroic tug and crack after many gentle clicks. Start where the arm meets the body, especially at a sharp corner.
 
 > **SAME DEFLECTION** · 20 mm arm · Reference strain
 
 > **LONGER ARM** · 30 mm arm · About 44% of reference
 
-**Mark the first damage**  Inspect the root under side light. A white hinge line, a growing crack or a visible opening between layers is a reason to stop. Mark the build direction on a spare.
+**Mark the first damage**  Shine a lamp across the root. Stop if you see a white crease, a spreading crack or daylight between layers. Mark the build direction on a spare for comparison.
 
-**Separate two failures**  Keep one clip closed for the same time that you cycle another. Falling grip on the parked clip suggests stress relaxation. Cracks that appear with cycles suggest fatigue. Both processes can occur together.
+**Separate two failures**  Leave one clip closed while you open and close its twin. If the untouched clip loses grip, suspect stress relaxation. If the other cracks with repeated use, suspect fatigue. A clip can suffer from both.
 
-**Reduce strain**  For a slender rectangular cantilever with a small imposed end deflection d, surface strain at the root is approximately 1.5hd/L². At unchanged thickness h and opening d, increasing length from 20 to 30 mm gives (20/30)² ≈ 0.44.
+**Reduce strain**  For a slender rectangular arm fixed at one end with small tip travel d, root surface strain ≈ 1.5hd/L². Keep thickness h and opening d fixed. Lengthening the arm from 20 to 30 mm cuts strain to (20/30)² ≈ 0.44 of the original.
 
-**Avoid the stiffening trap**  A thicker arm can help under fixed force. For a latch forced through a fixed opening, more thickness can increase root strain. Use a longer free arm, a smooth radius, a ramp and a stop that limits overtravel.
+**Avoid the stiffening trap**  A thicker arm can help under a fixed load. Make it bend the same distance, though, and root strain can rise. Try a longer free arm, a rounded root, a gentle ramp and a stop to limit travel.
 
-**Test repeatably**  Cycle spare clips through the actual opening at a consistent rate. Compare retention and cracks at 10, 50 and 100 cycles, then extend to the intended duty. Those checkpoints are examples. Retest several copies.
+**Test repeatably**  Use the real opening and a steady pace. Try checking grip and cracks at 10, 50 and 100 cycles, then carry on to the intended service life. Repeat with several spares. One unusually good clip can flatter a design.
 
-Keep the mating part, print orientation and temperature fixed for the comparison. Large rotations and tapered arms fall outside the simple beam estimate.
+Keep the mating part, print orientation and temperature the same. The simple beam estimate breaks down for large rotations and tapered arms.
 
 [MIT · Fatigue](https://web.mit.edu/course/3/3.11/www/modules/fatigue.pdf) · [Prusa · Part orientation](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135)
 
@@ -914,23 +914,23 @@ Keep the mating part, print orientation and temperature fixed for the comparison
 
 **Holes, inserts and joint fit**
 
-Decide whether the geometry guides motion, locates a part or carries clamp load. Each needs a different test piece.
+A hinge has to turn. A threaded insert had better stay put. Start with a test piece that asks the right question.
 
 > **6.00 mm PIN** · 6.40 mm bore · 0.20 mm per side
 
 > **5 mm INSERT** · 0.5 mm thread pitch · 6 mm depth example
 
-**Check the worst pair**  A pin measured from 5.98 to 6.05 mm and a bore from 6.21 to 6.32 mm have a tightest diametral gap of 6.21 − 6.05 = 0.16 mm. That leaves about 0.08 mm per side when centered. Check ovality and both entrances.
+**Check the worst pair**  Your pin measures 5.98 to 6.05 mm. Your bore measures 6.21 to 6.32 mm. At the tightest fit, 6.21 − 6.05 = 0.16 mm across, or about 0.08 mm per side when centered. Check for oval holes and tight spots at both ends.
 
-**Choose a thread**  For repeated service, compare a captive nut, a through bolt with a washer or a threaded insert. A direct screw into plastic can be fine for occasional assembly. Use the screw supplier’s pilot dimensions and test for splitting.
+**Choose a thread**  Expect to open the case often? Try a captive nut, a through-bolt with a washer or a threaded insert. For occasional use, a screw straight into plastic may do. Start with its maker’s pilot size and check for splits.
 
-**Size the pocket**  Use the specific insert drawing for bore, taper and boss diameter. SPIROL’s heat-insert guidance calls for depth at least the insert length plus two thread pitches. For 5 mm length and 0.5 mm pitch, that is 6 mm. Confirm screw clearance separately.
+**Size the pocket**  Use the insert drawing for bore, taper and boss diameter. For heat inserts, SPIROL calls for a hole at least the insert length plus two thread pitches deep. A 5 mm insert with 0.5 mm pitch needs 6 mm. Check screw clearance too.
 
-**Inspect a spare**  Use a controlled insertion tool and follow the manufacturer’s process. Let the boss cool. Look for displaced material at the bore bottom, an expanded outer wall, tilt and cracks. Inspect a cutaway spare if needed.
+**Inspect a spare**  Use a controlled insertion tool as the maker directs. Let the boss cool. Check for plastic pushed into the bottom, a swollen wall, a tilted insert or cracks. A cutaway spare lets you see what happened inside.
 
-**Check the assembly**  Seat the screw without bottoming. Verify the joint clamps at the intended stack height. Mark the fastener and insert separately so you can spot rotation, then repeat assembly on a spare.
+**Check the assembly**  With the real parts stacked up, make sure the screw clamps them before it bottoms out. Mark the screw and insert separately so you can tell which one turned. Repeat on a spare.
 
-Use the fit ladder on 51 for sliding parts. Use a separate boss coupon for inserts. A loose pilot that passes a pin test may let an insert spin.
+Try the fit ladder on 51 for sliding parts. Print a separate boss for inserts. A loose pilot can let the insert spin.
 
 [SPIROL · Insert holes](https://www.spirol.com/resources/white-papers/how-to-design-the-proper-hole-for-heat-ultrasonic-inserts/) · [Formlabs · Threads](https://formlabs.com/blog/adding-screw-threads-3d-printed-parts/)
 
@@ -944,23 +944,23 @@ Use the fit ladder on 51 for sliding parts. Use a separate boss coupon for inser
 
 **Prusa first-layer diagnosis**
 
-Start with the installed sensing system. The MK3S+ and MK4S establish their first-layer reference differently.
+The MK3S+ senses the sheet with a probe. The MK4S touches it with the nozzle. Start with whatever finds the bed.
 
 > **MK3S+** · Probe + sheet profile · Live Adjust Z
 
 > **MK4S / CORE One** · Nozzle contact · Check the tip first
 
-**MK3S+ after a sheet swap**  Confirm the selected steel sheet profile matches the installed sheet. A textured sheet can differ in thickness from smooth PEI. Run First Layer Calibration for the active sheet. Never borrow another printer’s offset.
+**MK3S+ after a sheet swap**  Match the active steel sheet profile to the sheet on the bed. Textured steel sheets can differ in thickness from smooth PEI. Run First Layer Calibration for this sheet. Leave the neighbor’s Z offset on their printer.
 
-**Read the square**  Round separate roads need a smaller gap. Furrows need a larger one. On the MK3S+ a more negative Live Adjust Z brings the nozzle closer. Move in small steps and inspect the filled patch. Save the result for that sheet.
+**Read the square**  Separate round lines? Close the gap. Plowed furrows? Open it. On the MK3S+, a more negative Live Adjust Z brings the nozzle closer. Take small steps, watching the filled square. Save the result for that sheet.
 
-**MK4S or CORE One**  The nozzle contacts the sheet during probing. A cold remnant on the tip can change the contact point. Confirm the sheet sits flat and inspect the nozzle and cleaning area using the model-specific procedure.
+**MK4S or CORE One**  Here the nozzle itself feels for the sheet. Even a cold speck on the tip can touch first. Check that the sheet sits flat. Follow your model’s procedure to inspect the nozzle and cleaning area.
 
-**Cleaning failed**  For MK4S #26834 or CORE One #31834, inspect for residue and use the wizard’s purge and retry when offered. Repeated failure warrants the manufacturer’s nozzle and loadcell checks. Avoid forcing a manual offset to hide a sensing error.
+**Cleaning failed**  For MK4S #26834 or CORE One #31834, check for residue. Use the wizard’s purge and retry if offered. If it happens again, follow Prusa’s nozzle and loadcell checks. A manual offset can hide the sensing fault.
 
-**Confirm**  Print the five patches on 49. All five should stay attached and peel intact without deep grooves. If only one fails, examine the seating surface and the same location on a second compatible sheet.
+**Confirm**  Print the five patches on 49. All five should stick and peel off whole, without deep grooves. One bad patch? Check underneath the sheet and try the same spot on a second compatible sheet.
 
-These paths cover stock sensing hardware. A retrofit probe or modified firmware changes the procedure. Consult the specific machine’s service guide before disassembly.
+These checks assume stock hardware. A retrofit probe or custom firmware may change the steps. Read your machine’s service guide before taking it apart.
 
 [i3 first layer](https://help.prusa3d.com/article/first-layer-calibration-i3_112364) · [Nozzle cleaning](https://help.prusa3d.com/article/nozzle-cleaning-failed_689429)
 
@@ -970,23 +970,23 @@ These paths cover stock sensing hardware. A retrofit probe or modified firmware 
 
 **MMU3 stops during a load**
 
-Follow one strand from reel through buffer and selector to the extruder. The first sensor that misses it narrows the search.
+Follow the strand from reel to buffer to selector to extruder. Which sensor was the first to miss the tip?
 
 > **#04101** · FINDA missed arrival · Check selector
 
 > **#04103** · Extruder missed arrival · Check downstream
 
-**Record first**  Note the failed slot, whether this was loading or unloading and the exact code. Observe where the tip stopped before withdrawing it. Use the printer’s recovery menu and keep clear of moving selectors and gears.
+**Record first**  Note the slot, load or unload, and full error code. Before pulling the strand back, look where its tip stopped. Use the printer’s recovery menu. Keep clear of moving gears and the selector.
 
-**#04101 · upstream**  The selector sensor did not report arrival. Trace reel drag, buffer loops, input tube bends and drive grip. Inspect the selector for fragments or fine strings and confirm it aligns with the requested slot.
+**#04101 · upstream**  The selector sensor missed the tip. Look for spool drag, tangled buffer loops, tight tube bends or a drive losing grip. Check that the selector lines up with the slot and is clear of scraps and fine strings.
 
-**#04103 · downstream**  The extruder sensor did not trigger during load. Check that the tip leaves the selector and passes through the long PTFE tube. Inspect the tip for swelling or a hook. If the strand arrives but is not detected, use the model’s sensor test.
+**#04103 · downstream**  The extruder sensor didn’t trip. Did the tip leave the selector and clear the long PTFE tube? Look for a hook or a swollen end. If the tip arrived but the sensor missed it, run your machine’s sensor test.
 
-**One slot or every slot?**  Use the same known-good compatible material on a second path. One failing slot favors local drag or alignment. A failure shared by all slots points toward the shared selector, outlet path or extruder. Change one factor at a time.
+**One slot or every slot?**  Try a spool you trust in two compatible slots. If only one fails, check that path for drag or misalignment. If all fail, look at the shared selector, outlet path and extruder. Change one thing at a time.
 
-**Recover**  Follow the prompt to clear the path and reload. Confirm the expected sensor transitions and a steady purge. Test several changes in both directions on a small two-color block before restarting a long job.
+**Recover**  Follow the prompts to clear the path and reload. Check that each sensor changes state and the purge runs steadily. Print a small two-color block with several swaps each way before restarting a long job.
 
-A failure to clear during unload has a different diagnostic path. Match the complete code. Never defeat a sensor or keep driving a jammed strand.
+A strand that won’t clear during unload needs its own checks. Match the full code. Never bypass a sensor or drive a jammed strand harder.
 
 [MMU #04101](https://help.prusa3d.com/article/finda-didnt-trigger-04101-mmu_393894) · [MMU #04103](https://help.prusa3d.com/article/filament-sensor-didnt-trigger-04103-mmu_394514) · [FINDA check](https://help.prusa3d.com/article/finda-setup-and-troubleshooting_2250)
 
@@ -996,23 +996,23 @@ A failure to clear during unload has a different diagnostic path. Match the comp
 
 **Bambu Studio preflight**
 
-A project can open with a plausible process name and still target another printer. These examples use the stock 0.4 mm profiles.
+The name on the process can fool you. Check the printer field first. These examples use stock 0.4 mm profiles.
 
 > **A1** · GM030 · Standard @BBL A1
 
 > **P1S / X1 Carbon** · GM014 / GM001 · May share X1C process
 
-**Identify the machine**  Choose the physical machine and installed nozzle before importing overrides. The P1S profile reviewed here uses a 0.20mm Standard @BBL X1C process. The process suffix alone does not identify the selected machine.
+**Identify the machine**  Pick the printer and fitted nozzle before importing overrides. The P1S profile here uses 0.20mm Standard @BBL X1C. That suffix tells you which process you’ve got. Check the printer field to see which machine you’ve selected.
 
-**Check the plate**  Confirm the plate selected in the slicer matches the installed surface. In the reviewed P1S and X1 Carbon profiles, a front-corner exclusion spans 18 × 28 mm. The reviewed A1 profile has no such exclusion. Respect the current preview, including purge and brim.
+**Check the plate**  Match the selected plate to the one on the bed. The P1S and X1 Carbon profiles here reserve an 18 × 28 mm patch in a front corner. The A1 profile here leaves it free. Inspect the current preview, right out to the brim and purge lines.
 
-**Map the material**  For AMS or AMS lite, compare actual spool, material preset and slot at send time. A matching color can hide a polymer mismatch. Verify feeder compatibility for the exact grade. Use the supported external path when required.
+**Map the material**  Two black spools can hold very different plastics. For AMS or AMS lite, match each reel to its preset and slot before sending. Check that the feeder takes that grade. Use the approved external path if required.
 
-**Isolate a failed path**  For repeated feed errors, record the exact device message and slot. Follow its unload procedure. Compare an approved known-good spool in that path and the suspect spool in another compatible path. Do not bypass a block with force.
+**Isolate a failed path**  If feeding fails again, note the exact message and slot. Follow the unload procedure. Try a compatible spool you trust in that slot, then the suspect spool in another compatible slot. Never force a blockage.
 
-**Confirm**  Review preview by filament. Check the first tool, every color assigned to an object and the tower location. Run a small two-color example before sending the full plate. Recheck mapping after moving a reel.
+**Confirm**  Preview by filament. Check the first tool, the color on each object and the tower position. Print a small two-color sample before filling the bed. Moved a reel? Check the slot assignments again.
 
-Profile names and exclusions come from the linked Bambu Studio definitions. Your installed version and physical hardware take precedence. These are preflight checks, not disassembly instructions.
+Names and reserved areas come from the linked Bambu Studio profiles. Follow your installed version and hardware. These checks need no disassembly.
 
 [A1 preset](https://github.com/bambulab/BambuStudio/blob/master/resources/profiles/BBL/machine/Bambu%20Lab%20A1%200.4%20nozzle.json) · [P1S preset](https://github.com/bambulab/BambuStudio/blob/master/resources/profiles/BBL/machine/Bambu%20Lab%20P1S%200.4%20nozzle.json) · [X1C preset](https://github.com/bambulab/BambuStudio/blob/master/resources/profiles/BBL/machine/Bambu%20Lab%20X1%20Carbon%200.4%20nozzle.json) · [Bambu Studio](https://github.com/bambulab/BambuStudio/blob/master/src/libslic3r/PrintConfig.cpp)
 
@@ -1022,23 +1022,23 @@ Profile names and exclusions come from the linked Bambu Studio definitions. Your
 
 **Color bleed after a swap**
 
-In a single shared nozzle, melted pigment remains in the path. Diagnose color carryover separately from thin or broken restart lines.
+A shared nozzle can leave a gray stripe in your white print. Check the line width before spending another gram on flushing.
 
 > **BLACK → WHITE** · 80 out + 70 in · 150 mm³
 
 > **WHITE → BLACK** · 20 out + 30 in · 50 mm³
 
-**Read the transition**  Print a small dark → light → dark block with compatible materials. A full-width gray line fading into white suggests residual pigment. A gap, rough start or loose strand suggests delivery or pressure recovery.
+**Read the transition**  Print a little dark → light → dark block with compatible materials. A full-width gray line fading to white suggests leftover pigment. A gap, ragged start or loose strand points to feed or pressure recovery.
 
-**Find the cell**  In PrusaSlicer’s MMU example, read the outgoing filament down the left and incoming filament across the top. Its two illustrative totals differ by a factor of three. Check the direction labels in your own flushing or purging matrix.
+**Find the cell**  In PrusaSlicer’s MMU example, find the color you’re leaving down the left and the one you’re loading across the top. Reverse the trip and the total changes threefold. Read the direction labels on your own purge or flush table.
 
-**Tune one direction**  Hold the tower and material profiles fixed. Increase only the contaminated transition in a small documented increment. Compare the first visible light lines under the same lamp. Keep the lowest clean repeatable value with margin.
+**Tune one direction**  Keep tower and filament profiles fixed. Raise the flush volume one small step in the problem direction only. Note the change. Compare the first pale lines under one lamp. Find the lowest repeatably clean setting and leave a little margin.
 
-**Prime versus purge**  Purging exchanges the melt. A prime tower helps stabilize delivery after the change. Check the prime tower and feed path for gaps before increasing color flush. In Bambu Studio, flushing into infill can show through pale shells.
+**Prime versus purge**  Purging replaces old melt. The prime tower helps steady the flow. If you see gaps, check the tower and feed path before raising flush volume. In Bambu Studio, color flushed into infill can show through a pale wall.
 
-**Protect structural walls**  Avoid mixing unvalidated polymers in a loaded part. A support interface material that releases easily can weaken a structural road. For a cosmetic trial, compare waste mass, time and visible contamination in preview and on the sample.
+**Protect structural walls**  Keep untested polymer mixes out of loaded parts. A support interface that peels away nicely can weaken a wall. For a cosmetic trial, compare time and waste estimates with the print, then inspect it for color bleed.
 
-The numbers above illustrate Prusa’s calculation. Do not copy them as universal settings. Transparent, white and strongly pigmented grades need their own transitions.
+These numbers illustrate Prusa’s math. Test your own color pairs, especially with clear, white or deeply pigmented filament.
 
 [Purge matrix](https://help.prusa3d.com/article/purging-volumes-mmu_125097) · [Wipe tower](https://help.prusa3d.com/article/wipe-tower_125010) · [Bambu Studio](https://github.com/bambulab/BambuStudio/blob/master/src/libslic3r/PrintConfig.cpp)
 

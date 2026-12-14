@@ -1,64 +1,66 @@
-# What makes a bench book useful?
+# A shelf worth borrowing from
 
-This is a selective editorial review of eleven works using public previews, publisher summaries, author sites, tables of contents and excerpts. It makes no sales ranking or claim of a cover-to-cover review. Each application is an original workshop exercise or editorial decision. No author endorsement is implied.
+There’s a good way to judge a workshop book. Look for the page that won’t lie flat because somebody tucked a drill gauge, a scrap of veneer or a folded sketch inside. That’s the page we hope you find here.
+
+These eleven books informed the exercises below. We used public previews, excerpts, indexes, author sites and publisher descriptions. The exercises are our own. None of the authors has endorsed them.
 
 ### [Open Circuits](https://nostarch.com/open-circuits)
 
-Pair an enlarged detail with a reason to care about it. [See page 117](WORKSHOP.md#p117).
+Look under the roof of a print and follow the first strand across the gap. [See page 117](WORKSHOP.md#p117).
 
 ### [Every Tool’s a Hammer](https://www.simonandschuster.com/books/Every-Tools-a-Hammer/Adam-Savage/9781982113483)
 
-Prove the doubtful joint while everything is reversible. [See page 118](WORKSHOP.md#p118).
+Let a piece of cardboard tell you where the hinge belongs. [See page 118](WORKSHOP.md#p118).
 
 ### [The Anarchist’s Tool Chest](https://lostartpress.com/products/the-anarchists-tool-chest)
 
-Build a kit around the operations it must perform. [See page 119](WORKSHOP.md#p119).
+Decide which tools have earned the space beside your vise. [See page 119](WORKSHOP.md#p119).
 
 ### [507 Mechanical Movements](https://507movements.com/)
 
-Index ideas by the motion a designer needs. [See page 120](WORKSHOP.md#p120).
+Draw a circle, then see how to turn it into a back-and-forth stroke. [See page 120](WORKSHOP.md#p120).
 
 ### [Make: Design for CNC](https://www.makershed.com/products/make-design-for-cnc)
 
-Grow one verified joint into a family of parts. [See page 121](WORKSHOP.md#p121).
+Take a good corner joint with you to the next project. [See page 121](WORKSHOP.md#p121).
 
 ### [Making Embedded Systems](https://www.oreilly.com/library/view/making-embedded-systems/9781098151539/)
 
-Isolate an algorithm from the hardware that runs it. [See page 122](WORKSHOP.md#p122).
+Catch a button misbehaving. Replay the bounce without the button. [See page 122](WORKSHOP.md#p122).
 
 ### [The Design of Everyday Things](https://www.nngroup.com/books/design-everyday-things-revised/)
 
-Put feedback where the hand expects an answer. [See page 123](WORKSHOP.md#p123).
+Hand your invention to a friend. Resist the urge to explain it. [See page 123](WORKSHOP.md#p123).
 
 ### [Make: Wearable Electronics](https://www.makershed.com/products/make-wearable-electronics)
 
-Learn the material on a swatch before a full build. [See page 124](WORKSHOP.md#p124).
+Try three switches on an old cuff before you commit a whole sleeve. [See page 124](WORKSHOP.md#p124).
 
 ### [The Art of Electronics](https://artofelectronics.net/)
 
-Turn a bad circuit into a lesson in diagnosis. [See page 106](WORKSHOP.md#p106).
+Find out why closing the lid makes the light go out. [See page 106](WORKSHOP.md#p106).
 
 ### [Engineers Black Book](https://www.engineersblackbook.com/)
 
-Give a working table a page that stays flat. [See page 85](WORKSHOP.md#p85).
+Give the chart you use most a page of its own. [See page 85](WORKSHOP.md#p85).
 
 ### [Drawing on the Right Side of the Brain](https://www.drawright.com/)
 
-Study the space between edges as carefully as the object. [See page 117](WORKSHOP.md#p117).
+Look at the shape of the gap between two edges. [See page 117](WORKSHOP.md#p117).
 
-## How these ideas changed the book
+## Why the book opens three ways
 
-**Finding an answer**  The compact reference tables in Engineers Black Book and the illustrated index of 507 Mechanical Movements suggest different ways in. Page 85 starts with verbs. Page 128 starts with nouns. For a visible failure, pages 58–59 start with a photograph.
+“Why are there hairs all over my print?” is a perfectly good question. A book that only files the answer under *retraction* makes you learn the vocabulary before you can ask it.
 
-**Reading a picture**  Open Circuits gives technical details room to be seen. The inspection exercise on page 117 pairs a full view with a detail. The exercise echoes the observation practice associated with Betty Edwards. It does not depend on claims about brain lateralization.
+So there are three ways in. Start with a [picture](ATLAS.md#photo-index), a [job](WORKSHOP.md#p85), or a [word you already know](WORKSHOP.md#p128). The photographs borrow a lesson from *Open Circuits*. Get close enough to see the interesting bit, then step back far enough to see where it belongs.
 
-**Learning by testing**  The exercise-led approach of Make: Wearable Electronics and the furniture projects in Make: Design for CNC inspired swatches and full corner tests. A fastener test or a failed swatch can be a finished exercise in its own right.
+The workshop studies start small on purpose. A swatch lets you spend a cuff on a bad idea and keep the shirt. A cardboard hinge shows where the cable catches while you can still move the hinge with a thumb.
 
-**Repair and diagnosis**  Christopher Schwarz’s constrained tool kit, Adam Savage’s reversible fastening, Horowitz and Hill’s bad circuits, Elecia White’s focus on system boundaries and Don Norman’s visible feedback lead to one test for the case project. Can another person switch it on, diagnose it and open it again?
+## Give the index a workout
 
-## Test the binder
+Put the sheet with pages 85–86 up front. Hand the closed binder to a friend and ask one of the questions below. Keep the page numbers to yourself. Time how long it takes to point at the first useful check. Jot down the first wrong turn, especially the words your friend used. Those belong in the next index.
 
-Put the 85–86 sheet at the front. Give someone one task at a time without giving them the technical term. Start the clock with the cover closed. Stop when they point at the first actionable check. Record time, first wrong turn and any missing synonym. Try three tasks on paper and three in the phone reader, then swap with a new reader. The design target is 30 seconds per lookup. No timed human trials have been run.
+The target is 30 seconds per lookup. We haven’t timed a reader yet.
 
 - Threads between posts → 10 or 66
 - Faster print without losing fit → 94
@@ -69,7 +71,7 @@ Put the 85–86 sheet at the front. Give someone one task at a time without givi
 
 ## Technical evidence
 
-The links on each workshop page identify background sources. Worked dimensions, trials, CAD examples and numerical scenarios are editorial examples. Treat the gear, circuit-board and boss studies as explanatory illustrations. The beacon rendering uses the supplied STL geometry. The electrical projects cover isolated low-voltage circuits only. No machine, materials or assembly was physically tested.
+Tap the source names at the foot of each workshop page for the technical background. The worked numbers are examples. Check them against your hardware. The gear, circuit board and mounting boss illustrations simplify the details. The beacon picture uses the actual STL geometry in the kit. The electrical projects cover isolated low-voltage circuits only. We checked the files digitally and haven’t built or bench-tested the hardware.
 
 - [Adafruit • Breadboard](https://learn.adafruit.com/breadboards-for-beginners/breadboards) · 97
 - [Adafruit • I²C](https://learn.adafruit.com/working-with-i2c-devices/pull-up-resistors) · 102
@@ -100,3 +102,8 @@ The links on each workshop page identify background sources. Worked dimensions, 
 - [ISO metric threads](https://www.engineeringtoolbox.com/metric-threads-d_777.html) · 108
 - [Adafruit • Motor](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/transistors) · 103
 - [Wood Database](https://www.wood-database.com/wood-articles/dimensional-shrinkage/) · 112
+
+
+## Type and illustration
+
+The cover and little workshop robot are AI-generated illustrations. The fault atlas keeps the [original photographs and their credits](ATLAS.md). The lettering uses Fraunces, Source Sans 3, Source Serif 4, IBM Plex Mono, Barlow Condensed and Caveat. See the [font licenses](type-licenses).

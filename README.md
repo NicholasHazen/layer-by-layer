@@ -1,15 +1,22 @@
 # Layer by Layer
-**A maker’s desk reference · Edition 4**
+**3D printing, electronics & the fine art of fixing things · Edition 5**
 
-[Find a task](WORKSHOP.md#p85) · [Match a failed print](ATLAS.md#photo-index) · [Browse A–Z](WORKSHOP.md#p128) · [Book research](BOOKS.md)
+[Open the book](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Find a task](WORKSHOP.md#p85) · [Match a failed print](ATLAS.md#photo-index) · [Browse A–Z](WORKSHOP.md#p128)
 
-[![Printed enclosure and circuit board](workshop/case.jpg)](WORKSHOP.md#p87)
+[![A little robot and a bench lamp size each other up in the workshop](images/bench.png)](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf)
 
-[128-page binder PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Desk index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Desk-index.pdf) · [Workshop supplement 85–128](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop.pdf) · [Search offline](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip)
+Pull up a stool. If you’ve got a print in two pieces, keep both halves. If you’ve got a drawer full of unlabeled parts, welcome to the club.
 
-On iPhone, open the PDF in Safari and use Share → Save to Files. Tap the cover to open the task index. For local browser search, extract the offline ZIP and open index.html in a browser that runs local scripts.
+The [desk index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Desk-index.pdf) is the place to start when you know what you want to do. If you’re here for a good rummage, try the [workshop studies](WORKSHOP.md#p117). You can make a moving mechanism with a strip of card and a couple of paper fasteners.
 
-Print US Letter, duplex, flip on the long edge. Punch the wide margin. Move the 85–86 sheet just behind the cover sheet and leave page 128 at the back. For an existing edition 3 binder print the 22-sheet supplement only.
+### Set up your copy
+
+- **On iPhone**  Open the [128-page PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) in Safari and choose Share → Save to Files. Tap the cover illustration to open the task index.
+- **At the bench**  Print US Letter, double-sided, flipping on the long edge. Punch the wide margin. Slip the sheet with pages 85–86 behind the cover sheet. Leave the A–Z at the back.
+- **For the binder**  Print the [three bookmarks and twelve tabs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Bench-cards.pdf) on a single sheet of card stock. Pick the tabs you’ll reach for with glue on your fingers.
+- **Offline**  Unzip the [searchable reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip) and open index.html in a browser that runs local scripts. Try “stringing,” “solder,” or a photo code such as F07.
+
+[Book notes](BOOKS.md) · [Workshop chapters 85–128](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop.pdf) · [Fillable bench sheets](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf)
 
 | I want to… | Pages |
 |---|---|
@@ -24,7 +31,7 @@ Print US Letter, duplex, flip on the long edge. Punch the wide margin. Move the 
 | [Try a master study](WORKSHOP.md#p117) | 117–124 |
 | [Build a desk beacon](WORKSHOP.md#p125) | 125–126 |
 
-[Project kit](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-kit.zip) · [Editable CAD, models and Arduino sketch](kit) · [Printable tests](tests) · [Fillable logs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf) · [Photo supplement 57–84](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Photo-Atlas.pdf)
+[Project kit](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-kit.zip) · [Editable CAD, models and Arduino sketch](kit) · [Printable tests](tests) · [Photo supplement 57–84](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Photo-Atlas.pdf)
 
 ### Print troubleshooting
 
@@ -99,7 +106,7 @@ Photos by Lithanium, Fredo Corleone and Tinkerman255 · [CC BY-SA 4.0](https://c
 
 ## 04 · Match the print
 
-Choose the closest surface or outline. Follow its page number to tell similar defects apart.
+Hold your print beside the pictures. Follow the closest match to its page.
 
 [![First-layer gaps](images/112364_2.jpg)](#page-8)  
 [First-layer gaps · 8](#page-8)
@@ -126,24 +133,24 @@ Choose the closest surface or outline. Follow its page number to tell similar de
 [Ringing · 46](#page-46)
 
 **Loose parallel roads**  
-If strands separate when you lift the patch, check the nozzle gap on page 8.
+If the patch unravels as you peel it, check the nozzle gap on page 8.
 
 **Tilted base**  
-If the first layer was sound and a corner lifted later, check shrinkage on page 9.
+A corner stayed put at first, then crept up. Try the shrinkage checks on page 9.
 
 **Threads in space**  
-Compare the paths of the hairs with travel moves on page 10.
+Trace each wisp back to a travel move on page 10.
 
 **Porous walls**  
-Check whether the gaps start only on the fastest lines on page 11.
+Do the gaps start where the nozzle speeds up? Check page 11.
 
 **Displaced layers**  
-Follow one edge from bottom to top. A lasting step points to page 12.
+Run a finger up one edge. If you feel a lasting step, turn to page 12.
 
 **Sagging span**  
-Look for loops underneath the first crossing on page 13.
+Look under the first crossing for loops. See page 13.
 
-> If two faults appear together, find the lowest damaged layer. Diagnose that one first.
+> A print can have several things wrong with it. Start at the lowest damaged layer.
 
 [Contents](#contents)
 
@@ -151,27 +158,27 @@ Look for loops underneath the first crossing on page 13.
 
 ## 05 · What failed first?
 
-A nest of filament hides the useful evidence. Find the last good layer, then compare the layer above it with the sliced preview.
+The spaghetti gets all the attention. Find the last good layer under it and look one layer higher in the slicer preview.
 
 **The base moved**  
-Look for an intact model under the loose strands. If the whole base came free, inspect the underside for separated lines or a single lifted edge. Check contact on 08 and shrinkage on 09.
+Look under the tangle. If the whole print came loose, turn it over. Can you pick apart the lines? See page 8 for first contact. One curled edge? See page 9 for shrinkage.
 
 **The base stayed put**  
-Scrub to the first stray line. Does a new island appear with nothing underneath? Rotate the part or paint support there. If the slicer shows support, look for a broken tower on the plate.
+Find the stray line in preview. What should hold it up? If it starts in midair, turn the part or paint support there. If you see support in preview, look for a fallen tower on the bed.
 
 **Plastic coats the tip**  
-Cancel before the blob reaches the wires. Once cool, look for a missing first layer stuck to the underside. Plastic emerging above the heater block suggests a leak. Do not pull on buried leads.
+Cancel before the blob reaches the wires. Once cool, look under the nozzle for the missing first layer. Plastic oozing above the heater block suggests a leak. Never tug on buried wires.
 
 **It fails at one height**  
-Compare the first bad layer on two prints. If the same feature fails after you rotate the model, inspect its toolpaths. At a fixed machine height across different parts, check Z travel and cable clearance.
+Set two failures side by side. If the same feature gives up even when you rotate the part, inspect its toolpaths. If different parts fail at the same height above the bed, check Z travel and cable clearance.
 
 **It fails after an hour**  
-If different models stop feeding after similar elapsed time, inspect the heatsink fan, enclosure temperature and spool drag. A fault that clears after cooling suggests heat creep.
+Do different prints quit feeding after about the same time? Check the heatsink fan, enclosure temperature and spool drag. If cooling down buys another hour, suspect heat creep.
 
 **One object failed**  
-If object exclusion is available and the debris is clear of travel, skip that object. Cancel the job when a loose part can catch the nozzle or wipe out the neighboring models.
+If your printer can skip an object, use that option only when debris is clear of the nozzle’s path. Cancel if a loose part could catch the nozzle or knock its neighbors over.
 
-> Before clearing the plate, take one photo at bed height and one from above. Mark the front of the bed in the photo so you can map the failure back to the preview.
+> Before clearing the plate, take two photos, one at bed height and one from above. Mark the front so you can line them up with the preview later.
 
 [08 Read the first layer](#page-8) · [11 Thin walls and missing lines](#page-11) · [38 Can I save a long print?](#page-38)
 
@@ -181,27 +188,27 @@ If object exclusion is available and the debris is clear of travel, skip that ob
 
 ## 06 · From file to first layer
 
-A repeatable preflight catches errors that survive an attractive model preview. Work from the saved project whenever possible.
+A lovely preview can still turn into a very small chair. Open the saved project if you have it and check the scale first.
 
 **01  Identify**  
-Match the machine, plate, installed nozzle diameter and filament. Check the model license and units. STL has no reliable unit declaration. Measure one known dimension after import.
+Match the machine, plate, fitted nozzle size and filament. Check the model license and units. STL files don’t specify units, so measure one familiar dimension after import.
 
 **02  Orient**  
-Put a stable face down. Keep a bending load along continuous roads where possible. Keep supports away from fit surfaces. Look for cavities that would trap support.
+Put a stable face down. Align continuous lines with the main pull in a bending part. Keep supports off mating faces and out of pockets you can’t reach.
 
 **03  Slice**  
-Start with a supported profile. Check the first layer for islands, missing walls and tiny contact patches. Scrub upward to find new features starting in midair. Inspect the underside of every roof.
+Start with a supported profile. Look for tiny islands, missing walls and wobbly little feet on layer one. Scroll up. Does anything start in thin air? Check what holds up each roof.
 
 **04  Inspect moves**  
-Color the preview by speed and volumetric flow. Look for long bridges, seam positions and travel over curled tips. Check purge, brim and toolhead clearance, especially for sequential printing.
+Color the preview by speed, then volumetric flow. Find long spans, seams and travel over tips that might curl. Allow room for purge, brim and toolhead, especially if printing one part at a time.
 
 **05  Prepare**  
-Confirm enough material including purge and supports. Seat the clean plate, check the spool turns freely and clear old plastic. Use the printer’s normal homing and leveling sequence.
+Count purge and supports in your filament budget. Seat the clean plate, clear stray plastic and give the spool a turn to check for drag. Home and level as the printer requires.
 
 **06  Watch**  
-Run only trusted, compatible machine code. Watch the first perimeter and a patch of fill. Stop for dragging, bare strips or loose loops. Recheck when the first bridge or support interface prints.
+Run only trusted code for your machine. Watch the first outline and a patch of fill. Stop for dragging, bare strips or loose loops. Come back in time to see the first bridge or support interface.
 
-> Save the slicer project with profile changes. G-code alone rarely tells you why a setting was chosen.
+> Save the slicer project. Jot down why you changed that one setting. G-code leaves out the best bit.
 
 [07 Choose a starting profile](#page-7) · [21 Walls, skins and detail](#page-21) · [25 Supports that come away](#page-25)
 
@@ -211,27 +218,27 @@ Run only trusted, compatible machine code. Watch the first perimeter and a patch
 
 ## 07 · Choose a starting profile
 
-Worked example for plain PLA, a 0.4 mm nozzle and a compatible heated plate. Use the machine and filament presets when available.
+Use your printer and spool presets first. Here’s a fallback for plain PLA, a suitable heated plate and a 0.4 mm nozzle.
 
 **General purpose**  
-Try 0.20 mm layers, 0.45 mm nominal line width, three walls, five top and four bottom layers, 15% gyroid. That gives about 1.0 mm of roof and 0.8 mm of floor.
+Try 0.20 mm layers, 0.45 mm nominal line width, three walls and 15% gyroid. Five solid layers on top give about 1.0 mm of roof and four below give 0.8 mm of floor.
 
 **Temperature**  
-If the spool and plate permit, 210 °C nozzle and 60 °C bed are reasonable trial values. Keep the stock first-layer fan ramp. Change one temperature at a time.
+If the spool and plate allow it, try 210 °C at the nozzle and 60 °C on the bed. Keep the preset fan ramp for the first layers. Change one temperature at a time.
 
 **First layer**  
-Try 0.20 mm height and 20 mm/s on a conventional printer. Use normal first-layer flow. A wider first line can help contact but changes fine detail at the base.
+On a conventional printer, try 0.20 mm at 20 mm/s with normal first-layer flow. A wider first line can help it stick but may blur a small detail at the base.
 
 **Display model**  
-Try 0.12–0.16 mm layers for slopes, two walls and 10–15% fill. Preserve roof thickness as layer height falls. Place the seam behind a corner. Inspect narrow details in preview.
+Try 0.12–0.16 mm layers on curves, two walls and 10–15% fill. Add top layers to keep the roof thick. Tuck the seam behind a corner. Zoom in on the smallest detail in preview.
 
 **Working bracket**  
-Start with four walls, generous root fillets and 20–30% cubic. Orient the root against splitting. Test a spare in the actual load direction under controlled conditions.
+Try four walls and 20–30% cubic. Round the inside of the bend generously and orient it to resist splitting. Test a spare under controlled conditions in the real load direction.
 
 **Large shell**  
-Try adaptive cubic and local reinforcement below screws. Compare sliced mass and duration. A taller layer cuts passes only if the hotend can supply the increased flow.
+Try adaptive cubic with extra material under the screws. Compare grams and minutes in preview. Taller layers mean fewer passes, but the hotend has to keep up.
 
-> Keep a labeled baseline print. Record any change that improves one feature at the expense of another.
+> Keep the first decent print. Label it. It’s much easier to judge a change with one in each hand.
 
 [17 Nozzle and bed temperatures](#page-17) · [24 Speed, heat and throughput](#page-24) · [27 Which test comes next?](#page-27)
 
@@ -241,25 +248,25 @@ Try adaptive cubic and local reinforcement below screws. Compare sliced mass and
 
 ## 08 · Read the first layer
 
-Peel a cooled single-layer patch and hold it up to light. Compare individual roads, then compare the center with all four corners.
+Peel a cool, one-layer patch and hold it up to a window. Look between the lines, then compare the center with each corner.
 
 <img src="images/112364_2.jpg" width="12%" alt="Left to right · excessive gap, fused roads, nozzle too close"> 
 
 _Left to right · excessive gap, fused roads, nozzle too close · Prusa Research_
 
 **Round strands**  
-Loose parallel threads with daylight between them suggest too much gap. Check plate seating and extrusion first. On an adjustable machine, move the nozzle physically closer in the smallest supported step.
+If daylight shows between loose strands, the gap may be too wide. Check plate seating and extrusion first. If your machine allows manual adjustment, bring the nozzle closer by the smallest supported step.
 
 **Rough ridges**  
-Translucent streaks, plowed furrows or a clicking feeder suggest too little gap. Stop if the tip scrapes. Increase the gap slightly. Confirm the direction in the manual.
+See-through streaks, plowed furrows or a clicking feeder suggest too little gap. Stop if the tip scrapes. Check the manual for direction, then open the gap a little.
 
 **One bad zone**  
-Wash the approved surface, check underneath for debris, reseat and run the normal mesh routine at working temperature. A global offset shifts every zone together.
+Clean the surface as directed. Look for crumbs under the plate, reseat it and run the usual mesh routine at printing temperature. A global offset moves every spot.
 
 **Prove it**  
-Print five patches one layer tall. Each should lift intact after cooling, without deep grooves. For automatic contact probing, clean the tip as directed before probing.
+Print five patches, one layer each. Once cool, each should peel off intact without deep grooves. If the nozzle doubles as a probe, clean it as directed before probing.
 
-> A good patch that later curls points to shrinkage or loss of adhesion during the build. Check the next page.
+> If the patch starts out lovely and curls up later, check shrinkage and adhesion on the next page.
 
 [09 Corners lift or the base flares](#page-9) · [20 Plate compatibility and release](#page-20) · [49 Map the build plate](#page-49)
 
@@ -269,25 +276,25 @@ Print five patches one layer tall. Each should lift intact after cooling, withou
 
 ## 09 · Corners lift or the base flares
 
-Sight along a straightedge. A curved bottom suggests shrinkage. A flat bottom with a projecting lip suggests elephant’s foot.
+Lay a straightedge across the base. A gap under one corner suggests shrinkage. A flat base with a lip looks like elephant’s foot.
 
 <img src="images/warp.jpg" width="12%" alt="The right corner curls upward. A flared base stays flat."> 
 
 _The right corner curls upward. A flared base stays flat. · Illustration_
 
 **Loose immediately**  
-Check the plate side, surface preparation and first layer. Confirm bed temperature for that exact plate and polymer. Keep fingers off the print area after cleaning.
+Did you flip the plate? Check the finish, cleaning method and bed temperature for that face and filament. Keep fingers off the clean area. Check layer one on page 8.
 
 **Lifts later**  
-Upper layers contract and pull the edges up. Reduce drafts, keep ventilation effective and use an approved enclosure for materials that need one. Avoid overheating PLA feed parts.
+As upper layers cool and shrink, they tug on the corners. Block drafts while keeping ventilation effective. Use an approved enclosure where needed. Watch for heat creep with PLA.
 
 **Anchor corners**  
-Try a 5 mm brim or add thin removable discs at sharp corners. Inspect the brim gap in preview. Round corners or split a wide slab if it still bows.
+Try a 5 mm brim or thin removable discs at sharp corners. Zoom in on the brim gap in preview. If a slab still bows, round its corners or split it.
 
 **Flat but wide**  
-Check the gap first. If a cooled 20.00 mm block measures 20.30 at the base only, try up to 0.15 mm inward compensation per side. Verify the slicer’s sign and small features.
+Check the nozzle gap. If a cool 20.00 mm block measures 20.30 mm at the base alone, try up to 0.15 mm inward per side. Confirm compensation direction and tiny details in preview.
 
-> A brim can hold the edges while stress builds. Check flatness again after the part comes off the plate.
+> A brim can hold a stressed part flat until you peel it off. Check with the straightedge again.
 
 [08 Read the first layer](#page-8) · [20 Plate compatibility and release](#page-20) · [33 Fit, clearance and holes](#page-33)
 
@@ -297,25 +304,25 @@ Check the gap first. If a cooled 20.00 mm block measures 20.30 at the base only,
 
 ## 10 · Strings, seams and zits
 
-Use the travel and seam overlays. A hair follows a move through air. A seam marks where a perimeter starts or ends.
+Turn on travel and seam overlays. A wisp traces a trip through air. A seam marks a perimeter’s start or finish.
 
 <img src="images/1805_0.jpg" width="7%" alt="Fine strands between posts and thicker deposits around an opening"> <img src="images/1805_1.jpg" width="7%" alt="Fine strands between posts and thicker deposits around an opening"> 
 
 _Fine strands between posts and thicker deposits around an opening · Prusa Research_
 
 **Fine webs**  
-Compare a dry sample. Both cold and hot bands can string. Test nearby temperatures in 5 °C steps within the spool range. Choose a clean band that still bonds well before tuning retraction.
+Try dry filament first. Both hot and cool bands can string. Test nearby temperatures in 5 °C steps within the spool range. Pick a clean band that bonds well before adjusting retraction.
 
 **Little branches**  
-Material can collect on the nozzle and wipe off repeatedly. Check for stuck plastic and overfilled top surfaces. A leak above the nozzle needs service before tuning.
+Each visit can wipe a little more plastic off the nozzle onto a branch. Look for stuck plastic or overfilled tops. Service any leak above the nozzle before tuning.
 
 **Vertical scar**  
-Match dots to perimeter starts. Align the seam on a rear edge or paint its location. Random placement spreads dots over the entire surface. A circle has no corner to hide them.
+Match the dots to perimeter starts. Put the seam on a back edge or paint it where you want it. A cylinder has nowhere to hide it. Random seams scatter the dots instead.
 
 **Scattered bumps**  
-Inspect random seams, wet filament and pauses at detailed curves. If bumps line up with pauses, compare a simpler mesh and a supported local storage path.
+Check for random seams, damp filament or a pause on each tiny curve. If the bumps match pauses, try a simpler mesh or print from supported local storage.
 
-> A void just after travel suggests a poor restart. Undo extra retraction and check pressure advance before adding prime volume.
+> A hole just after travel? Undo extra retraction and check pressure advance before adding extra plastic at the restart.
 
 [19 Dry, store and recover a spool](#page-19) · [26 Travel, retraction and seams](#page-26) · [32 Retraction after travel](#page-32)
 
@@ -325,25 +332,25 @@ Inspect random seams, wet filament and pauses at detailed curves. If bumps line 
 
 ## 11 · Thin walls and missing lines
 
-Find out whether the printer is short of plastic everywhere, only at speed, or only after it has been running for a while.
+Are lines missing from the whole print, the fast bits or only the top half? Where the gaps begin narrows the search.
 
 <img src="images/2007_0.jpg" width="16%" alt="Compare the broken texture at left with the continuous wall at right"> 
 
 _Compare the broken texture at left with the continuous wall at right · Prusa Research_
 
 **Everywhere**  
-Check selected nozzle, filament diameter and flow ratio. Look for spool drag, a tight guide bend or ground filament. Repeat with known-good dry material and a standard profile.
+Check nozzle size, filament diameter and flow ratio in the slicer. Trace the feed path for snags, tight bends or chewed spots. Retry with known dry stock and a standard profile.
 
 **Only fast areas**  
-Compare the same geometry at half the volumetric limit. If the holes disappear, check melt capacity, nozzle restriction and temperature before changing the global flow ratio.
+Print the same shape at half the volumetric limit. If that fills the holes, check melt capacity, nozzle restriction and heat before changing flow across the whole print.
 
 **After a delay**  
-Suspect heat creep if extrusion stops after a warm interval and recovers after cooling. Check the heatsink fan, airflow and enclosure limits. The part fan serves a different purpose.
+When a warm printer quits feeding and a cool one starts again, suspect heat creep. Check enclosure limits, airflow and the heatsink fan. It’s easy to mistake the part fan for this one.
 
 **Only thin details**  
-Check preview first. An absent rib may be narrower than a printable path. Try variable line width or remodel it. More material cannot restore a missing toolpath.
+Can you see the rib in preview? If it’s too thin for a path, try variable line width or thicken the rib. Extra flow can’t put a line where the slicer left none.
 
-> Stop repeated clicking. Grinding a notch into the filament makes it harder for the drive to recover.
+> Pause a clicking feeder. Once it chews a deep notch, the teeth have very little left to grip.
 
 [19 Dry, store and recover a spool](#page-19) · [29 Find the flow ceiling](#page-29) · [35 Change filament or clear a jam](#page-35)
 
@@ -353,25 +360,25 @@ Check preview first. An absent rib may be narrower than a printable path. Try va
 
 ## 12 · Layer shifts and ringing
 
-Follow the outline above the defect. A shift moves the whole outline. Ringing leaves fading echoes beside a sharp feature.
+Follow a corner up the print. After a shift, the next layers stay out of line. Ringing leaves a row of fading echoes beside it.
 
 <img src="images/shift.jpg" width="10%" alt="The upper walls step sideways together. Compare ringing on 46."> 
 
 _The upper walls step sideways together. Compare ringing on 46. · Illustration_
 
 **One step**  
-Check whether the print slipped. If still bonded, look for impact marks, curled edges, trapped cables or a spool snag. Record which way the upper section moved.
+Did the part slide? If the base held, look for a collision mark, curled lip, trapped cable or spool snag. Note which way the upper section stepped.
 
 **Many steps**  
-With power isolated, inspect belts, pulley fastening and travel clearance using the service guide. On coupled axes, a sideways error need not identify a single motor.
+Isolate power. Follow the service guide to check belts, pulley screws and travel clearance. On a coupled drive, a sideways step won’t tell you which motor to check.
 
 **Fading ripples**  
-Check frame and bed stability, loose hardware and belt condition. Repeat with lower external-wall acceleration. Tune input shaping only after the hardware is sound.
+Look for a rocking bed or frame, loose hardware and worn belts. Retry at lower outer-wall acceleration. Tune input shaping once the mechanics are sound.
 
 **Even bands**  
-Measure vertical pitch. Compare two different shapes. A repeat at the same Z interval suggests Z motion or cyclic extrusion. Bands at changing cross-sections suggest speed or cooling changes.
+Measure the vertical spacing on two different shapes. Repeats at the same interval suggest Z motion or a feeding cycle. Bands where a shape widens or narrows suggest speed or cooling changes.
 
-> Never tighten belts by guesswork. Excess tension loads bearings and can introduce new motion errors.
+> Follow the belt tension procedure for your printer. Overtightening loads bearings and can add new errors.
 
 [36 Maintain a reliable printer](#page-36) · [46 Shift or echo?](#page-46) · [47 Test an echo](#page-47)
 
@@ -381,25 +388,25 @@ Measure vertical pitch. Compare two different shapes. A repeat at the same Z int
 
 ## 13 · Bridges and curled edges
 
-A bridge lands at both ends. An overhang projects past the layer below it. The remedies differ.
+A bridge has a landing at each end. An overhang grows out past the line below. Which do you have?
 
 <img src="images/1802_0.jpg" width="16%" alt="Loose strands below a span indicate that the first crossing sagged"> 
 
 _Loose strands below a span indicate that the first crossing sagged · Prusa Research_
 
 **Span droops**  
-Check that bridge paths cross the shorter distance and have solid anchors. Try more bridge cooling within material limits. Test a few speeds because very slow strands can sag too.
+Look for a solid landing at both ends and a route across the short way. Try more bridge cooling within the material’s limits. Try several speeds. A very slow strand has time to sag.
 
 **Ends detach**  
-Inspect anchor extrusion, then reduce travel stress or excessive cooling. Restore default bridge flow before testing small decreases. Too little flow breaks the strand.
+Check for gaps at the anchors, then ease travel stress or excess cooling. Start at default bridge flow and test small reductions. Too little plastic snaps the strand.
 
 **Edge curls up**  
-Use a smaller layer height for more overlap on a slope. Check fan direction by rotating the test 180°. Slow the overhang, add support or redesign with a chamfer.
+Thinner layers overlap more on a slope. Turn the test 180° to see if the curl follows the fan. Slow the overhang, add support or replace the ledge with a chamfer.
 
 **Tiny tip melts**  
-Increase minimum layer time. If the nozzle dwells over the tip, print a second spaced copy so the first can cool. Check for extra strings between copies.
+Increase minimum layer time. If the nozzle lingers over a tiny tip, print a second copy a little way off to give each tip a rest. Look for strings between them.
 
-> Use the longest clean span on your own test, with margin. A short bridge demo does not predict a wide unsupported roof.
+> Leave some margin below your longest clean test span. A whole roof can sag where a single bridge sails across.
 
 [24 Speed, heat and throughput](#page-24) · [25 Supports that come away](#page-25) · [45 Why a roof falls in](#page-45)
 
@@ -409,25 +416,25 @@ Increase minimum layer time. If the nozzle dwells over the tip, print a second s
 
 ## 14 · Holes and ridges on top
 
-Inspect the first solid layer over sparse fill, then the final skin. They answer different questions.
+Check two layers. What held up the first solid pass? What did the nozzle leave on the last one?
 
 <img src="images/2257_0.jpg" width="16%" alt="Top surfaces · too little material, balanced flow and excess material"> 
 
 _Top surfaces · too little material, balanced flow and excess material · Prusa Research_
 
 **Pillowing**  
-Raised bubbles or holes over infill cells suggest a sagging first roof layer. Increase roof thickness by 0.2–0.4 mm or reduce cell span. Check cooling before raising flow.
+A quilt of bumps or holes matching the infill suggests a sagging first roof layer. Add 0.2–0.4 mm of roof or shrink the cells. Check cooling before raising flow.
 
 **Parallel gaps**  
-Gaps across a solid test tile point toward flow. A slit only along the boundary calls for a preview of wall overlap. Check which setting affects the top skin. Excess overlap raises a rim.
+Gaps all over a solid tile suggest a flow issue. A slit at the rim? Preview how far the top lines reach into the walls. Find the overlap setting for that skin. Too much raises a lip.
 
 **Rough ridges**  
-Check for extra flow on a solid test tile away from edges. If only the first few layers look rough, inspect first-layer compression. Let several layers separate the test from the bed.
+Check the middle of a solid tile for overfill. Give it several layers to get clear of the bed. If the roughness only shows up down low, check first-layer compression.
 
 **Long scratches**  
-Match scars to travel. Resolve high spots first. Route travel within infill or try modest lift if supported. Lift adds motion and can increase stringing.
+Do scratches follow travel lines? Fix high spots first. Route travel over infill or try a small Z lift if available. Lift adds motion and may leave strings.
 
-> Use ironing for a final cosmetic pass on a sound roof. It cannot span holes and may pile material at edges.
+> Save ironing for a sound roof. It smooths the top but can’t bridge a hole and may leave a ridge at the rim.
 
 [21 Walls, skins and detail](#page-21) · [31 Flow ratio by solid patches](#page-31) · [45 Why a roof falls in](#page-45)
 
@@ -437,27 +444,27 @@ Match scars to travel. Resolve high spots first. Route travel within infill or t
 
 ## 15 · Weak parts and split layers
 
-Read the fracture before changing infill. Keep a failed sample and mark its build direction.
+Keep both halves. Mark which way was up and read the break before changing infill.
 
 **Clean split**  
-A fracture parallel to the bed suggests weak layer bonding or tension across layers. Rotate the part so roads run through the loaded feature. Retest the same geometry.
+A split parallel to the bed suggests a weak bond or a pull across layers. Rotate the part so continuous lines run through the loaded feature. Retest the same shape.
 
 **Crumbly wall**  
-Check actual extrusion continuity, moisture and throughput. Repeat at lower flow demand. If still weak, test a slightly warmer nozzle within limits or less part cooling.
+Check for broken lines, damp filament and high flow demand. Slow down to let plastic melt. Still weak? Try more heat within limits or less part cooling.
 
 **Tall cracks**  
-On shrink-prone materials, check for drafts and an uneven chamber temperature. Use an approved enclosure and compatible ventilation. Avoid abrupt wall thickness changes.
+For filaments that shrink, look for drafts or cold spots in the chamber. Use an approved enclosure with suitable ventilation. Ease abrupt changes in wall thickness.
 
 **At a screw**  
-A wedge-shaped split can come from an undersized pilot or excess torque. Try a larger pilot coupon, extra local perimeters and a washer or captive nut.
+A wedge-shaped split suggests a tight pilot hole or too much torque. Test a larger pilot on scrap. Try extra walls, a washer or a captive nut.
 
 **At a corner**  
-A sharp inside corner concentrates stress. Add a generous radius or a gusset. Increase the depth of a bending section before filling its center solid.
+Round off a sharp inside corner to spread stress, or add a gusset. For a part that bends, try a deeper section before filling the center solid.
 
 **Slow distortion**  
-A hook that bends over days may be creeping below its softening temperature. Reduce sustained stress, shorten the lever arm or change material. Test at real service temperature.
+A hook that slowly sags may be creeping well below its softening point. Lighten the load, shorten the reach or change material. Test at the temperature the hook will see.
 
-> For low-risk parts, compare duplicates in a guarded fixture. Stop at visible damage. A single successful test cannot establish a rated load.
+> For low-risk parts, try duplicates in a guarded fixture. Stop at visible damage. One good result doesn’t establish a load rating.
 
 [16 Which filament fits the job?](#page-16) · [24 Speed, heat and throughput](#page-24) · [34 Stronger parts by design](#page-34)
 
@@ -467,31 +474,31 @@ A hook that bends over days may be creeping below its softening temperature. Red
 
 ## 16 · Which filament fits the job?
 
-Start with the worst day in the part’s life. Sun, a warm car, a constant pull or repeated flexing can change the choice.
+Think of the toughest day this part will see. A hot car, a wet sill or a thousand bends can settle the choice.
 
 <img src="images/reels.jpg" width="10%" alt="Filament selection"> 
 
 _Filament selection · Illustration_
 
 **Desk organizer**  
-Plain PLA gives crisp lettering, stiff dividers and low warp. Avoid a sunlit dashboard. A brittle snap tab may benefit from PETG or a longer, more compliant tab.
+Plain PLA makes crisp lettering and stiff dividers with little warp. Keep it off a sunny dashboard. If a snap tab breaks, try PETG or give the tab more length to flex.
 
 **Wet utility tray**  
-PETG resists ordinary splashes and takes knocks well. Plan for strings and strong sheet adhesion. Test for leaks over a sink. Layered walls are not automatically watertight.
+PETG takes knocks and splashes well. Expect strings and a firm grip on the plate. Test over a sink before trusting it on the good table. Water finds gaps between layers.
 
 **Outdoor label**  
-A UV-stabilized ASA grade is a strong candidate if you can control fumes and warping. For a lower-demand job consider UV-rated PETG. Check the actual color and grade for weathering data.
+Consider UV-stabilized ASA if you can manage fumes and warp. UV-rated PETG may suit a gentler spot. Check weathering data for the exact grade and color you’ll leave in the sun.
 
 **Bumper or foot**  
-Try 95A TPU. For a softer feel, thin the walls or introduce air space before buying a more difficult soft grade. Check permanent compression after a day under load.
+Start with 95A TPU. Before wrestling a softer grade through the feeder, try thinner walls or a hollow center. Look for a permanent dent after a day under load.
 
 **Sliding guide**  
-Unfilled nylon can suit wear and impact. Allow for moisture-driven dimensional change. Check the mating material because exposed fibers in filled grades can abrade it.
+Unfilled nylon can take wear and knocks. Allow for swelling as it absorbs moisture. Check the mating part for wear if you use a grade with exposed fibers.
 
 **Hot fixture**  
-Compare heat-deflection data at the stated load and printed orientation. Test creep. If a failure could injure someone or damage equipment, choose an appropriately rated commercial fixture.
+Compare heat-deflection data at the stated load and print orientation. Test for creep. If failure could hurt someone or damage equipment, use a commercial fixture rated for the job.
 
-> Read the technical data sheet (TDS) for performance and the SDS for handling. Molded-bar strength can greatly overstate a printed part’s Z strength.
+> Read the technical data sheet (TDS) for performance and safety data sheet (SDS) for handling. Molded bars can far outperform a print across layers.
 
 [17 Nozzle and bed temperatures](#page-17) · [18 Engineering and specialty spools](#page-18) · [19 Dry, store and recover a spool](#page-19)
 
@@ -501,27 +508,27 @@ Compare heat-deflection data at the stated load and printed orientation. Test cr
 
 ## 17 · Nozzle and bed temperatures
 
-Prusa examples in °C. Nozzle / bed. Arrows show first layer to later layers. Use the preset for your own printer, sheet and spool.
+Prusa examples in °C, nozzle / bed. Arrows go from layer one to later layers. Use the presets for your printer, sheet and spool.
 
 **PLA   215 → 210 / 60**  
-Stiff, crisp and easy to bridge. Prusa favors satin or smooth PEI. Use strong cooling after the first layers. If a long print stops feeding in a warm chamber, check heat creep on 11.
+Crisp edges, stiff walls and tidy bridges. Prusa favors satin or smooth PEI. Use strong cooling after the first layers. If the feed stalls in a warm chamber, check heat creep on page 11.
 
 **PLA+ and silk**  
-“Plus” has no fixed recipe. Silk emphasizes curves and seams but can have poor layer strength. Use the label’s range and compare gloss at one steady external-wall speed.
+“Plus” has no fixed recipe. Silk shows off every curve and every seam. Its layers may bond poorly. Follow the label’s range and compare gloss at one steady outer-wall speed.
 
 **PETG   230 → 240 / 85 → 90**  
-Tougher and more compliant than typical PLA. Prusa favors textured or satin sheets. A smooth PEI coating can tear. Compare moderate cooling against layer strength.
+Usually tougher and more flexible than PLA. Prusa favors textured or satin sheets. PETG can tear smooth PEI. Try moderate cooling and check layer strength.
 
 **TPU / flex   230–245 / 60–75**  
-Select by hardness, brand and part size. Try a flex preset near 20 mm/s. Check the feeder and use the specified release layer.
+Match hardness, brand and part size. Try a flex preset near 20 mm/s. Check the feed path and use the specified release layer.
 
 **ABS   255 / 100**  
-Prusa’s bed example varies from 80 to 110 °C with size. ABS shrinks and emits styrene. Use an approved enclosure and effective source exhaust. Check separator requirements.
+Prusa varies the bed from 80 to 110 °C with part size. ABS shrinks and emits styrene. Use an approved enclosure and effective source exhaust. Check for a required separator.
 
 **ASA   260 / 105 → 110**  
-Weather-resistant grades suit sunlight. Use the same emission controls as for ABS. Prusa specifies glue on its smooth or powder-coated PEI. Let the part cool gradually.
+Weather-resistant grades suit sunny spots. Use the same emission controls as ABS. Prusa specifies glue on smooth or powder-coated PEI for ASA. Let it cool gradually.
 
-> Check the continuous limits of the hotend, liner and bed. If the profile exceeds a limit, change the material or equipment. HEPA alone cannot remove vapors.
+> Check continuous limits for hotend, liner and bed. If the preset exceeds one, change material or equipment. HEPA alone can’t remove vapors.
 
 [18 Engineering and specialty spools](#page-18) · [19 Dry, store and recover a spool](#page-19) · [20 Plate compatibility and release](#page-20)
 
@@ -531,27 +538,27 @@ Weather-resistant grades suit sunlight. Use the same emission controls as for AB
 
 ## 18 · Engineering and specialty spools
 
-Check the hardware before opening a bag. The family name alone rarely specifies a safe print temperature.
+Before you open the bag, read the fine print. Can your machine run this particular grade?
 
 **PA / nylon**  
-Tough and fatigue resistant in suitable grades. Strongly moisture sensitive. PA6 and PA12 behave differently. Dry to specification, feed from a dry box and measure again after conditioning in service humidity.
+Some grades resist knocks and repeated flexing. Nylon takes on water readily. PA6 and PA12 differ. Dry as directed, feed from a dry box and remeasure after conditioning at the humidity the part will see.
 
 **PC blends**  
-Useful for heat and impact. Often require high nozzle and bed temperatures, enclosure control and a release layer. Check the continuous hardware rating and whether the grade demands a heated chamber.
+Consider PC blends for heat and impact. Check continuous nozzle and bed ratings, release-layer needs and enclosure control. Some grades need a heated chamber even if the hotend can reach the target.
 
 **PP**  
-Light and useful for living hinges. Shrinkage and poor adhesion to many plates complicate printing. Use a specified PP-compatible surface. Cycle-test the hinge along its intended bend.
+Light, with a knack for living hinges. PP shrinks and refuses to stick to many plates. Choose a specified PP surface. Flex a test hinge repeatedly along the intended fold.
 
 **CF / GF**  
-Short carbon or glass fibers often increase stiffness and reduce warp. They can reduce toughness and layer adhesion. Use a wear-resistant nozzle and the recommended minimum bore. Control dust when finishing.
+Short carbon or glass fibers often make parts stiffer and flatter, but can cost toughness and layer adhesion. Fit a wear-resistant nozzle at least as wide as specified. Control dust when finishing.
 
 **Wood / glow**  
-Wood particles can clog a fine tip and scorch during long hot holds. Glow pigments can rapidly wear brass. Verify particle clearance, wear resistance and purge procedure.
+Wood particles clog fine tips and can scorch if left hot. Glow pigments wear brass fast. Check particle clearance, nozzle wear resistance and how to purge the material.
 
 **PVA / BVOH**  
-Water-soluble supports can reach complex cavities. Keep dry, match interface adhesion and printing temperatures, and provide a water path. Collect liquid and follow local disposal rules.
+Dissolving supports can free a tricky cavity if water can reach it. Keep dry. Match temperatures and check how the two plastics bond. Collect the liquid and follow local disposal rules.
 
-> A 0.6 mm wear-resistant nozzle is common for filled grades. Some require a larger bore. Select the matching nozzle profile and recalibrate flow.
+> Many filled grades use a 0.6 mm wear-resistant tip. Some need more room. Match the nozzle profile and recalibrate flow after a swap.
 
 [19 Dry, store and recover a spool](#page-19) · [35 Change filament or clear a jam](#page-35) · [36 Maintain a reliable printer](#page-36)
 
@@ -561,27 +568,27 @@ Water-soluble supports can reach complex cavities. Keep dry, match interface adh
 
 ## 19 · Dry, store and recover a spool
 
-Popping, bubbles, foam, fuzz and rough walls are clues. Compare a known-dry sample using the same file before changing the profile.
+Hear pops or see foam, bubbles, fuzz or a rough wall? Print the same file from a known dry spool before touching the settings.
 
 **01  Identify**  
-Read the grade’s drying instructions. Check spool, adhesive, tag and dryer limits. Secure the free end before releasing it. Never use a food oven or microwave.
+Read drying directions for this grade. Check limits for reel, glue, tag and dryer. Secure the loose end before letting go. Never use a food oven or microwave.
 
 **02  Dry**  
-Use a regulated filament dryer with moisture removal. Confirm actual temperature. Follow the grade-specific time and heat. Excess heat can fuse adjacent turns or deform a cardboard reel.
+Use a regulated filament dryer that removes moisture. Check the actual temperature. Follow the grade’s time and heat limits. Too much heat can weld turns together or buckle a cardboard reel.
 
 **Examples**  
-Prusa lists 45 °C for 6 h for its PLA/rPLA, 55 °C for 6 h for PETG and 60 °C for 4–6 h for TPU. These examples apply to the listed products. Check the current table for your spool.
+For its own spools, Prusa lists PLA/rPLA at 45 °C for 6 h, PETG at 55 °C for 6 h and TPU at 60 °C for 4–6 h. Check the current drying table for your exact product.
 
 **03  Feed**  
-For moisture-sensitive filament, print directly from a compatible dry box. Route the outlet so the feeder pulls without kinks. Check for drag at both ends of carriage travel.
+Feed moisture-sensitive filament straight from a compatible dry box. Aim the outlet for a smooth pull, then check for kinks and drag at both ends of carriage travel.
 
 **04  Store**  
-Seal cooled filament with refreshed desiccant and a humidity indicator. Label the date, profile and remaining mass. Box humidity measures the air. It cannot certify a dry filament core.
+Seal the cool spool with fresh desiccant and a humidity indicator. Mark the date, profile and grams left. The indicator tells you about the air. The filament core may still be damp.
 
 **05  Verify**  
-Repeat the same small feature and compare hiss, surface and strand continuity. If unchanged, inspect the nozzle, feeder and travel settings. Repeated heat cycles may age material.
+Repeat the same small feature. Listen for hiss and compare the finish and lines. No change? Check the nozzle, feeder and travel settings. Repeated heating can age the plastic.
 
-> Storage keeps a dry spool dry. If your test still pops after drying, check the dryer’s actual temperature and moisture removal before adding more hours.
+> A dry box keeps dry filament dry. If the spool still pops, check actual dryer heat and moisture removal before giving it another afternoon.
 
 [10 Strings, seams and zits](#page-10) · [11 Thin walls and missing lines](#page-11) · [17 Nozzle and bed temperatures](#page-17)
 
@@ -591,27 +598,27 @@ Repeat the same small feature and compare hiss, surface and strand continuity. I
 
 ## 20 · Plate compatibility and release
 
-A clean interface must hold during printing and release after cooling. Consult the sheet maker’s compatibility chart before experimenting.
+A good plate has to let go, too. Check the sheet maker’s compatibility chart for your exact filament and finish before printing.
 
 **Smooth PEI**  
-Often excellent for PLA. PETG and TPU can tear a smooth surface when removed. Use the approved separator if specified or select a compatible alternate plate.
+Often a fine choice for PLA. PETG and TPU can take the smooth coating with them. Use an approved separator where specified or choose another compatible plate.
 
 **Textured PEI**  
-Often suits PETG. PLA with tiny feet can struggle for contact on coarse texture. Use a brim or another finish. Recheck Z when switching sheet thickness on machines without automatic compensation.
+Often suits PETG. Tiny PLA feet can struggle to grip a coarse texture. Try a brim or a smoother finish. If your printer can’t compensate for a different sheet thickness, recheck Z.
 
 **Glass**  
-Rigid and flat when properly seated. PETG may pull chips out of glass. Follow separator instructions. Let it cool gradually and never shock a hot plate with cold water.
+Properly seated glass gives a flat, rigid surface. PETG can chip it. Follow separator directions. Let it cool gradually. Never run cold water over a hot plate.
 
 **Clean**  
-Handle edges. Where approved, wash a cool removable sheet with plain dish detergent and water, rinse thoroughly and dry immediately. Use approved alcohol only on a cool surface away from ignition.
+Hold the edges. Where approved, wash a cool removable sheet with plain dish soap and water, rinse well and dry at once. Use approved alcohol only on a cool surface away from ignition.
 
 **Release**  
-Wait for the specified release temperature. Remove and gently flex a spring sheet if allowed. Work a plastic tool from an accessible tab, facing away from your hand. Stop if the coating starts to lift.
+Wait for the specified release temperature. If allowed, lift off the spring sheet and flex it gently. Slide a plastic tool under a tab, pushing away from your hand. Stop if the coating lifts.
 
 **Persistent trouble**  
-Check the sheet profile, underside debris, nozzle cleanliness and probe routine. A polished patch that consistently fails after approved cleaning may indicate surface wear.
+Check sheet preset, nozzle cleanliness and probing routine. Look beneath the plate for grit. If the same shiny patch misbehaves after proper cleaning, it may be worn.
 
-> Glue can serve as a sacrificial release film. More adhesive or a smaller gap can make an overbonded part even harder to remove.
+> Glue can help a print let go. A thin release film can spare the surface. Extra grip or a tighter gap can make removal harder.
 
 [08 Read the first layer](#page-8) · [09 Corners lift or the base flares](#page-9) · [17 Nozzle and bed temperatures](#page-17)
 
@@ -621,31 +628,31 @@ Check the sheet profile, underside debris, nozzle cleanliness and probe routine.
 
 ## 21 · Walls, skins and detail
 
-Read the sliced cross-section. Perimeters carry the outside of a beam, sparse fill supports its skins and solid layers close the ends.
+Cut through a beam in preview. Its outer walls take bending stress, the sparse middle props up the skins and solid layers close the ends.
 
 <img src="images/shell.jpg" width="10%" alt="Roof, walls and infill"> 
 
 _Roof, walls and infill · Illustration_
 
 **Layer height**  
-Smaller steps smooth slopes and improve overhang overlap. They add passes and may reveal more heat buildup. Try 0.12–0.28 mm with a 0.4 mm nozzle. Prusa advises staying below 80% of bore diameter. Follow your profile’s limit.
+Fine layers smooth slopes and overlap better on overhangs, at the cost of more passes and possible heat buildup. Try 0.12–0.28 mm with a 0.4 mm tip. Prusa advises staying below 80% of bore diameter. Respect your profile’s limit.
 
 **Line width**  
-A wider road can close a gap or thicken a wall in fewer passes. It increases melt demand. Narrower paths can preserve detail until inconsistent extrusion sets a practical limit.
+A fat line can fill a gap or build a thick wall in fewer passes. It needs more melt. Narrow lines can save detail, right up to the point where the nozzle stops feeding evenly.
 
 **Wall count**  
-Three 0.45 mm paths suggest about 1.35 mm per side. Overlap and variable width change the result. Preview a narrow rib to see whether it becomes continuous walls or a gap-filled sliver.
+Three 0.45 mm lines give roughly 1.35 mm per side. Overlap and variable widths change that. Zoom in on a skinny rib. Does it get continuous walls or just a sliver of gap fill?
 
 **Top and bottom**  
-Compute thickness from actual layers. Five at 0.20 mm give 1 mm. At 0.12 mm use nine to reach at least 1 mm. Check minimum thickness settings when using adaptive layers.
+Count actual thickness. Five 0.20 mm layers make 1 mm. Switch to 0.12 mm and you’ll need nine to reach at least 1 mm. Check minimum thickness with adaptive layers.
 
 **Wall order**  
-Inner first gives outer roads support on slopes. Outer first can improve some dimensions but may leave overhangs poorly supported. Run a mating-feature coupon before switching.
+Inner first gives the outer line a foothold on slopes. Outer first can improve some dimensions but leave overhangs unsupported. Test a small mating pair before switching.
 
 **Small text**  
-Finer layers smooth slopes. For lettering on a flat lid, XY detail depends on path width. Try 0.9 mm strokes for a 0.45 mm line. If counters close in preview, enlarge them or try a finer nozzle.
+Smaller layers help slopes. On a flat lid, line width decides whether a tiny “e” keeps its eye. Try 0.9 mm strokes for a 0.45 mm line. If loops fill in preview, enlarge them or fit a finer tip.
 
-> For a faster print, compare estimated time after each change. A shorter wall path can save more time than halving an already sparse infill.
+> Watch the time estimate as you change one thing at a time. Shortening the wall path can beat halving an already sparse infill.
 
 [14 Holes and ridges on top](#page-14) · [24 Speed, heat and throughput](#page-24) · [44 Inside a printed wall](#page-44)
 
@@ -655,25 +662,25 @@ Finer layers smooth slopes. For lettering on a flat lid, XY detail depends on pa
 
 ## 22 · Infill pattern atlas
 
-Compare equal parts at the same wall count. Density is a slicer target. Pattern, clipping and local solids change actual mass.
+Slice one part with the same walls. At equal density settings, pattern, clipped cells and solid patches change the weight.
 
 <img src="images/177130_0.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_1.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_4.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_6.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> 
 
 _PrusaSlicer previews · gyroid, cubic, rectilinear and grid · Prusa Research_
 
 **Gyroid**  
-Curving channels change with height without same-layer crossings. Good general choice for mixed directions and flexible parts. Fine curves can limit speed on motion-constrained machines.
+Scroll up to watch channels bend without crossing on the same layer. A handy all-rounder for flex or changing loads. Tight curves can slow a machine that takes time to change direction.
 
 **Cubic**  
-A three-dimensional lattice distributes support. PrusaSlicer’s cubic crosses itself within a layer. If the tip taps the intersections, compare gyroid at similar mass.
+A three-dimensional lattice spreads support. PrusaSlicer’s cubic crosses itself within a layer. If you hear a tap at each crossing, compare gyroid at similar weight.
 
 **Rectilinear**  
-Parallel lines rotate 90° each layer in PrusaSlicer. No same-layer crossings. At equal mass the lines can be closer than grid. Check that the first roof crosses them.
+Parallel lines turn 90° each layer in PrusaSlicer. With no same-layer crossings, they can sit closer than grid at equal mass. Check that the roof runs across them.
 
 **Grid**  
-Two directions on each layer. The nozzle revisits each crossing and can catch on buildup. For repeated tapping over fill, compare rectilinear and check for curled edges.
+Two directions per layer. At each crossing the tip may catch plastic left by the first pass. Hear tapping over the fill? Check for curls and try rectilinear.
 
-> For a fair comparison, match sliced grams and load direction. A 20% label on two patterns does not guarantee equal strength.
+> Match sliced grams and load direction for a fair trial. Two patterns labeled 20% can carry very different loads.
 
 [21 Walls, skins and detail](#page-21) · [23 Specialized infill patterns](#page-23) · [44 Inside a printed wall](#page-44)
 
@@ -683,31 +690,31 @@ Two directions on each layer. The nozzle revisits each crossing and can catch on
 
 ## 23 · Specialized infill patterns
 
-Choose the job of the interior before choosing a pattern. Some interiors exist mainly to carry the next layer.
+What does the inside have to hold up? Sometimes the entire job is carrying the next layer.
 
 <img src="images/177130_3.jpg" width="3%" alt="Support cubic, lightning and concentric"> <img src="images/177130_17.jpg" width="3%" alt="Support cubic, lightning and concentric"> <img src="images/177130_11.jpg" width="3%" alt="Support cubic, lightning and concentric"> 
 
 _Support cubic, lightning and concentric · Prusa Research_
 
 **Adaptive cubic**  
-Cells become smaller near boundaries. Useful in large bulky parts with empty centers. Less predictable for a screw buried deep inside. Preview the section at fastener height.
+Cells shrink near the walls, leaving room in the middle of a bulky part. Check a section through each buried screw. The threads may end up in empty space.
 
 **Support cubic**  
-Densifies near top surfaces. Efficient for decorative volumes with broad roofs. Avoid relying on sparse central regions to transfer a concentrated load.
+Densest near the top. Handy for a broad roof on a display piece. Keep concentrated loads off the sparse center.
 
 **Lightning**  
-Branches rise to support ceilings with little interior mass. Useful for display models. Check thin walls, overhangs and stability. A shell can crush under a hand grip.
+A few branches grow up to meet the roof. Good for display pieces. Check thin walls, overhangs and stability. A shell that looks solid may crumple in your hand.
 
 **Concentric**  
-Paths follow the outline. Useful for a flexible pad or a particular top pattern. Directional and sensitive to narrow center gaps. Compare bending both ways.
+Paths follow the outline of a flexible pad or decorative top. Check for a slit at the center. Bend the pad both ways to feel the difference direction makes.
 
 **Triangles / honeycomb**  
-PrusaSlicer triangles cross in three directions. Honeycomb avoids crossings but can take longer. Compare sliced mass and time. Check for sparse fill inside thin panels before changing pattern.
+PrusaSlicer’s triangles cross three ways. Honeycomb avoids crossings but can take longer. Compare time and weight. Check whether a thin panel even has room for sparse fill before changing patterns.
 
 **Local solids**  
-Add a modifier around a bolt boss, increase local walls or fill, then scrub across the transition. For solid areas use the slicer’s supported solid pattern. Excess flow has nowhere to escape.
+Add a modifier to put extra walls or fill around a bolt boss. Scroll through the transition in preview. Use the slicer’s solid pattern for dense areas. Excess plastic has nowhere to go.
 
-> Slice a bracket with two walls and 40% fill, then four walls and 20%. Compare mass, time and a section through the root before printing either.
+> Slice one bracket twice. Try two walls and 40% fill, then four walls and 20%. Compare weight, time and a cut through the root before printing.
 
 [22 Infill pattern atlas](#page-22) · [34 Stronger parts by design](#page-34) · [45 Why a roof falls in](#page-45)
 
@@ -717,27 +724,27 @@ Add a modifier around a bolt boss, increase local walls or fill, then scrub acro
 
 ## 24 · Speed, heat and throughput
 
-The number beside “print speed” is a request. Short paths, cooling limits and the hotend can all keep the printer below it.
+“Print speed” is a request. On a short run the nozzle may never get there. On a long one the hotend may run out of melt.
 
 **Melt demand**  
-Approximate flow Q in mm³/s = line width × layer height × speed. At 0.45 × 0.20 × 100 the demand is 9 mm³/s. Rounded bead geometry changes the exact value.
+Estimate flow in mm³/s as line width × layer height × speed. A 0.45 mm line at 0.20 mm and 100 mm/s asks for 9 mm³/s. Rounded edges shift the exact number.
 
 **Speed ceiling**  
-At a 12 mm³/s limit, 12 ÷ (0.45 × 0.20) gives roughly 133 mm/s. PrusaSlicer models rounded edges, so its preview can show a higher speed. Use preview to check the actual limit.
+A cap of 12 mm³/s gives roughly 12 ÷ (0.45 × 0.20) = 133 mm/s. PrusaSlicer allows for rounded edges. Check preview to see how much faster it may let the nozzle go.
 
 **Acceleration**  
-Higher acceleration helps on short segments but adds vibration and can cause missed motion. Reduce it on visible walls if corners echo. Respect firmware limits.
+More acceleration helps on short hops, but can shake the machine or cost steps. If corners echo, ease off on outer walls. Stay inside firmware limits.
 
 **Temperature**  
-More heat can aid high flow and bonding. It can also increase ooze, sag and degradation. Confirm the chosen setting at production speed.
+More heat can help melt and bonding at speed. Watch for ooze, sag and breakdown. Check the result at the speed you’ll actually use.
 
 **Cooling**  
-Part cooling freezes small details and bridges. Too much can weaken bonds or lift corners. Minimum layer time can slow tiny sections. A heatsink fan protects the cold side of the hotend.
+Part cooling sets bridges and tiny details. Too much can weaken bonds or lift corners. Minimum layer time can slow tiny sections. The heatsink fan keeps the cold end cool.
 
 **Surface finish**  
-Gloss bands often follow a change in external speed or layer time. Compare preview colors at the band. Try a consistent outer speed that the entire perimeter can reach.
+Follow a stripe of gloss around the print. Does preview show a change in outer speed or layer time there? Try a steady speed the entire perimeter can reach.
 
-> Flow ratio changes the dose. A flow cap slows the path. In PrusaSlicer check both print and filament profiles. The lower active cap wins.
+> Flow ratio changes how much you lay down. A flow cap slows the nozzle. In PrusaSlicer the lower active print or filament cap wins.
 
 [28 Temperature tower](#page-28) · [29 Find the flow ceiling](#page-29) · [30 Bulging corners at speed](#page-30)
 
@@ -747,27 +754,27 @@ Gloss bands often follow a change in external speed or layer time. Compare previ
 
 ## 25 · Supports that come away
 
-Plan removal before you slice. Every contact needs a path for a tool and an exit for the broken support.
+Picture the tweezers going in and the last scrap coming out. If you can’t see a way, change the setup.
 
 **01  Orient**  
-Rotate a bore upright, split on a hidden face or replace a flat underside with a chamfer. Measure overhang angle using the slicer’s convention. Some measure from horizontal, others from vertical.
+Stand a bore upright, split the part on a hidden face or swap a flat underside for a chamfer. Check where your slicer starts counting overhang angles. Some start at horizontal, others at vertical.
 
 **02  Choose**  
-Use normal supports for broad flat shelves. Organic or tree branches reach scattered islands with fewer scars. Check tall branches for wobble and add base area as needed.
+Use ordinary supports under wide shelves. Tree or organic branches can reach scattered islands with fewer scars. Widen the base if a tall branch looks wobbly.
 
 **03  Limit**  
-Build-plate-only keeps marks off the part but can miss ledges. Paint enforcers beneath isolated starts and blockers in accessible self-supporting holes. Check the result layer by layer.
+Plate-only support keeps marks off places where a tower might start but can miss a ledge. Paint enforcers under lone starts and blockers in self-supporting holes. Check each layer.
 
 **04  Separate**  
-For 0.20 mm layers, PrusaSlicer suggests a 0.10–0.15 mm top gap. OrcaSlicer rounds to layer multiples unless independent support height is on. Inspect the sliced gap before testing.
+For 0.20 mm layers, PrusaSlicer suggests a 0.10–0.15 mm top gap. OrcaSlicer rounds to whole layers unless independent support height is on. Check the gap in preview.
 
 **05  Interface**  
-Try two or three dense interface layers under a shelf. Increase the top gap if welded, decrease if sagging. A support standing on the part uses a bottom gap. For side scars, check XY distance.
+Try two or three dense layers just under the shelf. Open the top gap for welds, close it a bit for sag. Where support starts on the model, check its bottom gap. For side scars, check XY spacing.
 
 **06  Remove**  
-Cool fully, use eye protection and break away small sections from the outside. Brace thin features. Record which contact snapped cleanly and which needed excessive force.
+Let the part cool fully. Wear eye protection. Brace thin walls and work inward, breaking off small pieces. Note where support snapped cleanly and where it fought back.
 
-> For same-material supports, avoid zero top gap. Test a cropped underside in the final orientation. Verify that you can actually reach and remove the support.
+> Leave a top gap when supporting a print with the same material. Slice just the tricky underside in its final orientation. Test removal too.
 
 [13 Bridges and curled edges](#page-13) · [21 Walls, skins and detail](#page-21) · [45 Why a roof falls in](#page-45)
 
@@ -777,27 +784,27 @@ Cool fully, use eye protection and break away small sections from the outside. B
 
 ## 26 · Travel, retraction and seams
 
-A travel crosses empty space without depositing a planned line. Control leakage, then decide where the remaining marks can live.
+Between lines the nozzle travels without laying down a path. A little plastic may come along for the ride. Here’s where to look.
 
 **Retraction**  
-Pulling filament back reduces nozzle pressure. Too little can leave webs. Too much can cause restart gaps or jams. Direct and Bowden paths have different compliance. Start at the machine default.
+Backing up the filament relieves nozzle pressure. Too little leaves webs, too much can cause gaps or jams. Bowden and direct drives have different springiness. Start at the machine default.
 
 **Retract speed**  
-A fast pull can grind filament or lose motion. A slow pull extends the ooze interval. Change speed separately from distance and inspect both the departure and return.
+Too fast a pull can grind filament or skip steps. Too slow gives plastic time to ooze. Change speed separately from distance. Inspect both ends of the trip.
 
 **Wipe**  
-Moving across an existing path during pressure release can hide a bead. Excess wipe may thin the end of a perimeter. Check sharp corners under side light.
+A wipe along the last line can hide a bead as pressure falls. Too much can thin the end of a wall. Shine a light across the corners to check.
 
 **Avoid crossing**  
-Routing within walls can hide scars on visible surfaces. Longer detours may add ooze and time. Compare travel lines with the actual scratches.
+A route inside the walls can spare visible faces. Detours add time and may leave wisps. Match the travel lines in preview to real scratches.
 
 **Z lift**  
-Briefly raising the nozzle can clear a ridge. It adds time, may string and cannot cure a lifting part. Use the smallest effective lift after fixing the cause.
+A small lift can clear a ridge. It costs time, may leave strings and won’t flatten a curled part. Fix the curl first, then use the least lift that works.
 
 **Seam**  
-Choose a back edge or concave corner. A scarf seam tapers an overlap to blend the joint on suitable surfaces. Test on a short ring before using it for a precision cylinder.
+Tuck the seam on a back edge or inside corner. A scarf seam blends the joint with a tapered overlap. Try a short ring before trusting it on a cylinder that needs to fit.
 
-> If the defect follows a painted seam to a new position, investigate start and stop behavior. If it stays on the same side, look at cooling and mechanics.
+> Paint the seam somewhere else. If the mark follows, check starts and stops. If it stays put, look at cooling and mechanics.
 
 [10 Strings, seams and zits](#page-10) · [30 Bulging corners at speed](#page-30) · [32 Retraction after travel](#page-32)
 
@@ -807,27 +814,27 @@ Choose a back edge or concave corner. A scarf seam tapers an overlap to blend th
 
 ## 27 · Which test comes next?
 
-Keep the stock profile intact. Clone it for one machine, nozzle and material combination. Change one variable, print a control and label both samples immediately.
+Keep a marker handy. Copy the stock profile for this machine, nozzle and spool. Print a control, change one thing and label both while you know which is which.
 
 **New printer**  
-Run self-test and alignment, then a known part. Orca’s filament sequence assumes correct feed calibration. A plastic cube alone cannot diagnose X/Y travel. Check mechanics before firmware.
+Run self-test and alignment. Print a familiar part. Orca’s sequence assumes accurate feeding. Even a perfect machine can print a cube that shrinks. Check X/Y travel before editing firmware.
 
 **New filament**  
-Start with dry material. Check temperature, maximum flow, pressure advance if supported, then flow ratio and retraction. Repeat advance if the ratio changes substantially. Keep slower tests below the flow ceiling.
+Start dry. Check temperature, maximum flow, pressure advance if supported, then flow ratio and retraction. If you change the ratio much, revisit advance. Keep the slower tests below the flow ceiling.
 
 **Nozzle change**  
-Confirm nozzle type and diameter in machine and slicer. Check installation, probe clearance and first layer. Revisit flow capacity and pressure response even at the same bore if nozzle material changes.
+Match nozzle type and bore in printer and slicer. Check seating, probe clearance and first layer. Swapped brass for steel in the same size? Check melt capacity and pressure response again.
 
 **Mechanical work**  
-Check safe travel and run the maker’s homing and leveling sequence. Repeat vibration tuning after changes to moving mass or belts. Recheck a known part before touching filament settings.
+Check for obstructions, then home and level as the maker directs. After belt or moving mass changes, repeat vibration tuning. Try a familiar print before editing filament settings.
 
 **Automatic modes**  
-Find out whether startup calibration overwrites manual values. Use a single supported method during the test. Restore normal settings afterward and verify which result persists through restart.
+Some printers write fresh values at startup. Check yours. Use one supported calibration method for the test, restore your usual setup, then restart and see which values stuck.
 
 **Release test**  
-In OrcaSlicer start a new project to exit calibration mode. Reload the saved preset and print a small part with a hole, flat top and bridge. Repeat and save both results with the slicer version.
+In OrcaSlicer, leave calibration mode by starting a new project. Reload your preset. Print a little part with a hole, flat top and bridge twice. Save both results and the slicer version.
 
-> If yesterday’s file suddenly fails on the same spool, check hardware, moisture, plate condition and changed defaults before recalibrating everything.
+> Yesterday’s file, yesterday’s spool, brand-new mess? Check the plate, hardware, moisture and any changed defaults before starting over.
 
 [28 Temperature tower](#page-28) · [29 Find the flow ceiling](#page-29) · [30 Bulging corners at speed](#page-30)
 
@@ -837,25 +844,25 @@ In OrcaSlicer start a new project to exit calibration mode. Reload the saved pre
 
 ## 28 · Temperature tower
 
-Use a tower with a bridge, an overhang, two separated features and readable bands. A model by itself cannot command heat changes.
+Pick a tower with a bridge, overhang, two posts and clear bands. Those numbers are just decoration until you program the heat changes.
 
-<img src="images/temp8.jpg" width="8%" alt="Check the temperature preview against the physical bands"> <img src="images/temp10.jpg" width="8%" alt="Check the temperature preview against the physical bands"> 
+<img src="images/temp8.jpg" width="8%" alt="Match each band on the tower to its temperature in preview."> <img src="images/temp10.jpg" width="8%" alt="Match each band on the tower to its temperature in preview."> 
 
-_Check the temperature preview against the physical bands · OrcaSlicer wiki_
+_Match each band on the tower to its temperature in preview. · OrcaSlicer wiki_
 
 **01  Set bounds**  
-Intersect the spool range with the printer’s limits. For a spool marked 200–220 °C, test 220, 215, 210, 205 and 200 °C if the generator runs hot to cool.
+Stay inside both the spool range and the printer’s limits. For a 200–220 °C spool and a hot-to-cool test, try 220, 215, 210, 205 and 200 °C.
 
 **02  Verify**  
-Use a built-in calibration generator or supported layer changes. Check band order and actual setpoints in preview or exported commands. Keep speed, flow, cooling and layer height fixed.
+Use the slicer’s tower tool or supported layer changes. Read the temperature commands in order in preview or the exported file. Hold speed, flow, cooling and layer height steady.
 
 **03  Compare**  
-Ignore transition layers while heat settles. Score sag, fuzz, corner definition and wall continuity in each band. Record the clean interval rather than picking by gloss alone.
+Skip the layers where the temperature is settling. Look for sag, fuzz, soft corners and gaps in the walls. Pencil in the whole range that looks clean. Gloss can fool you.
 
 **04  Confirm**  
-Compare separate coupons at the best two temperatures for bonding at production speed. Choose a value inside the passing interval and validate it on the real feature.
+Print separate samples at your two favorite temperatures at production speed. Compare layer bonding. Pick a value inside the range that passes and try it on the real feature.
 
-> If all bands look identical, verify the setpoint actually changed. A clean cold bridge can coexist with a weak layer bond.
+> Five identical bands? Check that the setpoint changed. A cool band can win the bridge contest and still split at the layers.
 
 [19 Dry, store and recover a spool](#page-19) · [29 Find the flow ceiling](#page-29) · [31 Flow ratio by solid patches](#page-31)
 
@@ -865,25 +872,25 @@ Compare separate coupons at the best two temperatures for bonding at production 
 
 ## 29 · Find the flow ceiling
 
-Find a sustainable rate for one nozzle, material and temperature. A successful short burst may still fail in a long wall.
+A loop can look great at a rate the nozzle can’t sustain on a long wall. Test this nozzle, spool and temperature together.
 
-<img src="images/volumetric_speed10.jpg" width="2%" alt="Flow ramp in preview and a measured test wall"> <img src="images/volumetric_speed8.jpg" width="2%" alt="Flow ramp in preview and a measured test wall"> 
+<img src="images/volumetric_speed10.jpg" width="2%" alt="Flow ramp in preview and on the test wall."> <img src="images/volumetric_speed8.jpg" width="2%" alt="Flow ramp in preview and on the test wall."> 
 
-_Flow ramp in preview and a measured test wall · OrcaSlicer wiki_
+_Flow ramp in preview and on the test wall. · OrcaSlicer wiki_
 
 **01  Generate**  
-Start below the known stable rate. Set a conservative end within machine limits. Use the generator’s specified ramp and note whether height starts above a base. Check preview for a real increase.
+Begin below a rate you know works. Choose a modest upper bound within machine limits. Note the ramp rate and where the test starts above the base. Look for rising flow in preview.
 
 **02  Watch**  
-Mark the first sheen change and the first deformed curve separately. Stop for clicking or missing lines. Use deformation to bound general flow. For appearance, stay below the sheen change on outer walls.
+Mark where the shine changes and where a curve first loses shape. Keep outer walls below the first rate for even gloss. Use distortion to bound general flow. Stop for clicks or gaps.
 
 **03  Calculate**  
-For a linear ramp only, start + height above ramp origin × rate per mm. At 5 mm³/s plus 0.5 mm³/s per mm over 16 mm, the suspect point is 13 mm³/s.
+On a linear ramp, flow = start + height into ramp × rate per mm. At 5 mm³/s plus 0.5 mm³/s per mm over 16 mm, you’re testing 13 mm³/s.
 
 **04  Validate**  
-Start 10–20% below first distortion. For 13 mm³/s, try 10.4–11.7 mm³/s. Compare a long wall against a slow control for gaps and bonding. Reduce again if weak.
+Back off 10–20% from the first distortion. For 13 mm³/s, try 10.4–11.7 mm³/s. Compare a long wall with a slow one. Gaps or weak bonds? Lower the cap again.
 
-> Check the flow preview at the measured height. If the ramp flattened early, it did not test the higher rates. A clean last band only proves that tested rate.
+> Read the flow preview at your mark. If the ramp leveled off early, the top of that lovely wall tells you nothing about the higher speeds.
 
 [11 Thin walls and missing lines](#page-11) · [24 Speed, heat and throughput](#page-24) · [30 Bulging corners at speed](#page-30)
 
@@ -893,25 +900,25 @@ Start 10–20% below first distortion. For 13 mm³/s, try 10.4–11.7 mm³/s. Co
 
 ## 30 · Bulging corners at speed
 
-Pressure builds as extrusion accelerates and persists when it slows. Firmware can compensate for the delay. Use a generator made for your firmware.
+Plastic keeps coming out for a moment as the nozzle slows into a corner. Pressure advance helps it stop on cue. Match the test to your firmware.
 
-<img src="images/pressure_advance10.jpg" width="2%" alt="Corner tower · measure from the test origin specified by the generator"> <img src="images/pressure_advance12.jpg" width="2%" alt="Corner tower · measure from the test origin specified by the generator"> 
+<img src="images/pressure_advance10.jpg" width="2%" alt="Measure up the corner tower from the start of the test section."> <img src="images/pressure_advance12.jpg" width="2%" alt="Measure up the corner tower from the start of the test section."> 
 
-_Corner tower · measure from the test origin specified by the generator · OrcaSlicer wiki_
+_Measure up the corner tower from the start of the test section. · OrcaSlicer wiki_
 
 **01  Prepare**  
-Check motion first. Use dry material, a verified temperature and a rate below the flow cap. Select the correct firmware and feed system. Avoid an automatic routine overriding the test.
+Check for play first. Use dry filament, a proven temperature and a rate below the flow cap. Choose your firmware and feed type. Check that startup calibration won’t undo the test.
 
 **02  Print**  
-Use a supported line, pattern or tower test. Confirm the parameter changes across the sample. Examine the speed transitions. Ignore the seam and the first-layer flare.
+Print a line, pattern or tower test your setup supports. Confirm the value changes across the print. Look where speed changes, away from the seam and the flare at the base.
 
 **03  Read**  
-Too little compensation often leaves swollen corners. Too much can thin the approach or leave breaks. Pick the smoothest continuous corner. If tied, try the lower setting.
+Puffy corners suggest too little advance. A thin or broken line just before a turn suggests too much. Pick the smoothest unbroken corner. In a tie, try the lower value.
 
 **04  Save**  
-Linear tower example only. Start 0 plus 8 mm × 0.002 per mm gives 0.016. Use your own factor. For line tests read the label. Save in one place and repeat at normal acceleration.
+On a linear tower starting at 0, 8 mm × 0.002 per mm gives 0.016. Use your own start and factor. For lines, read the label. Save in one place and retest at normal acceleration.
 
-> Klipper PA, Marlin Linear Advance K and vendor flow dynamics can use different scales. Never transfer a number blindly between them.
+> Klipper PA, Marlin Linear Advance K and vendor flow dynamics may use different scales. Keep each number with the system that produced it.
 
 [12 Layer shifts and ringing](#page-12) · [26 Travel, retraction and seams](#page-26) · [31 Flow ratio by solid patches](#page-31)
 
@@ -921,25 +928,25 @@ Linear tower example only. Start 0 plus 8 mm × 0.002 per mm gives 0.016. Use yo
 
 ## 31 · Flow ratio by solid patches
 
-Tune steady extrusion after first-layer and feed checks. Inspect the center of the top skin under low, sideways light.
+Once the first layer and feed check out, put a lamp at bench height. Even a tiny ridge on the top skin will cast a shadow.
 
-<img src="images/2257_4.jpg" width="7%" alt="Look across the central roads, away from perimeter buildup"> <img src="images/2257_5.jpg" width="7%" alt="Look across the central roads, away from perimeter buildup"> 
+<img src="images/2257_4.jpg" width="7%" alt="Judge the center. Edges tend to collect extra plastic."> <img src="images/2257_5.jpg" width="7%" alt="Judge the center. Edges tend to collect extra plastic."> 
 
-_Look across the central roads, away from perimeter buildup · Prusa Research_
+_Judge the center. Edges tend to collect extra plastic. · Prusa Research_
 
 **01  Prepare**  
-Use the slicer’s flow test or shallow solid tiles with several layers. Turn ironing off. Keep speed, top pattern, width and temperature constant. Mark each tile’s value on its back.
+Use the slicer’s flow test or make solid tiles several layers thick. Turn off ironing. Hold speed, top pattern, width and heat steady. Mark each tile’s back as you lift it.
 
 **02  Compare**  
-Try the existing value and small changes on either side. Visible open grooves suggest too little. Raised ridges that catch a fingernail suggest too much. Select an even, closed center.
+Try small steps either side of your current value. Open grooves suggest too little flow. Ridges that catch a fingernail suggest too much. Look for an even center with no gaps.
 
 **03  Convert**  
-Orca YOLO adds a signed offset. At 0.95, a −0.02 tile gives 0.93. Legacy two-pass labels are percentages. At 0.95, a −2% tile gives 0.95 × 0.98 = 0.931. Check the test name first.
+Read the test name first. Orca YOLO adds the signed offset. At 0.95, a −0.02 tile gives 0.93. Legacy two-pass labels use percent. At 0.95, a −2% tile gives 0.95 × 0.98 = 0.931.
 
 **04  Refine**  
-Bracket the best tile in smaller steps, such as 1%. Confirm with a normal roof and perimeter. If the entire set looks poor, revisit first layer, moisture, nozzle and flow ceiling.
+Try finer steps around the winner, say 1%. Check a real roof and perimeter. If every tile looks rough, revisit the first layer, moisture, nozzle and flow ceiling.
 
-> Do not force a single-wall thickness to equal the slicer’s nominal width. Bead shape, overlap and caliper pressure can bias the reading.
+> Resist chasing the last hundredth on a single wall. Bead shape, overlap and even your grip on the calipers affect the reading.
 
 [14 Holes and ridges on top](#page-14) · [29 Find the flow ceiling](#page-29) · [32 Retraction after travel](#page-32)
 
@@ -949,25 +956,25 @@ Bracket the best tile in smaller steps, such as 1%. Confirm with a normal roof a
 
 ## 32 · Retraction after travel
 
-Find the least retraction that clears the gap without starving the next line. Tune with the actual filament path and travel speed.
+The first millimeter after the gap matters as much as the gap. Find the shortest pull that leaves the air clear and the new line full.
 
-<img src="images/retraction10.jpg" width="3%" alt="Two-post test · match each height to its programmed retraction"> <img src="images/retraction11.jpg" width="3%" alt="Two-post test · match each height to its programmed retraction"> 
+<img src="images/retraction10.jpg" width="3%" alt="Read each pair of posts at the height of the programmed pull."> <img src="images/retraction11.jpg" width="3%" alt="Read each pair of posts at the height of the programmed pull."> 
 
-_Two-post test · match each height to its programmed retraction · OrcaSlicer wiki_
+_Read each pair of posts at the height of the programmed pull. · OrcaSlicer wiki_
 
 **01  Stabilize**  
-Dry the material and set printing temperature first. Check for nozzle residue. Use your supported retraction preset and record wipe, lift and minimum travel distance.
+Use dry filament at a proven temperature. Clean residue off the nozzle as directed. Use the supported preset and usual feed path. Note wipe, lift and minimum travel distance.
 
 **02  Sweep**  
-Generate a narrow distance sweep around the default within the hotend limit. A direct-drive test might step by 0.1 mm. Keep speed fixed and ensure the moves actually trigger retraction.
+Try a few distances near the default within hotend limits. A direct drive might use 0.1 mm steps. Hold travel and retract speeds steady. Check that the travel moves trigger retraction.
 
 **03  Judge**  
-Choose the shortest clean setting with intact restarts. In OrcaSlicer find Calib_Retraction_tower at that height in G-code preview. A single retract move may omit filament pulled back before wiping.
+Choose the shortest clean pull with full restarts. In OrcaSlicer, find Calib_Retraction_tower at that height in G-code preview. One move may omit filament pulled back before wiping.
 
 **04  Confirm**  
-Try a part with many short travels. If needed, compare two supported retract speeds at the chosen distance. Stop for clicking or grinding. Restore any disabled travel features one at a time.
+Try a part with plenty of short hops. At that distance, compare two supported retract speeds if needed. Stop for clicking or grinding. Bring back any disabled travel features one by one.
 
-> A long Bowden profile can jam a short direct-drive system. Flexible filament often benefits from less retraction and a slower pull.
+> A long Bowden pull can jam a short direct drive. Flexible filament often behaves better with a shorter, slower pull.
 
 [10 Strings, seams and zits](#page-10) · [19 Dry, store and recover a spool](#page-19) · [26 Travel, retraction and seams](#page-26)
 
@@ -977,31 +984,31 @@ Try a part with many short travels. If needed, compare two supported retract spe
 
 ## 33 · Fit, clearance and holes
 
-Specify what has to move, then measure a cooled sample. A sliding lid, a press fit and a print-in-place hinge need different tests.
+Does the lid need a nudge or should it slide under its own weight? Decide what a good fit feels like before measuring the cooled sample.
 
 <img src="images/bore.jpg" width="12%" alt="Pin clearance"> 
 
 _Pin clearance · Illustration_
 
 **01  Define the gap**  
-A 10.00 mm pin in a 10.40 mm bore has 0.40 mm diametral clearance, or 0.20 mm per side when centered. Label sketches with the convention you use.
+A 10.00 mm pin in a 10.40 mm bore leaves 0.40 mm across the diameter, or 0.20 mm per side if centered. Write “per side” or “total” on the sketch.
 
 **02  Make a ladder**  
-For an ordinary 0.4 mm setup try 0.10, 0.20, 0.30 and 0.40 mm per side. Use the actual pin or rail geometry, build direction, wall count and seam placement. Label every slot.
+With a 0.4 mm nozzle, try 0.10, 0.20, 0.30 and 0.40 mm per side. Copy the real pin or rail shape, print direction, walls and seam. Label each slot.
 
 **03  Measure**  
-Cool parts, remove burrs and zero the calipers. Measure at several heights in X and Y, away from the base. Small bores are better checked against known pins. Repeat the winning pair.
+Let the parts cool, trim burrs and zero your calipers. Measure X and Y at several heights above the base. Try known pins in small bores. Reprint the best pair to check it repeats.
 
 **04  Diagnose**  
-Only the bottom binds? Check flare. Holes tight with good outer dimensions? Try hole compensation. A horizontal hole with a drooping crown needs a shape or support change.
+If just the base binds, check for flare. If only the holes run small, try hole compensation. A drooping roof in a horizontal bore calls for a shape change or support.
 
 **05  Correct**  
-If a circular hole reads 9.80 instead of 10.00 mm, test +0.10 mm radial X-Y hole compensation in OrcaSlicer. Positive contour compensation enlarges the outside. Check the next coupon before combining them.
+For a 10.00 mm hole that prints at 9.80 mm, try +0.10 mm radial X-Y hole compensation in OrcaSlicer. Positive contour compensation grows the outside. Check each change on its own strip first.
 
 **06  Scale last**  
-Compare short and long standards. A consistent proportional error after mechanical checks may justify material scaling. A fixed offset does not. Recheck fits after moisture conditioning.
+Compare short and long samples after mechanical checks. If twice the length gives twice the error, consider material scaling. A fixed error needs another fix. Recheck after moisture conditioning.
 
-> Print-in-place joints may fuse even when separate pieces slide. Test the assembled joint, including its vertical gap and first layer.
+> Parts that slide beautifully can fuse when printed together. Test the joint in place, including its vertical gap and first layer.
 
 [09 Corners lift or the base flares](#page-9) · [50 A pin through a bore](#page-50) · [51 A fit ladder you can keep](#page-51)
 
@@ -1011,27 +1018,27 @@ Compare short and long standards. A consistent proportional error after mechanic
 
 ## 34 · Stronger parts by design
 
-Sketch the load path from the point of contact to the mounting point. A stronger print often starts with one change in orientation.
+Trace a finger from the load to the mounting screw. Wherever that route turns a sharp corner, pause and look at how the layers meet.
 
 **Shelf clip**  
-Picture the clip bending open. Put its C-shaped outline flat on the bed if possible so continuous roads run around the bend. Round the inside of the C and inspect perimeters through the root.
+Picture the clip springing open. Lay its C flat on the plate if you can, so the strands sweep right around the bend. Round the inside corner. Check that walls run through the root.
 
 **Beam**  
-For a solid rectangular cross-section, bending stiffness scales with width × depth³ about the appropriate axis. Turn the deep dimension into the bend. A printed hollow beam also depends on skin and web design.
+A ruler bends easily flat and stiffens on edge. For a solid rectangle, bending stiffness scales with width × depth³. Put depth in the bend direction. Hollow prints depend on skins and webs, too.
 
 **Snap arm**  
-Lengthen the compliant section and round the root to spread strain. Add a lead-in ramp and a travel stop. Test repeated opening on a short sample before printing the enclosure.
+Lengthen the part that flexes and round its root. Give the latch a ramp on the way in and a stop before it bends too far. Cycle a small sample before printing the whole case.
 
 **Bolt boss**  
-Use a broad base, a fillet and enough continuous walls around the hole. Add a washer seat. Preview the boss at the insertion depth to check for an unsupported thin ring.
+Give the post a broad, filleted foot and a flat seat for a washer. Follow the walls around the hole in preview. Check for a thin unsupported ring where the insert ends.
 
 **Horizontal bore**  
-Replace the upper arc with two printable slopes meeting in a point when clearance permits. Keep the functional lower arc. A split housing can give a cleaner bearing seat.
+If there’s room above the pin, give the hole a pointed roof. Two gentle slopes can print cleanly while the lower arc stays round. For a bearing, consider a split housing.
 
 **Large parts**  
-Split at accessible, low-stress faces. Add alignment pins and a lap or keyed joint. Leave clearance for adhesive. Dry-fit and clamp a small trial before committing to the whole assembly.
+Choose a seam you can reach in a lightly loaded area. Add locating pins and a lap or key. Allow space for glue. Try fitting and clamping a short stretch of the joint first.
 
-> A corner fillet on the bottom edge can create a severe overhang. A chamfer there often prints cleaner while a large internal radius protects the root.
+> A lovely radius can leave the first few layers hanging in air. Try a chamfer along the bottom edge and keep the generous inside radius at the root.
 
 [15 Weak parts and split layers](#page-15) · [21 Walls, skins and detail](#page-21) · [37 Finish, join and add hardware](#page-37)
 
@@ -1041,25 +1048,25 @@ Split at accessible, low-stress faces. Add alignment pins and a lap or keyed joi
 
 ## 35 · Change filament or clear a jam
 
-Start with the least invasive check. Use the manufacturer’s unload, purge and service procedures for the installed hotend.
+Start at the reel. A crossed loop is a much nicer find than a blocked nozzle. Use the service steps for your exact hotend.
 
-<img src="images/2007_2.jpg" width="7%" alt="Inspect the feed path and identify the heatsink cooling hardware"> <img src="images/2007_4.jpg" width="7%" alt="Inspect the feed path and identify the heatsink cooling hardware"> 
+<img src="images/2007_2.jpg" width="7%" alt="Trace the feed path and locate the fan that cools the heatsink."> <img src="images/2007_4.jpg" width="7%" alt="Trace the feed path and locate the fan that cools the heatsink."> 
 
-_Inspect the feed path and identify the heatsink cooling hardware · Prusa Research_
+_Trace the feed path and locate the fan that cools the heatsink. · Prusa Research_
 
 **01  Trace**  
-Check reel tangles, tubing bends and feeder debris. Stop repeated retries if the drive clicks. Use the approved unload cycle. Never yank cold filament through a solid plug.
+Check crossed turns, tight tube bends and grit in the feeder. If the drive clicks, stop retrying. Use the approved unload cycle. Never tug cold filament through a solid plug.
 
 **02  Reload**  
-Secure the old end. Trim the new end as directed, straighten it and load through the normal path. For incompatible temperature ranges use an approved transition material or procedure.
+Clip the old end to its reel. Trim the new tip as directed, straighten it and load normally. If temperature ranges don’t overlap, use an approved transition material or procedure.
 
 **03  Verify**  
-Purge safely into the waste area until flow is steady and the previous color is gone. A strand that curls slightly is inconclusive. Test a slow patch for missing lines.
+Purge into the waste area until the strand flows evenly and the old color clears. A little curl alone tells you very little. Print a slow patch and look for gaps.
 
 **04  Escalate**  
-If restricted, use a cold pull only on a compatible assembly with the specified material and temperatures. Follow model-specific instructions for nozzle replacement. Stop if wiring is buried or damaged.
+Still restricted? Use a cold pull only if the maker supports it, with the specified filament and temperatures. For a nozzle change, follow that model’s steps. Stop for buried or damaged wires.
 
-> Some nozzle systems require hot tightening and others are changed cold. Identify the exact assembly before applying a wrench.
+> Find the exact nozzle assembly in the manual before you reach for a wrench. Some need hot tightening. Others come out cold.
 
 [11 Thin walls and missing lines](#page-11) · [19 Dry, store and recover a spool](#page-19) · [36 Maintain a reliable printer](#page-36)
 
@@ -1069,27 +1076,27 @@ If restricted, use a cold pull only on a compatible assembly with the specified 
 
 ## 36 · Maintain a reliable printer
 
-Use this as an inspection schedule. Follow the machine’s service intervals and approved products for lubrication, tension and replacement.
+Give the machine a quick look whenever a reel runs out. Use the maker’s intervals and supplies for lubrication, tension checks and replacement.
 
 **Before printing**  
-Check the plate underside and locating tabs, spool path, nozzle exterior and full travel envelope. Look for loose connectors, frayed insulation and plastic around the heater.
+Look under the cool plate for stray plastic. Check locating tabs, spool path, nozzle and full travel. Look for loose plugs, worn insulation or plastic creeping up the heater.
 
 **Every spool**  
-With the machine cool and isolated, inspect the drive gear for debris, tube ends for wear and fan intakes for dust. Check bed and toolhead play using the maker’s procedure.
+With power disconnected and the machine cool, look for shavings in the drive gear, worn tube ends and dust at fan intakes. Check bed and toolhead play as the maker directs.
 
 **Periodically**  
-Inspect belts for fraying and pulley alignment. Check cable strain relief at points of repeated flexing. Service rails, rods and screws only as specified. Some bushings must run dry.
+Check belt edges for fraying, pulley alignment and cable support where wires bend repeatedly. Service rails, rods and screws as specified. Some bushings need to stay dry.
 
 **After abrasives**  
-Look for a worn tip, changes in flat width and loss of detail on a reference part. Compare with a known-good nozzle. Check guides and drive teeth for accelerated wear.
+Compare the tip and its flat face width with a good nozzle. Check detail on a familiar part. Abrasive blends can wear the guides and drive teeth, too.
 
 **After service**  
-Restore covers and guards, clear tools and verify sensors read plausibly. Run self-test and watch the initial heat, home and first layer. Stop for a new noise or unexpected movement.
+Replace covers and guards, clear tools and check sensor readings. Run self-test. Watch the first heat, homing move and first layer. Stop for a new sound or unexpected motion.
 
 **Keep on hand**  
-A compatible spare nozzle or module, correct service tools, approved lubricant, lint-free wipes, flush cutters, eye protection and a known-good spool cover many interruptions.
+Keep a matching nozzle or module, service tools, approved lubricant, lint-free wipes, flush cutters and eye protection handy. Save a little of a spool you trust for testing.
 
-> Log machine hours and what changed. A nozzle swap, slicer update and new spool on the same day make a sudden defect hard to trace.
+> Log the hours and changes. A nozzle swap, new spool and slicer update on Saturday make Sunday’s mystery harder to solve.
 
 [12 Layer shifts and ringing](#page-12) · [27 Which test comes next?](#page-27) · [35 Change filament or clear a jam](#page-35)
 
@@ -1099,31 +1106,31 @@ A compatible spare nozzle or module, correct service tools, approved lubricant, 
 
 ## 37 · Finish, join and add hardware
 
-Test the entire finishing sequence on a scrap printed with the same material and orientation. Keep a clean sample for comparison.
+Print a scrap in the same material and orientation. Try the whole finish on it, primer through topcoat. Keep a bare twin beside it.
 
 <img src="images/inserts.jpg" width="8%" alt="Insert and sectioned boss"> 
 
 _Insert and sectioned boss · Illustration_
 
 **Trim**  
-Wear eye protection. Support the part close to the cut and snip supports into small pieces. Deburr away from fingers. A small CAD chamfer can eliminate repeated edge cleanup.
+Wear eye protection. Support the part near the cut. Snip supports into small bites and deburr away from fingers. If you keep trimming the same edge, add a chamfer in CAD.
 
 **Smooth**  
-Start around 220 grit for obvious ridges, then 400 for refinement. Use light pressure to avoid softening. Control dust and collect debris. Avoid dry sanding fiber-filled prints at home.
+Try 220 grit on high ridges, then 400 to refine. Press lightly so friction won’t soften the plastic. Control dust and collect debris. Avoid dry sanding fiber-filled prints at home.
 
 **Paint**  
-Clean and dry the surface. Mask threads and fits. Try a compatible plastic primer on scrap. Follow coating safety, ventilation and cure instructions. Keep solvent vapors away from heat and ignition.
+Clean and dry the part. Mask threads and mating faces. Try a plastic-compatible primer on scrap. Follow safety, ventilation and cure directions. Keep vapors clear of heat and ignition.
 
 **Bond**  
-Match adhesive to polymer. Test a lap joint with the recommended preparation and cure. PP can need special treatment. A keyed joint helps alignment and spreads shear better than a narrow butt joint.
+Match glue to plastic. PP may need special treatment. Make a lap sample with the recommended prep and cure. A key helps the halves line up and spreads shear better than a narrow butt joint.
 
 **Heat-set insert**  
-Use the insert supplier’s pilot, taper and depth. Print a boss coupon. In a ventilated work area, use a temperature-controlled insertion tool, press straight without forcing, then let cool before threading.
+Copy the supplier’s pilot hole, taper and depth into a test boss. Work with ventilation and a temperature-controlled insertion tool. Press straight, never force it, and let it cool before fitting a screw.
 
 **Captive nut**  
-Allow clearance across flats and a route to insert the nut. Check that the screw length will not bottom out. For a paused print, test the pause command and keep metal fully below the next path.
+Leave room across the flats and a way in for the nut. Check that the screw won’t bottom out. Test a print pause on scrap first. The nut must sit fully below the next nozzle path.
 
-> A pressed insert can displace enough plastic to swell a nearby wall. Section a spare boss to inspect the remaining material and bottom clearance.
+> A warm insert pushes plastic somewhere. Slice through a spare boss to see what’s left under the insert and whether the wall beside it swelled.
 
 [33 Fit, clearance and holes](#page-33) · [34 Stronger parts by design](#page-34) · [51 A fit ladder you can keep](#page-51)
 
@@ -1133,27 +1140,27 @@ Allow clearance across flats and a route to insert the nut. Check that the screw
 
 ## 38 · Can I save a long print?
 
-Prevent the expensive failures first. A small section can answer a question about fit, support access or finish in minutes.
+A sixteen-hour print deserves a ten-minute rehearsal. Pick the one feature you’re least sure of and give it the plate to itself.
 
 **Material budget**  
-Weigh the reel and subtract the empty spool mass. A 720 g reel with 245 g tare holds about 475 g. A 450 g estimate leaves only 25 g for estimation error and any uncounted purge.
+Weigh the reel and subtract the empty spool. A 720 g reel with a 245 g core holds about 475 g. On a 450 g job that leaves just 25 g for estimate errors and any uncounted purge.
 
 **Crop a test**  
-Cut out the hinge, socket or embossed text in a copy of the project. Keep orientation and nearby walls intact. Preserve the original height if testing cooling, wobble or tall supports.
+Cut out the hinge, socket or raised lettering in a copy of the project. Keep the same orientation and nearby walls. For cooling, wobble or tall supports, keep the full height.
 
 **Anchor an ear**  
-Place a one-layer disc just overlapping a troublesome corner. Check that it merges in preview and misses functional edges. Trim after cooling. Repeat with identical bed preparation.
+Overlap a lifting corner with a disc one layer thick. Check in preview that the two join and the disc clears mating faces. Keep bed prep the same for the test. Trim the ear after cooling.
 
 **Plan the pause**  
-Use a supported layer pause for a color change. Preview the first new-color layer, then test parking and resume on a short model. Purge clear of the part and remove loose strands safely.
+Preview the first layer in the new color. Rehearse a supported pause, park and restart on a short print. Purge clear of the part and remove loose strands safely.
 
 **Lose one object**  
-If the printer supports object exclusion and objects were labeled, cancel the failed object only when debris cannot interfere. A moving loose part or nozzle blob calls for stopping the job.
+If your printer supports skipping labeled objects, skip the failed one only if debris stays clear. Stop the job if a loose piece slides around or plastic gathers on the nozzle.
 
 **Recover a section**  
-If a tall part failed cleanly, measure the usable flat portion after removal. Cut the model at that height, print the remainder separately and join on a low-stress seam. Expect a visible line.
+If the break is clean, remove the print and measure to the last usable flat surface. Split the model there. Print the rest separately if the joint sees little stress. Expect the seam to show.
 
-> Keep a small library of your own reference prints. A labeled fit ladder and a bridge sample are faster to consult than another full calibration run.
+> Keep a drawer of answers. A labeled fit strip and a little bridge from a good run can save a whole evening of calibration.
 
 [05 What failed first?](#page-5) · [06 From file to first layer](#page-6) · [42 Quick calculations](#page-42)
 
@@ -1163,31 +1170,31 @@ If a tall part failed cleanly, measure the usable flat portion after removal. Cu
 
 ## 39 · How a filament printer works
 
-Follow the plastic from spool to part. Each stage leaves a different signature when something goes wrong.
+Tooth marks on filament, a skip in a wall, a lifted corner. Each tells you where to pick up the trail.
 
 <img src="images/nozzle.jpg" width="9%" alt="First pass"> 
 
 _First pass · Illustration_
 
 **Feed**  
-The extruder grips solid filament. A direct drive sits near the hotend. A Bowden system pushes through a longer tube, which stores more elastic movement. Either can lose traction if spool drag rises.
+The extruder grips the filament. A direct drive sits by the hotend. In a Bowden tube the longer strand can flex like a spring. Either drive can slip if the spool pulls back too hard.
 
 **Melt**  
-A heatsink and heat break keep the upstream path cool. The heater melts polymer near the nozzle. A temperature sensor measures the block or heater region. Fast-moving polymer may leave cooler than the setpoint suggests.
+A heatsink and heat break keep the incoming strand stiff. The heater melts it near the nozzle. The sensor reads near the heater. Plastic rushing through can leave cooler than the display suggests.
 
 **Lay down**  
-The tip squeezes a bead onto the previous surface. Adjacent roads overlap and hot polymer joins across the interface. A hot strand laid over empty space must reach support before it sags.
+The nozzle presses a bead onto the surface. Neighbors overlap and fuse while hot. Over a gap, a strand has only the far edge to catch it before it sags.
 
 **Move**  
-X and Y describe the layer plane. Z stacks the layers. Bed-moving and coupled-belt printers use different motor combinations to produce those same coordinates.
+X and Y draw the layer. Z sets the next one above it. Watch a moving bed and a coupled-belt printer draw the same square. The motors divide the work quite differently.
 
 **Cool**  
-A new road must stay hot enough to bond and cool soon enough to hold shape. Uneven contraction pulls at corners. Hot upper walls over a cold base can introduce stress long after the first layer.
+A line needs heat to bond and time to cool into shape. Uneven shrinkage pulls at corners. Hot walls above a cool base can build up stress hours after the first layer went down.
 
 **Interpret**  
-A slicer converts surfaces to paths. Firmware schedules movement and heating. If a line is missing in preview, investigate geometry or slicing. If it exists only in preview, investigate delivery and motion.
+The slicer draws paths. Firmware times the moves and heat. Missing line in preview? Look at the model and slicer. Line in preview but missing from the print? Check feeding and motion.
 
-> Fused filament fabrication (FFF) and fused deposition modeling (FDM) describe the same broad process in this guide.
+> You’ll see two names for this family of printers, fused filament fabrication (FFF) and fused deposition modeling (FDM).
 
 [11 Thin walls and missing lines](#page-11) · [24 Speed, heat and throughput](#page-24) · [48 What the first pass leaves](#page-48)
 
@@ -1197,27 +1204,27 @@ A slicer converts surfaces to paths. Firmware schedules movement and heating. If
 
 ## 40 · Translate slicer language
 
-Names differ across PrusaSlicer, Cura, OrcaSlicer and related tools. Confirm units, scope and sign in the tooltip before copying a value.
+One slicer asks for a fraction, another a percentage. Before borrowing a setting, read the tooltip for its units, sign and where it applies.
 
 **Perimeters**  
-Walls or shells around each layer. Wall loops count paths. Wall thickness requests a distance. Top and bottom shells are solid skins. “External” usually refers to paths on exposed boundaries, including holes.
+Perimeters trace the edges of a layer. Wall loops count passes. Wall thickness asks for a distance. Top and bottom shells make solid skins. The wall inside a hole usually counts as “external.”
 
 **Flow**  
-Extrusion multiplier or flow ratio. A ratio of 0.98 corresponds to 98%. Maximum volumetric speed is a separate rate in mm³/s. Firmware flow overrides can multiply slicer corrections.
+Extrusion multiplier and flow ratio scale the amount extruded. A ratio of 0.98 means 98%. Firmware overrides can multiply that again. Maximum volumetric speed caps the rate in mm³/s.
 
 **Tram / mesh / Z**  
-Tramming aligns the bed plane to XY travel. A mesh maps surface variation. Z offset defines a vertical reference correction. A tilted bed, a local bump and a uniformly wrong gap are different faults.
+A tilt across the plate? Tramming aligns the bed to XY travel. A local bump? A mesh maps the surface. The same wrong gap everywhere? Check the Z offset, your vertical reference correction.
 
 **Skirt / brim / raft**  
-A skirt outlines the print without touching it. A brim attaches around the base to add grip. A raft builds a sacrificial platform underneath and changes bottom finish, time and material use.
+A skirt circles the print without touching. A brim grips the edges. A raft puts a disposable platform under the whole piece. Allow extra time and plastic, and expect a different bottom finish.
 
 **STL / STEP / 3MF**  
-STL is a triangle mesh. STEP can carry precise CAD geometry into compatible tools. A 3MF project may include units, multiple parts and settings. Open unfamiliar projects cautiously and review overrides.
+STL stores triangles. STEP can bring precise geometry into compatible CAD tools. A 3MF project can include units, parts and settings. Review overrides carefully when opening someone else’s file.
 
 **Manifold**  
-A solid should enclose a volume with no open seams or ambiguous intersections. Repair geometry, then inspect the sliced result. Automatic repair can close intentional openings.
+Picture a solid with an unbroken skin. Check for open seams and crossing surfaces. Inspect the slice after repair. The software may have filled your screw holes.
 
-> Machine profiles describe hardware, filament profiles describe the spool and process profiles describe the print. Check object and region overrides when a global edit seems to do nothing.
+> The machine profile covers hardware, filament covers the spool and process covers the print. A stubborn local setting? Look for an object or region override.
 
 [06 From file to first layer](#page-6) · [21 Walls, skins and detail](#page-21) · [24 Speed, heat and throughput](#page-24)
 
@@ -1227,27 +1234,27 @@ A solid should enclose a volume with no open seams or ambiguous intersections. R
 
 ## 41 · Resin printing at home
 
-Vat photopolymerization cures liquid resin with light. Choose it for fine detail only if you can manage the full chemical workflow, including contaminated waste.
+Light cures liquid resin one layer at a time. The fine detail is tempting. Make room for washing, curing and contaminated waste before you buy.
 
 **Before buying**  
-Plan a dedicated ventilated area with spill containment, washable work surfaces and separate clean and dirty zones. Exclude children and pets. Read resin, cleaner and equipment safety guidance.
+Set aside a ventilated space with spill containment, washable surfaces and separate clean and dirty areas. Keep children and pets out. Read the safety guidance for resin, cleaner and equipment.
 
 **Protect**  
-Wear splash goggles, protective clothing and chemical-resistant gloves selected from the SDS for the resin and cleaner. Replace contaminated gloves promptly. Wash exposed skin with soap and water, never solvent.
+Wear splash goggles, protective clothing and chemical-resistant gloves. Check both safety data sheets (SDS) for glove choice. Change soiled gloves promptly. Wash skin with soap and water, never solvent.
 
 **Prepare**  
-Use a supported machine and resin profile. Orient to reduce abrupt changes in layer area. Support new islands and avoid suction cups. Hollow parts need drain and vent paths and access for washing and curing inside.
+Choose a supported printer and resin profile. Orient to ease sudden changes in layer area. Support islands and avoid cup shapes that trap suction. Hollow prints need drains, vents and access to wash and cure inside.
 
 **Print**  
-Inspect the vat and film as directed. Run a small exposure test for the resin, layer height and temperature. After a failure check for cured debris before the plate descends again.
+Check the vat and film as directed. Test exposure on a small piece at your layer height, temperature and resin choice. After a failure, check for cured fragments before the plate descends.
 
 **Wash and cure**  
-Use the specified wash liquid, time and post-cure schedule. Keep flammable cleaners sealed away from ignition. Dry as required before curing. Reject sealed pockets of uncured resin.
+Follow the specified wash liquid, wash time and post-cure schedule. Seal flammable cleaners away from ignition. Dry as directed before curing. Reject sealed pockets of liquid resin.
 
 **Waste**  
-Keep uncured resin, wash water, solvent and contaminated wipes out of drains. Collect in compatible labeled containers and follow local hazardous-waste rules. Water-washable resin still contaminates the rinse.
+“Water-washable” still leaves resin in the rinse. Keep resin, wash water, solvents and used wipes out of drains. Collect in compatible labeled containers. Follow local hazardous-waste rules.
 
-> If liquid reaches eyes, flush immediately with clean water and seek urgent medical guidance per the SDS. Stop work for a spill beyond your training or equipment.
+> For eye contact, flush immediately with clean water and seek urgent medical guidance per the SDS. Stop work if a spill exceeds your training or equipment.
 
 [16 Which filament fits the job?](#page-16) · [25 Supports that come away](#page-25) · [39 How a filament printer works](#page-39)
 
@@ -1257,27 +1264,27 @@ Keep uncured resin, wash water, solvent and contaminated wipes out of drains. Co
 
 ## 42 · Quick calculations
 
-Use the same units throughout. These estimates help catch implausible slicer values before you commit a roll.
+How much is really left on that reel? Keep the units straight and you can work it out on a scrap of paper.
 
 **Filament length**  
-For round filament, area = π × diameter² ÷ 4. A 1.75 mm strand is about 2.405 mm². One meter therefore occupies about 2.405 cm³. At 1.24 g/cm³ that is roughly 2.98 g/m.
+For round filament, area = π × diameter² ÷ 4. A 1.75 mm strand has an area of about 2.405 mm². A meter fills about 2.405 cm³. At 1.24 g/cm³ it weighs 2.98 g/m.
 
 **Remaining length**  
-Divide net grams by grams per meter. At 2.98 g/m, 150 g gives about 50 m. Use the density of the exact grade. Filled and foaming products can differ substantially.
+Divide the plastic’s net weight by grams per meter. At 2.98 g/m, 150 g gives about 50 m. Check your grade’s density, especially for filled or foaming filament.
 
 **Project cost**  
-Material = grams ÷ 1,000 × price per kg. A 180 g job at $24/kg costs $4.32 in plastic. Add purge, rejected parts and consumables if omitted from the estimate.
+Divide grams by 1,000 and multiply by the kilo price. A 180 g job at $24/kg uses $4.32 of plastic. Add any purge, rejects and consumables the estimate missed.
 
 **Power**  
-Measured average kW × hours × tariff. At 0.12 kW for 8 h and $0.25/kWh, energy costs $0.24. Heater nameplate wattage is a peak rating. Use a suitably rated meter for the average.
+Multiply average kW by hours and local price per kWh. At 0.12 kW for 8 h at $0.25/kWh, you spend $0.24. The heater label gives a peak rating. Use a suitably rated meter for the average.
 
 **Thickness**  
-Required top layers = desired roof thickness ÷ layer height, rounded up. For 1.2 mm at 0.16 mm use eight layers. With variable height inspect actual skin depth in preview.
+Divide roof thickness by layer height and round up. A 1.2 mm roof at 0.16 mm takes eight layers. With variable layers, check actual skin depth in preview.
 
 **Time**  
-A saved job estimated at 6 h but taking 6 h 36 min has a factor of 1.10. Budget about 11 h for a similar 10 h estimate, then allow for preparation and cooling.
+If a “6 h” job takes 6 h 36 min, multiply similar estimates by 1.10. For a 10 h estimate, allow about 11 h on the machine plus setup and cooling.
 
-> Keep units on the label. Linear speed uses mm/s, acceleration uses mm/s² and melt throughput uses mm³/s.
+> Watch the exponents. Speed uses mm/s, acceleration uses mm/s² and melt throughput uses mm³/s.
 
 [21 Walls, skins and detail](#page-21) · [24 Speed, heat and throughput](#page-24) · [38 Can I save a long print?](#page-38)
 
@@ -1287,19 +1294,19 @@ A saved job estimated at 6 h but taking 6 h 36 min has a factor of 1.10. Budget 
 
 ## 44 · Inside a printed wall
 
-Three orange loops wrap the part. The ivory roof stops halfway across so you can see where the first solid layer has to bridge the teal interior.
+Three orange loops hug the rim. We’ve stopped the ivory roof halfway across so you can follow a single strand out over the teal infill.
 
-<img src="images/cover.jpg" width="10%" alt="Section model with a partial roof. Colors identify path types."> 
+<img src="images/cover.jpg" width="10%" alt="Cutaway model. Each color marks a different kind of path."> 
 
-_Section model with a partial roof. Colors identify path types. · Illustration_
+_Cutaway model. Each color marks a different kind of path. · Illustration_
 
 **Read the edge**  
-A scratch across one orange line can be cosmetic. A split that follows an entire layer can separate every wall at once. Check the direction of tension before increasing the wall count.
+A nick across one orange strand might just spoil the finish. A crack running along a layer can take every wall with it. Trace the pull on the part before adding more walls.
 
 **Follow the span**  
-The first roof pass can only land on the paths immediately below it. Tracks two layers down may look supportive from above but leave a void under the crossing.
+Stand the model on edge in preview. A teal line two layers down looks reassuring from above. Only a line touching the underside can support that first roof crossing.
 
-> To inspect your own part, hide the top solid layers in preview, then bring back just the first one.
+> Hide all the solid top layers in preview. Bring back just one. Where does each strand land?
 
 [21 Walls, skins and detail](#page-21) · [22 Infill pattern atlas](#page-22) · [45 Why a roof falls in](#page-45)
 
@@ -1309,22 +1316,22 @@ The first roof pass can only land on the paths immediately below it. Tracks two 
 
 ## 45 · Why a roof falls in
 
-Two prints can have the same top thickness and different first spans. Compare them one layer below the roof.
+Give two lids the same roof thickness and one can still sag. The clue lies one layer below the roof.
 
-<img src="images/bridge.jpg" width="9%" alt="Three orange strands sag between supports. The pale paths show the intended crossing."> 
+<img src="images/bridge.jpg" width="9%" alt="Three orange strands droop below the pale paths they were meant to follow."> 
 
-_Three orange strands sag between supports. The pale paths show the intended crossing. · Illustration_
+_Three orange strands droop below the pale paths they were meant to follow. · Illustration_
 
 **01  Inspect**  
-In preview, note which way the first roof roads run. Measure the widest distance between supporting lines along those roads. Check the center of the largest cell.
+Find the first solid roof layer in preview. Follow a strand across the widest part of an infill cell. Measure how far it travels between supports along that line.
 
 **02  Isolate**  
-Crop two shallow lids with the same area and height. Hold the roof thickness fixed. On the second lid reduce the unsupported distance by increasing local fill.
+Cut two shallow lids of equal size and height. Keep the same roof thickness. Bring the supports closer together on just one lid by increasing local infill.
 
 **03  Decide**  
-If only the second lid closes, change the support spacing. If both improve gradually with each new solid layer, test another two roof layers at the original density.
+If only the denser lid closes, tighten the spacing. If both lids improve a little with each new solid layer, try two more roof layers at the original infill density.
 
-> A roof that opens only along its rim calls for a wall-overlap check. Extra fill at the center misses that failure.
+> If the only gap runs along the rim, check where the roof overlaps the wall. More plastic in the middle won’t reach it.
 
 [13 Bridges and curled edges](#page-13) · [14 Holes and ridges on top](#page-14) · [23 Specialized infill patterns](#page-23)
 
@@ -1334,19 +1341,19 @@ If only the second lid closes, change the support spacing. If both improve gradu
 
 ## 46 · Shift or echo?
 
-Read the outline before the surface. A shift changes where the wall is. Ringing repeats the shape of a nearby edge and fades with distance.
+Look at the silhouette. A shift moves the wall. Ringing leaves it in place with a row of ever fainter copies of the corner beside it.
 
-<img src="images/echo.jpg" width="12%" alt="Exaggerated oscillation along the face just after the left corner."> 
+<img src="images/echo.jpg" width="12%" alt="A magnified view of the ripples trailing the left corner."> 
 
-_Exaggerated oscillation along the face just after the left corner. · Illustration_
+_A magnified view of the ripples trailing the left corner. · Illustration_
 
 **Follow a corner**  
-Run a straightedge up the vertical edge. A permanent ledge above one layer suggests lost position. Several shallow copies of the edge side by side point to vibration.
+Stand a straightedge against the corner. A lasting step in the outline suggests lost position. Several faint copies of the corner side by side suggest vibration.
 
 **Move the light**  
-Shine a lamp nearly parallel to the wall. Rotate the print slightly. Shallow ripples cast alternating bands while a step remains a distinct ledge.
+Skim a lamp beam across the face and turn the part a little. Watch the bands of light and shade travel across the ripples. A step keeps its sharp outline.
 
-> For a repeatable comparison, use one lamp position and mark the machine X and Y directions on each sample.
+> Mark X and Y on the base before lifting the print. Keep the lamp in one spot for the next comparison.
 
 [12 Layer shifts and ringing](#page-12) · [36 Maintain a reliable printer](#page-36) · [47 Test an echo](#page-47)
 
@@ -1356,22 +1363,22 @@ Shine a lamp nearly parallel to the wall. Rotate the print slightly. Shallow rip
 
 ## 47 · Test an echo
 
-A square tower with a sharp outside corner can separate the effect of acceleration from filament or cooling changes.
+A square tower gives you four sharp turns to study. Change only the acceleration and watch what happens to the ripples.
 
-<img src="images/shift.jpg" width="10%" alt="A true shift. The top section keeps its new position for every later layer."> 
+<img src="images/shift.jpg" width="10%" alt="A true shift for comparison. Every layer above the step stays offset."> 
 
-_A true shift. The top section keeps its new position for every later layer. · Illustration_
+_A true shift for comparison. Every layer above the step stays offset. · Illustration_
 
 **01  Set a control**  
-Print a short hollow square with a seam on the far corner. Keep the same orientation, temperature and outer-wall speed. Record wall acceleration and any firmware cap.
+Print a short hollow square. Put the seam on the far corner. Record wall acceleration and any firmware cap. Keep orientation, temperature and outer-wall speed fixed.
 
 **02  Change one input**  
-Repeat at half the external-wall acceleration, within machine limits. Check that the firmware accepts the change. Compare the same face under raking light.
+Halve outer-wall acceleration within machine limits. Verify the firmware accepts it. Compare the same face of both towers under low side light.
 
 **03  Interpret**  
-Less echo implicates motion response. Check mechanical play before resonance calibration. A persistent ledge deserves a collision and drive inspection even if slower motion hides it.
+Quieter ripples suggest vibration. Check for play before tuning resonance. A lasting step calls for a drive check and a search for collision marks, even if slowing down hides it.
 
-> Even stripes across the full face? Try Orca’s vertical fine artifact (VFA) speed test. Check achieved speeds in preview and compare wall angles before choosing a quieter speed band.
+> Even stripes from end to end? Run Orca’s vertical fine artifact (VFA) speed test. Check speeds in preview and compare wall angles before picking the cleanest speed range.
 
 [12 Layer shifts and ringing](#page-12) · [30 Bulging corners at speed](#page-30) · [46 Shift or echo?](#page-46)
 
@@ -1381,19 +1388,19 @@ Less echo implicates motion response. Check mechanical play before resonance cal
 
 ## 48 · What the first pass leaves
 
-A nozzle deposits a flattened strand. Adjacent strands must touch without pushing excess material up into the next pass.
+The nozzle lays a flattened strand. Its neighbor should just meet it, leaving no ridge for the tip to plow through.
 
-<img src="images/nozzle.jpg" width="9%" alt="The flat land around the nozzle outlet shapes the fresh road against the plate."> 
+<img src="images/nozzle.jpg" width="9%" alt="The flat ring around the nozzle opening shapes the new bead against the plate."> 
 
-_The flat land around the nozzle outlet shapes the fresh road against the plate. · Illustration_
+_The flat ring around the nozzle opening shapes the new bead against the plate. · Illustration_
 
 **Read the line**  
-At a fixed extrusion volume, a larger gap leaves a narrower, rounder road. A smaller gap forces more plastic sideways. Eventually the tip starts dragging through it.
+Hold extrusion volume steady. Open the gap and the bead gets rounder and narrower. Close it and the plastic spreads sideways until the nozzle starts dragging through it.
 
 **Read the group**  
-One tidy line cannot tell you whether adjacent roads fuse. Inspect several return passes, away from turns where acceleration changes pressure.
+One gorgeous line tells you little about how two will join. Check several passes well away from the turns, where pressure changes.
 
-> Judge the underside, the upper surface and whether the patch stays together. Any one clue alone can be misleading.
+> Look at the top, turn the patch over and see if it holds together when you flex it. Read all three clues.
 
 [08 Read the first layer](#page-8) · [31 Flow ratio by solid patches](#page-31) · [49 Map the build plate](#page-49)
 
@@ -1403,22 +1410,22 @@ One tidy line cannot tell you whether adjacent roads fuse. Inspect several retur
 
 ## 49 · Map the build plate
 
-Print a patch at the center and near each usable corner. Keep a drawing of the five locations beside the printer.
+Draw the plate on a scrap of paper. Mark the front. Print one patch in the middle and one near each usable corner.
 
-<img src="images/gap.jpg" width="14%" alt="Exaggerated gaps at left, joined roads in the center and crowding at right."> 
+<img src="images/gap.jpg" width="14%" alt="Enlarged gaps at left, joined lines in the middle, crowding at right."> 
 
-_Exaggerated gaps at left, joined roads in the center and crowding at right. · Illustration_
+_Enlarged gaps at left, joined lines in the middle, crowding at right. · Illustration_
 
 **01  Slice**  
-Place five 20 mm squares inside the printable area. Make them exactly one first layer tall. Check that all have the same fill direction and avoid purge lines, clips and excluded zones.
+Place five 20 mm squares, each exactly one first layer tall. Give all five the same fill direction. Keep clear of purge lines, clips and any excluded areas.
 
 **02  Compare**  
-Let the sheet cool. Label each patch before lifting it. Grade it as separated, joined or ridged. A uniform error suggests checking global setup. A single bad area calls for a local check.
+Let the plate cool. Label the patches before lifting them. Write “apart,” “joined” or “ridged” on your map. Five matching faults suggest a global issue. One odd square points to a local one.
 
 **03  Repeat**  
-Reseat a clean plate. On Klipper, check that startup probes a fresh mesh or loads the intended saved one. A saved default no longer loads automatically. Avoid replacing a fresh mesh with an old one.
+Clean and reseat the plate. On Klipper, check that startup probes a fresh mesh or loads the right saved one. A saved default no longer loads on its own. Don’t load an old mesh over a fresh one.
 
-> Repeat the same five patches. If a global adjustment helps one corner and spoils four, restore the original offset. Check the affected area and probe repeatability.
+> Run the same five patches. If you fix one corner and spoil four, put the offset back. Check the trouble spot and see how closely the probe repeats.
 
 [08 Read the first layer](#page-8) · [20 Plate compatibility and release](#page-20) · [48 What the first pass leaves](#page-48)
 
@@ -1428,19 +1435,19 @@ Reseat a clean plate. On Klipper, check that startup probes a fresh mesh or load
 
 ## 50 · A pin through a bore
 
-Two similar assemblies can feel completely different. For round, parallel parts, subtract the pin diameter from the bore diameter to find the diametral gap.
+One pin glides home. The other sticks halfway. Start with two round, parallel parts. Bore diameter minus pin diameter gives the total gap across the hole.
 
-<img src="images/bore.jpg" width="12%" alt="Equal nominal bores with two pin diameters. Clearances exaggerated for comparison."> 
+<img src="images/bore.jpg" width="12%" alt="Same nominal bore, two pin sizes. We’ve exaggerated the gaps so you can see them."> 
 
-_Equal nominal bores with two pin diameters. Clearances exaggerated for comparison. · Illustration_
+_Same nominal bore, two pin sizes. We’ve exaggerated the gaps so you can see them. · Illustration_
 
 **Find the choke point**  
-Mark the pin with a removable transfer medium suitable for the material. Slide it in gently, then examine where it rubs. A short mark at the mouth suggests flare. A full-length line can follow a seam.
+Use a removable marking medium that suits the pin. Slide it in gently and look for rub marks. A short scuff at the mouth suggests flare. A stripe end to end may trace the seam.
 
 **Check both ends**  
-Try insertion from either side. If only the plate side catches, address that edge before enlarging the entire hole. Check for a tapered or oval bore.
+Try the pin from both ends. If it catches only at the plate side, fix that lip before opening up the whole bore. Check for taper and ovality, too.
 
-> Roundness, surface texture and alignment affect sliding force. Use the mating part as the final gauge.
+> Shape, texture and alignment all change how a pin slides. Give the actual mating part the last word.
 
 [09 Corners lift or the base flares](#page-9) · [33 Fit, clearance and holes](#page-33) · [51 A fit ladder you can keep](#page-51)
 
@@ -1450,22 +1457,22 @@ Try insertion from either side. If only the plate side catches, address that edg
 
 ## 51 · A fit ladder you can keep
 
-Use a measured pin and a labeled strip of holes. This example assumes a 6.00 mm pin. Substitute the measured diameter of yours.
+Put the pin and its test strip in the same drawer. This one assumes a 6.00 mm pin. Measure yours before drawing the holes.
 
-<img src="images/fit.jpg" width="32%" alt="Nominal diameters in mm. One to four notches identify each test hole."> 
+<img src="images/fit.jpg" width="32%" alt="Bore diameters in mm. Count the notches to identify each hole."> 
 
-_Nominal diameters in mm. One to four notches identify each test hole. · Illustration_
+_Bore diameters in mm. Count the notches to identify each hole. · Illustration_
 
 **01  Draw**  
-For radial gaps of 0.10, 0.20, 0.30 and 0.40 mm, draw bores of 6.20, 6.40, 6.60 and 6.80 mm. Use the actual engagement length. Keep walls and clear spaces between holes.
+For gaps of 0.10, 0.20, 0.30 and 0.40 mm per side, draw bores of 6.20, 6.40, 6.60 and 6.80 mm. Match the depth the pin will enter. Leave room for walls between holes.
 
 **02  Match**  
-Print with the final part’s orientation, seam, walls and material. A flat strip with vertical holes cannot certify the fit of a horizontal bore. Condition nylon before scoring.
+Copy the final orientation, seam, walls and filament. A vertical test hole tells you little about a horizontal bore with a roof to bridge. Condition nylon before judging fit.
 
 **03  Record**  
-Test from tight to loose without forcing. Mark the first free slide and the first unacceptable wobble. Repeat the preferred fit twice. Label the strip with its profile revision.
+Work from tight to loose. Never force the pin. Mark where it first slides freely and where it starts to wobble too much. Repeat your pick twice. Write the profile revision on the strip.
 
-> For an insert, use the maker’s pilot drawing and a separate boss coupon. A free-sliding pin test cannot predict insert retention.
+> Testing an insert? Make a separate boss from the supplier’s pilot drawing. A smooth sliding fit tells you nothing about grip.
 
 [33 Fit, clearance and holes](#page-33) · [37 Finish, join and add hardware](#page-37) · [50 A pin through a bore](#page-50)
 
