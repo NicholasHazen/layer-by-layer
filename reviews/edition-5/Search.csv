@@ -1,0 +1,59 @@
+﻿Query as typed,Visible results,First result in Edition 5,Second result,Suggested first destination (blank if unscored)
+kerf,1,110 Fit a laser-cut tab,,110
+SDA,1,102 Find a missing I²C sensor,,102
+04103,1,81MMU3 stops during a load,,81
+F07,1,F07 Staircase shift,,F07
+2,0,,,2
+3,0,,,3
+4,1,04Match the print,,
+43,0,,,43
+54,0,,,54
+55,0,,,55
+56,0,,,56
+57,24,F01 Loose starts,F02 Ripples in a solid patch,
+58,12,F01 Loose starts,F02 Ripples in a solid patch,
+84,24,F01 Loose starts,F02 Ripples in a solid patch,84
+85,1,85 Find a task,,85
+98,1,98 Budget the supply and the return,,98
+157,0,,,
+Z offset,3,80Prusa first-layer diagnosis,08Read the first layer,
+stringing,4,F13 Fine webs,04Match the print,F13
+spaghetti,3,F05 A nest above the print,F24 Loose bridge strands,F05
+filament not sticking,0,,,F01
+print not sticking,2,F01 Loose starts,08Read the first layer,F01
+corner lifting,5,F03 Corner peeling up,04Match the print,F03
+layer shift,9,F07 Staircase shift,04Match the print,F07
+holes after travel,3,F15 Starved restart,31Flow ratio by solid patches,F15
+over extrusion,6,F12 Beads along an edge,73Material and speed,
+underextrusion,2,F16 Porous walls,11Thin walls and missing lines,
+pimples,2,F11 One line of pimples,F12 Beads along an edge,
+rough surface,3,F12 Beads along an edge,08Read the first layer,
+PETG,5,16Which filament fits the job?,17Nozzle and bed temperatures,
+PLA temperature,20,F13 Fine webs,"77Creep, heat and relaxation",17
+flow,34,F09 Fine vertical ripples,F12 Beads along an edge,
+speed,38,F09 Fine vertical ripples,F10 Band at a feature,
+I2C,0,,,102
+I²C,125,F01 Loose starts,F02 Ripples in a solid patch,102
+multimeter,1,96 Use the meter without guessing,,96
+LED,12,F10 Band at a feature,F23 Broken sloping shoulder,95
+LED resistor,6,95 Light one LED on purpose,96 Use the meter without guessing,95
+LED not working,0,,,95 or 96
+motor,6,F09 Fine vertical ripples,12Layer shifts and ringing,
+wire,17,05What failed first?,35Change filament or clear a jam,
+droop,3,F24 Loose bridge strands,13Bridges and curled edges,
+heat creep,10,F22 A band of broken roads,"77Creep, heat and relaxation",
+resistor,8,95 Light one LED on purpose,96 Use the meter without guessing,
+lamp,9,F08 Echoes after a corner,F19 Pattern showing through,
+beacon,2,125 Build a bench beacon,"126 Wire, close and verify",125
+electronics,15,95 Light one LED on purpose,96 Use the meter without guessing,
+driver,3,103 Switch a small DC motor,105 From prototype to circuit board,
+ABS,5,"77Creep, heat and relaxation",16Which filament fits the job?,
+bench beacon,1,125 Build a bench beacon,,125
+why is my print stringy,0,,,F13
+stringy,0,,,F13
+bridging,1,52Sources and image credits,,13
+my corners lift,0,,,F03
+ω,129,F01 Loose starts,F02 Ripples in a solid patch,
+M3,2,108 Choose a fastening strategy,125 Build a bench beacon,
+floating input,1,101 Give a button a definite state,,
+balloon,0,,,
