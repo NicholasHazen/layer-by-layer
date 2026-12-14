@@ -1,4 +1,4 @@
-# Workshop • Edition 5
+# Workshop • Edition 6
 
 [Complete binder](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Workshop PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop.pdf) · [Project kit](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-kit.zip) · [Book research](BOOKS.md) · [A–Z](#p128)
 
@@ -10,7 +10,7 @@
 
 ### My print failed
 
-[Match a photo (58)](ATLAS.md#photo-index) · [First layer lifts (8)](README.md#page-8) · [Corners curl (9)](README.md#page-9) · [Threads between parts (10)](README.md#page-10) · [Walls have gaps (11)](README.md#page-11) · [Layers jump (12)](README.md#page-12) · [Bridges sag (13)](README.md#page-13) · [Top has holes (14)](README.md#page-14) · [Part splits (15)](README.md#page-15)
+[Match a photo (58)](ATLAS.md#photo-index) · [Spaghetti or nest (5)](README.md#page-5) · [First layer lifts (8)](README.md#page-8) · [Lift or flared base (9)](README.md#page-9) · [Threads between parts (10)](README.md#page-10) · [Walls have gaps (11)](README.md#page-11) · [Layers jump (12)](README.md#page-12) · [Bridges sag (13)](README.md#page-13) · [Top has holes (14)](README.md#page-14) · [Part splits (15)](README.md#page-15)
 
 ### I need a better profile
 
@@ -26,7 +26,7 @@
 
 ### I’m in the shop
 
-[Choose a process (107)](#p107) · [Locate a hole (109)](#p109) · [Measure laser kerf (110)](#p110) · [Set router feed (111)](#p111) · [Allow wood movement (112)](#p112) · [Bond a joint (113)](#p113) · [Cast a mold (114)](#p114) · [Sew a circuit (115)](#p115) · [Size gears (116)](#p116)
+[Choose a process (107)](#p107) · [Locate a hole (109)](#p109) · [Measure laser kerf (110)](#p110) · [Set router feed (111)](#p111) · [Allow wood movement (112)](#p112) · [Bond a joint (113)](#p113) · [Make a cast copy (114)](#p114) · [Sew a circuit (115)](#p115) · [Size gears (116)](#p116)
 
 ### I want a working build
 
@@ -43,7 +43,7 @@
 - [89 · Will these parts always slide?](#p89)
 - [90 · Build a drawing that can change](#p90)
 - [91 · Spend time where light lands](#p91)
-- [92 · Why 250 mm/s never arrives](#p92)
+- [92 · How much room does 240 mm/s need?](#p92)
 - [93 · Buy minutes with a wider line](#p93)
 - [94 · Pick the winning profile](#p94)
 
@@ -97,13 +97,13 @@
 
 The plug on the bench fits beautifully. Will the fat one in the kitchen drawer fit too? Try both before you decide where the board belongs.
 
-![Those posts need room for the board, the screw heads and the screwdriver coming in above them.](workshop/case.jpg)
+![The slot runs straight toward the round locator. That buys room for a small error in peg spacing.](workshop/locator.png)
 
-*Those posts need room for the board, the screw heads and the screwdriver coming in above them.*
+*The slot runs straight toward the round locator. That buys room for a small error in peg spacing.*
 
-**Sketch three outlines**  Start with the board. Measure hole centers from two adjoining edges. Next, draw the tallest parts on both faces. Finally, sketch the plugs in place, the curve of each cable and a fingertip reaching in to press the latch.
+**Sketch three outlines**  Measure the board and its hole centers from two adjoining edges. Draw the tallest parts on both faces. Finally, sketch the plugs in place, the curve of each cable and a fingertip reaching in to press the latch.
 
-**Give the board a seat**  Let it rest on flat shoulders. Use one peg to set its position and a second in a slot to keep it from turning. Give the other holes some room. Four snug pegs can bow a board over a tiny error in spacing.
+**Give the board a seat**  Rest it on flat shoulders. One round hole locates the board. The second peg can slide along the slot while the sides resist rotation. Leave clearance around the screws. Try paper templates at the shortest and longest hole spacings. Both should sit flat and resist a gentle twist.
 
 **Print the awkward corner**  Keep just the port, two posts and a strip of lid. Seat the board, plug in a cable and close the lid. Now take it all apart. If the captive nut makes a break for the floor, change its pocket or the order of assembly.
 
@@ -203,15 +203,15 @@ Take the part to the desk where it’ll sit. Under the lamp, every step on that 
 
 ## P92
 
-### Why 250 mm/s never arrives
+### How much room does 240 mm/s need?
 
-Watch the nozzle turn a tiny corner. By the time it gets going, it’s already time to brake. Even a target of 240 mm/s takes a surprising amount of room.
+Watch the nozzle round a tiny corner. By the time it gets going, it’s already time to brake. Let’s work out how much straight track it needs.
 
 - **Acceleration** · 3,000 mm/s²
 - **Target** · 240 mm/s
 - **Run needed** · 19.2 mm
 
-**Do the distance check**  Start and end at rest with equal, constant acceleration and braking. Total distance = v²/a. Here that’s 9.6 mm to speed up and another 9.6 mm to slow down. On an isolated 8 mm straight, peak speed is √(a × length), about 155 mm/s.
+**Do the distance check**  Start and end at rest with equal, constant acceleration and braking. Total distance = v²/a. Here that’s 9.6 mm to speed up and another 9.6 mm to slow down. On an 8 mm straight, peak speed is √(a × length), about 155 mm/s.
 
 **Find the hold-up**  Compare speed, volumetric flow and layer time in preview. A steady flow ceiling on long runs points to melt capacity. Tiny islands may need cooling time. Time a few typical layers at the printer too. Firmware limits can be invisible in preview.
 
@@ -227,13 +227,13 @@ Watch the nozzle turn a tiny corner. By the time it gets going, it’s already t
 
 ### Buy minutes with a wider line
 
-Skipping a lap around a big box sounds like an easy win. There’s a catch. Can the hot end keep up with the wider bead?
+One less lap around a big box sounds like an easy win. Can the hot end keep up? Read each bead size as width × layer height, both in mm.
 
-- **Narrow path** · 0.45 × 0.20
-- **Wide path** · 0.60 × 0.25
+- **Narrow path** · 0.45 × 0.20 mm
+- **Wide path** · 0.60 × 0.25 mm
 - **Tested cap** · 12 mm³/s
 
-**Ask how fast it can melt**  Estimate flow in mm³/s as width × layer height × speed. With the example cap above, that buys about 133 mm/s on the narrow path and 80 on the wide one. Rounded bead models differ. Check flow preview with a proven profile for your nozzle.
+**Ask how fast it can melt**  Estimate flow in mm³/s as width × layer height × speed. At the example cap, the narrow path can run at about 133 mm/s and the wide one at 80 mm/s. Rounded bead models differ. Check flow preview with a proven profile for your nozzle.
 
 **Count the laps**  A straight 1.8 mm wall might take four 0.45 mm lines or three 0.60 mm lines. Count the paths in preview, including any gap fill. If both jobs run at the melt limit, the same volume takes about the same time to extrude.
 
@@ -255,13 +255,13 @@ The 43-minute part looks terrific. Then you try to slide the tab in. It won’t 
 - **B • 49 min** · 10.01 mm
 - **C • 43 min** · 9.86 mm
 
-**Pick a test you can repeat**  Our slot has to take a 9.95 mm gauge and refuse a 10.15 mm one. We also want a clean roof and no visible echoes at arm’s length. All three examples look good. Only A and B pass both gauge checks.
+**Give the slot a job**  Our slot has to take a 9.95 mm gauge and refuse a 10.15 mm one. We also want a clean roof and no visible echoes at arm’s length. All three samples look good. Only A and B pass both gauge checks.
 
-**Change one speed at a time**  Leave A alone. For B, speed up the hidden paths and keep the outer walls as they were. For C, take B and speed up the outer walls too. Repeat A and B with the same dry spool. Swap bed positions and record actual time and grams.
+**Change one speed at a time**  Keep A as your control. For B, speed up hidden paths. For C, speed up the outer walls too. Repeat A and B with the same dry spool. Swap bed positions. Try a cold start and a warm plate. Log starts, keepers, actual minutes and grams on 56.
 
-**Count the keepers**  B saves 15 minutes, about 23% of A’s time. Across a batch, divide all machine time, scraps included, by the number of good parts. Try a cold start and a thoroughly warm plate before you adopt B.
+**Let one reject settle it**  Run four full jobs each on A and B, one part per job. Say A gets four keepers in 4 × 64 = 256 min, or 64 min each. B takes 4 × 49 = 196 min. With one reject that’s 196 ÷ 3 = 65.3 min per keeper. A wins. If all four B parts pass, B wins at 49 min each.
 
-> Save a photo and the project file. Label the gauges. Date the result and jot down the printer, nozzle and spool.
+> Include scrap when you divide time and grams by keepers. Zero keepers? Mark the batch failed. Save the project, photos and settings.
 
 [Prusa • Flow limits](https://help.prusa3d.com/article/max-volumetric-speed_127176) · [Klipper • Resonance](https://www.klipper3d.org/Resonance_Compensation.html)
 
@@ -271,23 +271,23 @@ The 43-minute part looks terrific. Then you try to slide the tab in. It won’t 
 
 ### Light one LED on purpose
 
-Before you strip a wire, trace the drawing with a fingertip. Start at pack positive, close the switch on paper and see if you can get all the way back to negative.
+Trace the drawing with a fingertip. Start at pack positive, close the switch on paper and follow the line home. Leave the glue capped and the leads long.
 
 ![Follow the top wire to the right. The bar on the LED symbol marks the cathode, toward negative.](workshop/loop.png)
 
 *Follow the top wire to the right. The bar on the LED symbol marks the cathode, toward negative.*
 
-**Pick a red LED**  Use one rated for at least 10 mA continuous, a switched holder for three alkaline AAs and a 470 Ω, ¼ W resistor. With 4.5 V at the pack and 2.0 V across the LED, expect about (4.5 − 2.0) / 470 = 5.3 mA.
+**Pick a red LED**  Choose one rated for at least 10 mA continuous. Add a 470 Ω, ¼ W resistor and a switched holder for three alkaline AAs. With 4.5 V from the pack and 2.0 V across the LED, expect (4.5 − 2.0) / 470 ≈ 5.3 mA.
 
 **Allow for fresh cells**  Try 4.95 V at the pack, a low LED drop of 1.8 V and a resistor 5% below nominal. That gives about 7.1 mA and 0.022 W in the resistor. Check those limits for your parts. Each parallel LED branch needs its own resistor.
 
-**Make the round trip**  Take the cells out. Wire switched positive through the resistor to the LED anode. Return the cathode to pack negative. Check polarity on the part drawing before clipping the leads. Insulate the joints, then fit the cells.
+**Try it on the breadboard**  Cells out, mark the cathode from the part drawing. Build the loop on 97. Wire switched positive through 470 Ω to the anode and the cathode to negative. Check the path. Fit cells and switch on. In DC volts, measure across the LED, then across the resistor.
 
-> Still dark? Measure across the resistor. Almost no voltage there means almost no current. Trace the loop with the meter.
+> Expect about 2.0 V and 2.5 V. Dark with almost no drop across the resistor? Little current flows. Trace the loop on 96. Remove the cells before changing any wires.
 
 [Adafruit • LEDs](https://learn.adafruit.com/all-about-leds/forward-voltage-and-kvl) · [Adafruit • Meters](https://learn.adafruit.com/multimeters/overview)
 
-[Page 96](#p96) · [Page 125](#p125) · [Page 126](#p126) · [All tasks](#p85)
+[Page 96](#p96) · [Page 97](#p97) · [Page 126](#p126) · [All tasks](#p85)
 
 ## P96
 
@@ -475,11 +475,11 @@ A blinking light is easy. Catching a quick tap while the light is off is the fun
 - **Decide** · Accept an edge
 - **Write** · Update LED
 
-**Look at the clock and keep going**  On the Uno, store millis() and the previous time as unsigned long. Test now − then ≥ interval using unsigned arithmetic. For short intervals checked regularly, this works across one counter rollover. Skip the delay loop.
+**Look at the clock and keep going**  In C++, test `now - then >= interval` each pass. On the Uno use unsigned long for all three values. Read millis() into now and keep the last event time in then. With short intervals and regular checks, subtraction works across a timer rollover.
 
-**Remember the last press**  Save the raw button reading, when it changed and the last accepted state. A stable press toggles blink mode. While it’s on, a separate timer flips the built-in LED every 500 ms. One full blink takes a second.
+**Remember the last press**  Save the raw button reading, when it changed and the last accepted state. Each stable press toggles blink mode. While it’s on, a separate timer flips the built-in LED every 500 ms. One full blink takes a second.
 
-**Listen for trouble**  Try the button alone, then the LED alone. Log changes only. If adding a print statement changes the result, check for blocked writes or tight timing. Decide what a held button should do at startup.
+**Listen for trouble**  Try the button alone, then the LED alone. Log changes only. If a print statement changes the result, check for blocked writes or tight timing. Replay the six samples on 122 to catch a press that counts twice.
 
 > Hold the button through reset. The companion sketch should start with the LED off. Release, tap to blink, tap again to stop.
 
@@ -603,17 +603,17 @@ One blank, one hole, one pencil mark. Now someone wants nineteen more, all alike
 
 ### Fit a laser-cut tab
 
-Keep the little square that drops out. The laser made the square smaller and the hole bigger. Together they’ll tell you how wide a path the beam cut.
+Use stock approved for your laser. Rule out PVC and unknown coatings. Start extraction and stay with the cut.
 
 - **Drawn square** · 20.00 mm
 - **Loose piece** · 19.84 mm
 - **Opening** · 20.16 mm
 
-**Measure the kerf**  Cut on the line with compensation off. Subtract the square’s width from the opening and divide by two. Here the kerf is 0.16 mm. Measure both axes on the same face. Taper, char and soft edges can fool the calipers.
+**Keep the little square**  Cut on the line with compensation off. The beam makes the square smaller and the opening bigger. Subtract the square’s width from the opening and halve the difference. Here the kerf is 0.16 mm. Measure both axes on the same face. Watch for taper and char.
 
 **Cut a comb**  Measure your sheet. If you need a 3.08 mm slot and the beam adds 0.16 mm, draw it 2.92 mm wide. Add slots on either side in 0.05 mm steps. If your software offsets the cut for you, enter finished sizes and let it do the arithmetic.
 
-**Label the keeper**  Use only known stock approved for your laser. Rule out PVC and mystery coatings. Run extraction and stay with the cut. Write the sheet lot, face, focus, power and speed on the comb beside the slot that fits.
+**Label the keeper**  Try an offcut of the mating sheet in each slot. Circle the one that fits the way you want. Write the sheet lot, face, focus, power and speed right on the comb. Next time a sheet feels a hair thicker, you’ll know where to start.
 
 > Try a whole corner before cutting the set. A comb tooth can flex where a closed slot can’t. Ten snug tabs can split a panel.
 
@@ -691,19 +691,19 @@ Stick a strip of tape to the bench. Peel one end up. Now stick it back down and 
 
 ### Cast a flexible copy
 
-Imagine turning the master upside down and pouring water over it. Where would a little puddle sit? Turn it back over. You’ve found a likely place for air to hide.
+A flat-backed badge takes two pours. The first fills the space around the badge. The second fills the space the badge leaves behind.
 
-- **Open back** · One-piece mold
-- **Captured detail** · Split mold
-- **Last high point** · Vent
+- **Box volume** · 60 cm³
+- **Silicone mold** · 45 cm³
+- **Flexible copy** · 15 cm³
 
-**Find the way out**  For a flat-backed badge, fix the back to a sealed base and build a leakproof wall around it. For detail on both sides, draw an arrow for the way each mold half comes off. Keep the seam off the show face and add keys to align the halves.
+**Try a patch**  Silicone remembers every layer line. Finish the master and test the mold silicone on a small patch. Partly cured resin prints can leave it tacky. Follow both suppliers’ directions for sealing, release, ventilation and protective gear. Use dedicated tools.
 
-**Try a patch**  Silicone has an excellent memory for layer lines. Finish one small area to the sheen you want and test it. Some materials, including partly cured resin prints, can keep silicone tacky. Follow the maker’s directions for curing, sealing and release.
+**Make the mold**  Fix the badge flat side down in a sealed, leakproof box. Subtract the solid master’s 15 cm³ from 60 cm³ to get 45 cm³ of silicone before waste. Allow a little extra. Follow the stated ratio by weight or volume. Mix, pour, let the mold cure, then remove the master.
 
-**Measure before mixing**  Subtract the volume of the master from the box volume. Use the product density to find the mass and allow for waste. Check whether to mix by weight or volume. Use dedicated tools, protective gear and ventilation. Follow the pour directions and allow the full demold time.
+**Cast the copy**  Choose a compatible flexible casting compound. Test cure and release on spare mold material. Measure the cavity volume. Here it’s 15 cm³ before waste. Multiply by density in g/cm³ for grams and allow for waste. Mix, pour, cure and demold as both suppliers direct.
 
-> Light the casting from the side. The same missing corner every time suggests trapped air. Bubbles all over? Check the mix and the pour.
+> Light the copy from the side. The same missing corner every time suggests trapped air. Bubbles all over? Check the mix and the pour.
 
 [Formlabs • Molds](https://formlabs.com/blog/how-to-make-silicone-molds/)
 
@@ -713,19 +713,19 @@ Imagine turning the master upside down and pouring water over it. Where would a 
 
 ### Sew a soft circuit
 
-Lay a sleeve flat and you’ve got a fine place for a circuit. Bend your elbow and half the drawing folds over the other half. Let’s try that on a scrap first.
+Lay a sleeve flat and you’ve got a fine place for a circuit. Bend your elbow and half the drawing folds over the other half. Try it on a scrap first.
 
-- **Flat** · Measure Ω
-- **Bent** · Repeat Ω
-- **Worn** · Check isolation
+- **Pack + →** · Optional switch
+- **Switch or pack + →** · Module +
+- **Module − →** · Pack −
 
-**Thread the needle**  Choose sewable pads and a current-limited LED module to suit a removable low-voltage pack. A bare LED needs a resistor. Sew two separate paths on stable cloth. Take several snug stitches through each pad and tie off the tails well clear of the other path.
+**Sew two paths**  Match a current-limited LED module to a removable low-voltage pack. Fit detachable snaps at pack and module. Sew from pack + through an optional switch to module + and from module − back to pack −. Keep thread tails apart and insulate crossings.
 
-**Measure the round trip**  Disconnect the electronics and measure both paths, out and back. At 30 Ω total, 10 mA drops 0.30 V along the thread. Fold the swatch and measure again. For more current, try flexible insulated wire if you lose too much voltage.
+**Test the bare stitching**  Leave the pack and module unsnapped. Check flat and folded. Close the switch if fitted. Both paths should conduct end to end. The two paths must stay isolated. If you fitted a switch, opening it should break the positive path.
 
-**Plan for laundry**  Keep opposite stitches apart even in a fold. Insulate crossings you can’t avoid. Reinforce the spot where the stiff board meets soft cloth. Make the pack easy to remove. Disconnect power before cleaning and check care instructions for each part.
+**Try the bend**  Add the two path resistances. At 30 Ω total, 10 mA drops 0.30 V in the thread. Losing too much? Try flexible insulated wire. Reinforce the board edge. Snap in the module, then the pack. Flex the cloth. Check brightness and try the switch if fitted.
 
-> Flex the unpowered cloth and check for shorts. Then power it up. Does the light stay bright and the switch behave all the way through the bend?
+> Check the snap spacing in a fold. Bare snaps must never touch the opposite path. Remove the pack and module before washing. Follow care instructions.
 
 [Adafruit • Thread](https://learn.adafruit.com/conductive-thread/overview) · [Make: Wearable Electronics](https://www.makershed.com/products/make-wearable-electronics)
 
@@ -829,11 +829,11 @@ Here’s a puzzle to take browsing through Henry T. Brown’s drawings. Your han
 
 *One slider-crank at both ends of its stroke. The pin circles the fixed center. The slider travels in a straight line.*
 
-**Draw the push**  Mark two points 30 mm apart on the slider’s line. With the crank center on that line, a 15 mm crank radius gives a 30 mm stroke. Start with a rod much longer than the radius. Try 75 mm between pins.
+**Draw the push**  Mark both ends of the slider’s travel 30 mm apart. Put the crank center on the slider’s line. Cut a card crank with a 15 mm radius to the pin and a rod with 75 mm between pins. Join with paper fasteners. Fold a channel for the slider.
 
-**Spend a sheet of card**  Cut a crank and a strip with two pivot holes. Join them with paper fasteners. Fold a channel for the slider. Turn the crank by hand, marking slider positions at eight equal angles. See how the marks bunch up at both ends?
+**Make nine pencil marks**  Start with the crank pointing straight away from the slider. Mark the slider position at 0°, then every 22.5° through 180°. Count both ends. See how the nine marks bunch up near the ends? They span 30 mm.
 
-**Shop for a different motion**  A cam can pause at one height. A screw gives fine travel over many turns. A crank repeats a stroke. How much sideways force can the guide take? Where should the slider stay when you let go?
+**Change pencils**  Finish the turn in the same steps with a second color. The return marks should land on the first set. If they miss, check the guide and pin play. Want a pause at one height? Try a cam. For fine travel over many turns, try a screw.
 
 > Before adding power, trace one full turn on paper. Look for collisions and pinch points. What happens if something blocks the slider?
 
@@ -867,19 +867,19 @@ Pick a chair in Make: Design for CNC and cover up all but one corner. How did th
 
 ### Make the firmware confess
 
-In the spirit of Elecia White’s work on embedded systems, give a button bug a repeatable test. Nobody’s thumb can bounce quite the same way twice.
+Borrow a trick from Elecia White’s approach to embedded systems. Give the button the same six readings on every test. Read down each pair. The last number counts presses so far.
 
-- **0 ms** · LOW
-- **5 ms** · HIGH
-- **12 ms onward** · LOW
+- **0 ms LOW • 0** · 5 ms HIGH • 0
+- **12 ms LOW • 0** · 31 ms LOW • 0
+- **32 ms LOW • 1** · 52 ms LOW • 1
 
-**Predict the answer**  Start with the button released and steady HIGH. Require 20 ms of quiet. The change at 12 ms starts the clock again. At 31 ms you should still have zero presses. If LOW holds, count one on the first sample at or after 32 ms.
+**Catch the first press**  Boot with the button released and stable HIGH. Require 20 ms of quiet. At 12 ms the last bounce restarts the clock. At 31 ms only 19 ms have passed. Count one press at 32 ms. The button is still down at 52 ms, so the count stays at one.
 
-**Lend it a clock**  Put the decision in a function that accepts a time and a raw pin level. Feed it the table above. If it fails, print the sample, last stable state, change time and event it reported. You can run the whole test with the switch in a drawer.
+**Lend it a clock**  Put the decision in a function that accepts time and a raw pin level. Call it once for each sample, even when the level stays LOW. Compare the running count after every call. Shift the start to 16 ms before timer rollover and replay with the same gaps.
 
-**Invite the switch back**  Run the same logic on the board. Capture a misbehaving press and replay its readings through the table. If it passes on replay, check pin setup, time between samples, supply noise and the switch itself.
+**Invite the switch back**  Try the same logic on your board. Capture a troublesome press and replay its readings. If the replay passes while the real switch fails, check pin setup, sample spacing, supply noise and the switch itself.
 
-> Keep that troublesome press as a test. Give it company with a button held at boot, a long hold, a quick release and a timer rollover.
+> Keep the trace as a test. Add a button held through reset, a long hold and a quick release. Nobody’s thumb can bounce quite the same way twice.
 
 [Making Embedded Systems](https://www.oreilly.com/library/view/making-embedded-systems/9781098151539/) · [Arduino • Timing](https://raw.githubusercontent.com/arduino/arduino-examples/main/examples/02.Digital/BlinkWithoutDelay/BlinkWithoutDelay.ino)
 
@@ -933,19 +933,19 @@ Kate Hartman’s Make: Wearable Electronics starts small and builds up. Fish a c
 
 ### Build a bench beacon
 
-One red light, several useful messages. “Recording.” “Glue still wet.” “I’ve counted those screws.” Pick a label and leave the battery pack outside the box.
+A strip of tape on the lid gives this little red light a job. “Recording.” “Glue still wet.” “I’ve counted those screws.” The switched battery pack stays outside.
 
-![The supplied base, lid and gauge, rendered from their files. The closed box measures 64 × 36 × 20.4 mm.](workshop/project.jpg)
+![CAD illustration, 64 × 36 × 20.4 mm. We haven’t built or checked the fit of this design.](workshop/assembled.jpg)
 
-*The supplied base, lid and gauge, rendered from their files. The closed box measures 64 × 36 × 20.4 mm.*
+*CAD illustration, 64 × 36 × 20.4 mm. We haven’t built or checked the fit of this design.*
 
-**Raid the parts drawer**  For the circuit on page 95, find a flanged red 5 mm LED, switched 3 × AA alkaline holder and 470 Ω, ¼ W resistor. Add flexible insulated wire, heat shrink, a small cable tie, suitable nonconductive glue, two M3 × 20 mm pan-head screws and two M3 nuts.
+**Raid the parts drawer**  Grab a meter, breadboard and flanged red 5 mm LED rated for at least 10 mA continuous. Add a switched 3 × AA alkaline pack with flexible leads, a 470 Ω, ¼ W resistor, heat shrink, nonconductive glue, two M3 × 20 mm pan heads and two M3 nuts. Choose a clamp that grips both leads and can’t pass through the 8 × 5 mm exit at any angle.
 
 **Print the little gauge**  Start opposite the hex. Try the lens in the 5.1, 5.3 and 5.5 mm holes. It should slip through and stop at the flange. Check the 3.5 mm screw hole and 5.8 mm nut seat across flats. Tune Beacon.scad to your parts before printing the box.
 
-**Slice the shell**  For a cool indoor desk, try PLA, a 0.4 mm nozzle, 0.20 mm layers and three walls. Set the base open side up and the lid flat. Preview the short bridges over the nut pockets underneath. Keep supports out of screw holes if you can.
+**Slice the shell**  For a cool indoor desk, try PLA, a 0.4 mm nozzle, 0.20 mm layers and three walls. Set the base open side up and the lid flat. Preview the short bridges over the nut pockets underneath. Keep supports out of the screw holes.
 
-> Dry fit with the cells out. Does the cable clear the 8 × 5 mm notch? Check that both screws catch the nuts and neither tip pokes out.
+> Try the empty box first. Seat the nuts from below. Both screws should catch without poking through. Save the label for last.
 
 [Adafruit • LEDs](https://learn.adafruit.com/all-about-leds/forward-voltage-and-kvl) · [Adafruit • Wiring](https://learn.adafruit.com/wires-and-connections)
 
@@ -957,23 +957,23 @@ One red light, several useful messages. “Recording.” “Glue still wet.” �
 
 ### Wire, close and verify
 
-Light it up with the lid off first. Write down a couple of voltages while everything works. If the lamp goes dark when you close it, you’ll have clues.
+The meter leads need a little elbow room. Take both readings on the breadboard, while you can still reach every connection.
 
-![The external battery holder has its own switch. You can leave the controller, charger and mains power out of this one.](workshop/loop.png)
+![Inside the lid, with the base posts outlined. Lay the resistor flat in the 15.6 mm of inside depth.](workshop/wiring.png)
 
-*The external battery holder has its own switch. You can leave the controller, charger and mains power out of this one.*
+*Inside the lid, with the base posts outlined. Lay the resistor flat in the 15.6 mm of inside depth.*
 
-**Wire the lid**  Take out the cells. Pop the LED through from below, mark polarity and glue the flange with a small bead of compatible adhesive. Let it cure. Slip a sleeve onto each lead. Solder switched positive through 470 Ω to the anode and negative to the cathode.
+**Light it in the open**  Cells out, mark the cathode from the LED drawing. Build and check the loop on 97. Fit cells and switch on. In DC volts, measure across the LED, then the resistor. On 4.5 V, expect about 2.0 V and 2.5 V. Pencil both readings inside the lid.
 
-**Try it open**  Let the joints lie sideways without pulling on the LED. Shrink the sleeves well away from the printed shell. Check for solder bridges and bare ends. Fit the cells and switch on. Compare voltage drops with page 95, then take the cells out again.
+**Make three joints**  Remove cells. Follow the soldering precautions on 100. Slip sleeves on first. Support, solder and inspect each splice. Shrink each sleeve separately away from the shell. Check for shorts. Refit cells and try the light. Remove cells again.
 
-**Tuck in the loop**  Smooth the notch and protect the jacket. Fit a stop inside, wider than the notch, around the sleeved pair. Don’t crush the insulation. Seat the nuts from below. Keep the wire loop clear of both posts as you close. Snug the screws by hand and check underneath.
+**Close by hand**  Fit the LED from below. Glue the flange and let it cure. Smooth the exit. Clamp both insulated wires inside. Keep slack clear of the posts. The lid should sit flush before the screws go in. Snug them by hand. Tug gently. Reopen to check the slack and joints stayed put.
 
-> Refit cells. Cycle the switch ten times and gently wiggle the cord. Fix flicker, bare wire or cord slip. Never use this light as a safety signal.
+> Close up. Refit cells. Switch ten times and move the cord gently. Flicker, pinching or slip? Remove cells and fix it. Desk use only. Never use this as a safety signal.
 
 [Adafruit • LEDs](https://learn.adafruit.com/all-about-leds/forward-voltage-and-kvl) · [Adafruit • Solder](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems) · [Adafruit • Meters](https://learn.adafruit.com/multimeters/overview)
 
-[Page 95](#p95) · [Page 99](#p99) · [Page 106](#p106) · [All tasks](#p85)
+[Page 95](#p95) · [Page 97](#p97) · [Page 100](#p100) · [All tasks](#p85)
 
 [Project instructions and files](kit)
 
@@ -1057,6 +1057,7 @@ Light it up with the lid off first. Write down a couple of voltages while everyt
 - [Sensor · 102](#p102)
 - [Slot · 89](#p89)
 - [Solder · 100](#p100)
+- [Spaghetti · 5](README.md#page-5)
 - [Speed · 92](#p92)
 - [Stringing · 66](ATLAS.md#f13)
 - [Support · 25](README.md#page-25)

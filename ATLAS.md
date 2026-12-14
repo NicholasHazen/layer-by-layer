@@ -4,7 +4,7 @@ A print keeps a diary, one layer at a time. Read from the bottom. When you spot 
 
 [Slicer dictionary](#slicer-dictionary) · [Engineering](#engineering) · [Machine guides](#machine-guides) · [Binder PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf)
 
-All 24 photos are credited below under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Layout crops and rescaling carry the same license. Marks within the photos are from the sources. A photo gives you a hunch. The checks below are our suggestions for testing it.
+Each photo has its own credit and CC BY-SA version. The same license covers its layout crops and scaling. Marks within the photos are from the sources. A photo gives you a hunch. The checks below are our suggestions for testing it.
 
 ## Photo index
 
@@ -12,13 +12,13 @@ All 24 photos are credited below under [CC BY-SA 4.0](https://creativecommons.or
 ---|---
 [![Follow the purple loops. Each has a little knot at the same corner.](photos/50.jpg)](#f01) | [![See how the patch buckles into ripples where the lines meet.](photos/71.jpg)](#f02)
 
-[F03 · Corner peeling up](#f03) | [F04 · Bulging lower layers](#f04)
+[F03 · Corner peeling up](#f03) | [F04 · Lip at the bottom](#f04)
 ---|---
-[![Look for daylight under the left corner. The skirt next to it is still flat.](photos/13.jpg)](#f03) | [![Sight along the blue clip. See how the walls widen into little shoulders near the base?](photos/130.jpg)](#f04)
+[![Look for daylight under the left corner. The skirt next to it is still flat.](photos/13.jpg)](#f03) | [![Follow the left wall down. The maker measured 19.50 mm across the walls and 19.92 mm at the foot.](photos/5865.jpg)](#f04)
 
 [F05 · A nest above the print](#f05) | [F06 · Support tears the face](#f06)
 ---|---
-[![Look under the tangle. The last bit you can still recognize is the best clue.](photos/28.jpg)](#f05) | [![A rough strip clings to the gray face where the support used to sit.](photos/97.jpg)](#f06)
+[![Cancel a loose print. Look under the spaghetti. What survived?](photos/28.jpg)](#f05) | [![A rough strip clings to the gray face where the support used to sit.](photos/97.jpg)](#f06)
 
 [F07 · Staircase shift](#f07) | [F08 · Echoes after a corner](#f08)
 ---|---
@@ -36,7 +36,7 @@ All 24 photos are credited below under [CC BY-SA 4.0](https://creativecommons.or
 ---|---
 [![A few fine hairs span the white posts. The walls on either side look sound.](photos/23.jpg)](#f13) | [![Crooked twigs sprout from the posts, each new pass adding to the last.](photos/116.jpg)](#f14)
 
-[F15 · Starved restart](#f15) | [F16 · Porous walls](#f16)
+[F15 · Holes down one edge](#f15) | [F16 · Porous walls](#f16)
 ---|---
 [![Tiny holes hug one blue edge. Follow a line past them and it fills out again.](photos/39.jpg)](#f15) | [![The black wall looks like mesh even halfway along a straight run.](photos/38.jpg)](#f16)
 
@@ -102,7 +102,7 @@ Photo by [Kevin](https://3dprinting.stackexchange.com/questions/7229/what-causes
 
 ### F03
 
-**Corner peeling up** · p. 61 · [Compare F04 · Bulging lower layers](#f04)
+**Corner peeling up** · p. 61 · [Compare F04 · Lip at the bottom](#f04)
 
 ![Look for daylight under the left corner. The skirt next to it is still flat.](photos/13.jpg)
 
@@ -122,23 +122,23 @@ Photo by [Mark](https://3dprinting.stackexchange.com/questions/14167/petg-warpin
 
 ### F04
 
-**Bulging lower layers** · p. 61 · [Compare F03 · Corner peeling up](#f03)
+**Lip at the bottom** · p. 61 · [Compare F03 · Corner peeling up](#f03)
 
-![Sight along the blue clip. See how the walls widen into little shoulders near the base?](photos/130.jpg)
+![Follow the left wall down. The maker measured 19.50 mm across the walls and 19.92 mm at the foot.](photos/5865.jpg)
 
-Sight along the blue clip. See how the walls widen into little shoulders near the base?
+Follow the left wall down. The maker measured 19.50 mm across the walls and 19.92 mm at the foot.
 
 **Likely causes**  Too much squish spreads the foot. If several layers bulge, look at heat and Z travel too.
 
-**Check first**  Let a test square cool. Measure across the base and halfway up. Check that it sits flat.
+**Check first**  Daylight under a corner? Check lift on 9. If flat, compare the cool base with the wall halfway up.
 
-**Try this**  Set the gap first. If only the flat base is 0.20 mm too wide, try 0.10 mm inward per side. Check the sign.
+**Try this**  Set the nozzle gap first. A 0.42 mm excess at the foot alone gives 0.21 mm per side. Try less first and check the sign.
 
-**Look for**  The foot slips into place and the rest still fits.
+**Look for**  The foot fits and the walls still measure true. Still tight? See 33.
 
-Photo by [Nathan Headley](https://3dprinting.stackexchange.com/questions/8493/how-to-fix-bulging-first-layers-of-print) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+Photo by [user441767](https://3dprinting.stackexchange.com/questions/5865/how-can-i-stop-the-flare-out-of-the-bottom-layers) · 3D Printing Stack Exchange · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
-[Binder p. 33](README.md#page-33) · [Photo index](#photo-index)
+[Binder p. 9](README.md#page-9) · [Photo index](#photo-index)
 
 ## Loose strands or material welded on?
 
@@ -146,15 +146,15 @@ Photo by [Nathan Headley](https://3dprinting.stackexchange.com/questions/8493/ho
 
 **A nest above the print** · p. 62 · [Compare F06 · Support tears the face](#f06)
 
-![Look under the tangle. The last bit you can still recognize is the best clue.](photos/28.jpg)
+![Cancel a loose print. Look under the spaghetti. What survived?](photos/28.jpg)
 
-Look under the tangle. The last bit you can still recognize is the best clue.
+Cancel a loose print. Look under the spaghetti. What survived?
 
 **Likely causes**  The part slipped, a support toppled or a new island started in midair.
 
-**Check first**  Is the base still stuck? Find the last good layer in preview. Step forward until a line has nothing to land on.
+**Check first**  Turn a loose print over. Lines peel apart? Check first contact on 8. One corner curled? See 9.
 
-**Try this**  Cancel a loose print. If it slipped, fix bed adhesion. Otherwise turn the part or support that first island.
+**Try this**  Base still stuck? See 5 for fallen towers and lines that start in midair. Turn the part or support the first island.
 
 **Look for**  A short test clears the spot where the nest began.
 
@@ -354,7 +354,7 @@ Photo by [ozhogin](https://3dprinting.stackexchange.com/questions/24291/can-t-so
 
 ### F15
 
-**Starved restart** · p. 67 · [Compare F16 · Porous walls](#f16)
+**Holes down one edge** · p. 67 · [Compare F16 · Porous walls](#f16)
 
 ![Tiny holes hug one blue edge. Follow a line past them and it fills out again.](photos/39.jpg)
 
@@ -362,7 +362,7 @@ Tiny holes hug one blue edge. Follow a line past them and it fills out again.
 
 **Likely causes**  Pressure builds back too slowly after travel. A long retraction or wipe can delay the next line.
 
-**Check first**  Show travel ends in preview. Move the seam on a copy. Do the holes follow the starts?
+**Check first**  Show travel ends in preview. Move the seam on a copy. Do the holes follow it?
 
 **Try this**  Restore the matching retraction preset. Try a little less distance before changing extra prime or flow.
 
@@ -374,7 +374,7 @@ Photo by [teovall](https://3dprinting.stackexchange.com/questions/23122/what-is-
 
 ### F16
 
-**Porous walls** · p. 67 · [Compare F15 · Starved restart](#f15)
+**Porous walls** · p. 67 · [Compare F15 · Holes down one edge](#f15)
 
 ![The black wall looks like mesh even halfway along a straight run.](photos/38.jpg)
 
@@ -430,7 +430,7 @@ The maker circled three tiny craters in an otherwise straight purge line.
 
 **Look for**  The next few purges and a small wall come out smooth.
 
-Photo by [Diesel](https://3dprinting.stackexchange.com/questions/3431/what-causes-bubbles-in-extruded-filament) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+Photo by [Diesel](https://3dprinting.stackexchange.com/questions/3431/what-causes-bubbles-in-extruded-filament) · 3D Printing Stack Exchange · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 [Binder p. 19](README.md#page-19) · [Photo index](#photo-index)
 
@@ -638,12 +638,12 @@ Look up limits in the filament profile and speeds in the process profile. The ti
 
 #### Steady dose
 
-- **PrusaSlicer** · Extrusion multiplier
-- **Cura** · Flow
-- **OrcaSlicer** · Flow ratio
-- **Bambu Studio** · Flow ratio
+- **PrusaSlicer** · Extrusion multiplier 0.98
+- **Cura** · Flow 98%
+- **OrcaSlicer** · Flow ratio 0.98
+- **Bambu Studio** · Flow ratio 0.98
 
-0.98 means 98%. Check object and feature overrides so you avoid correcting twice.
+Each gives 98% flow. Enter 98 in Cura’s percent box. Check object and feature overrides to avoid a double adjustment.
 
 #### Melt rate cap
 
@@ -838,19 +838,21 @@ Bore measures 9.80 mm instead of 10.00 mm? Try adding 0.10 mm to the radius. Pri
 
 Before you fill that bracket solid, reach for a ruler. A shorter arm or a little more depth can buy you a stiffer shelf.
 
+![Cantilever with a downward load and the top face in tension at the root](images/plate76.png)
+
 > **ROOT MOMENT** · 10 N × 60 mm · 600 N·mm
 
 > **HALF THE REACH** · 10 N × 30 mm · 300 N·mm
 
-**Trace the force**  Sketch a shelf tab fixed at one end. Push down on the tip. The top stretches where the tab meets the wall. In preview, follow those top lines into the mount. Watch for a seam or a stack of layer joints right at the bend.
+**Trace the force**  The wall holds the root still. A downward push on the tip stretches the top face near the wall. Slide the same load halfway home and you halve the bending moment at the root.
 
-**Estimate the trend**  For a solid rectangular arm fixed at one end, root stress = 6FL/(bh²). F is tip force, L the reach, b the width and h the depth. Use N and mm to get N/mm², or MPa.
+**Estimate the stress**  For a solid rectangular arm fixed at one end, root stress = 6FL/(bh²). F is tip force, L the reach, b the width and h the depth. Use N and mm to get N/mm², or MPa.
 
 **Try a section**  Try F = 10 N, L = 60 mm, b = 20 mm and h = 6 mm. That gives 5 MPa. At 9 mm deep, it drops to about 2.22 MPa. Ideal tip deflection scales with L³/h³ at fixed width, material and load.
 
-**Apply it to a print**  A sparse core changes the answer. Use the math to compare shapes. Round the root, move the load inward or deepen the arm. Check that wall lines run through the bend in preview.
+**Apply it to a print**  A sparse core changes the answer. Use the math to compare shapes. Round the root and follow the top lines into the mount in preview. Watch for a seam or a stack of layer joints at the bend.
 
-**Verify**  For a low-risk fixture, print both shapes in the same material and orientation. Measure tip movement under the same light load and again after unloading. Reject cracks or too much permanent bend.
+**Check the tip**  For a low-risk fixture, print both shapes in the same material and orientation. Mark the tip. Measure movement at that mark under the same light load and after unloading. Reject cracks or excess permanent bend.
 
 The math assumes a slender, uniform, elastic beam. Holes, creep and layer joints matter. Test the print. The example gives no load rating.
 
@@ -864,19 +866,21 @@ The math assumes a slender, uniform, elastic beam. Holes, creep and layer joints
 
 Hang the same coat on the same hook all winter and the hook can keep bending. A clip can lose its grip without changing shape.
 
-> **FIXED FORCE** · Watch displacement · Creep
+![Fixed load, sag starts at 0.6 mm and reaches 1.4 mm. Record your own readings at 1 h, 24 h and 7 days.](images/plate77.png)
 
-> **FIXED OPENING** · Watch clamping force · Relaxation
+> **FIXED FORCE** · Watch sag · Creep
 
-**Define failure first**  How far can the cable tray sag before it touches something? How much grip does the clip need? Write down those limits, the highest temperature you expect and how long it has to carry the load.
+> **FIXED OPENING** · Watch grip · Relaxation
 
-**Run a screen**  Mount a spare where failure does no harm. Mark a point and measure there unloaded, just after loading and again at 1 hour, 24 hours and 7 days. Log the conditions. Keep a loaded twin at room temperature.
+**Decide what counts as failure**  At fixed load, watch for growing sag (creep). At fixed opening, watch for falling grip (relaxation). Write down how much sag or grip loss you can tolerate, for how long and at what temperature.
 
-**Read the curve**  The first bend is the initial deflection. If sag then grows from 0.6 to 1.4 mm under the same weight, the extra 0.8 mm is creep. Take the weight off, give the part time to recover and measure again.
+**Make a pencil mark**  Mount a spare where failure does no harm. Mark the tip and zero a scale there before loading. Record sag at that mark right after loading, then at 1 h, 24 h and 7 d. Keep a loaded twin at room temperature.
 
-**Read a data sheet**  As a plastic warms through its glass transition, polymer chains move more freely. Heat deflection temperature is the temperature at which a sample bends a set amount under a stated load. Neither gives a hook’s continuous service limit. Compare like tests and stresses.
+**Read the two bars**  The first 0.6 mm is the initial bend. Later the same weight gives 1.4 mm of total sag. Only the extra 0.8 mm is creep. Take the weight off, allow time to recover and measure again.
 
-**Change the design**  Shorten the arm, spread the load or add a stop. Let a spring or metal fastener do the long-term clamping. If the plastic absorbs moisture, repeat the test at the humidity it will see in use.
+**Read a data sheet**  As plastic warms through its glass transition, chains move more freely. Heat deflection temperature marks a specified bend under a stated load. Neither gives the hook’s service limit. Compare like tests and stresses.
+
+**Change the design**  Shorten the arm, spread the load or add a stop. Let a spring or metal fastener do the long-term clamping. If the plastic absorbs moisture, repeat at the humidity it will see in use.
 
 One steady week can’t predict years of use. Use rated hardware if failure could hurt someone. Keep heat tests out of food equipment.
 
@@ -888,23 +892,23 @@ One steady week can’t predict years of use. Use rated hardware if failure coul
 
 **A latch that cracks after use**
 
-A latch may survive one heroic tug and crack after many gentle clicks. Start where the arm meets the body, especially at a sharp corner.
+A latch may survive one heroic tug and crack after many gentle clicks. Before changing the arm, decide how much grip you need to keep.
 
-> **SAME DEFLECTION** · 20 mm arm · Reference strain
+> **20 mm ARM** · Same tip travel · Reference strain and force
 
-> **LONGER ARM** · 30 mm arm · About 44% of reference
+> **30 mm ARM** · 44% of the strain · 30% of the tip force
 
-**Mark the first damage**  Shine a lamp across the root. Stop if you see a white crease, a spreading crack or daylight between layers. Mark the build direction on a spare for comparison.
+**Measure the first pull**  Mark the build direction on a spare. Use the real mating part and a spring scale to measure the pull that releases the latch. Record the opening and pull direction so you can repeat the test.
 
-**Separate two failures**  Leave one clip closed while you open and close its twin. If the untouched clip loses grip, suspect stress relaxation. If the other cracks with repeated use, suspect fatigue. A clip can suffer from both.
+**Separate two failures**  Leave one clip closed while you cycle its twin. If the untouched clip loses grip, suspect stress relaxation. If the other cracks with repeated use, suspect fatigue. Both can happen together.
 
-**Reduce strain**  For a slender rectangular arm fixed at one end with small tip travel d, root surface strain ≈ 1.5hd/L². Keep thickness h and opening d fixed. Lengthening the arm from 20 to 30 mm cuts strain to (20/30)² ≈ 0.44 of the original.
+**Reduce strain**  For a slender rectangular arm fixed at one end with small tip travel d, root strain ≈ 1.5hd/L². Hold thickness h and travel d fixed. Lengthening the arm from 20 to 30 mm cuts strain to (20/30)² ≈ 44%.
 
-**Avoid the stiffening trap**  A thicker arm can help under a fixed load. Make it bend the same distance, though, and root strain can rise. Try a longer free arm, a rounded root, a gentle ramp and a stop to limit travel.
+**Count the cost**  Keep material and cross section the same. At that opening, tip force drops to (20/30)³ ≈ 30% of the original. The actual pull to release the latch also depends on friction and the shape of the catch.
 
-**Test repeatably**  Use the real opening and a steady pace. Try checking grip and cracks at 10, 50 and 100 cycles, then carry on to the intended service life. Repeat with several spares. One unusually good clip can flatter a design.
+**Check again**  Cycle steadily. Check the root at 10, 50 and 100 cycles, then continue to the intended service life. Stop for whitening, cracking or split layers. Retest grip at the same opening and pull angle. Repeat with several spares.
 
-Keep the mating part, print orientation and temperature the same. The simple beam estimate breaks down for large rotations and tapered arms.
+Reject a crack-free latch if grip falls below your minimum. Keep temperature and print direction fixed. Large rotations or tapered arms need a different estimate.
 
 [MIT · Fatigue](https://web.mit.edu/course/3/3.11/www/modules/fatigue.pdf) · [Prusa · Part orientation](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135)
 
@@ -1028,18 +1032,25 @@ A shared nozzle can leave a gray stripe in your white print. Check the line widt
 
 > **WHITE → BLACK** · 20 out + 30 in · 50 mm³
 
-**Read the transition**  Print a little dark → light → dark block with compatible materials. A full-width gray line fading to white suggests leftover pigment. A gap, ragged start or loose strand points to feed or pressure recovery.
+**Read the transition**  Print a small dark → light → dark block with compatible materials. A full-width gray line fading to white suggests leftover pigment. Gaps or ragged starts? Check feed and the prime tower. Purging replaces melt. Priming steadies flow.
 
-**Find the cell**  In PrusaSlicer’s MMU example, find the color you’re leaving down the left and the one you’re loading across the top. Reverse the trip and the total changes threefold. Read the direction labels on your own purge or flush table.
+**Unlock the matrix**  In PrusaSlicer, save a project copy. Record every purge value. In Purging volumes, choose “Use custom project-specific settings”. Configuration values no longer apply. Check all cells against your notes and restore any differences.
 
-**Tune one direction**  Keep tower and filament profiles fixed. Raise the flush volume one small step in the problem direction only. Note the change. Compare the first pale lines under one lamp. Find the lowest repeatably clean setting and leave a little margin.
+**Tune one direction**  For this example, raise only the black row, white column by one small step. Keep other settings fixed. Save and reopen. Verify the reverse trip and all other cells stayed put. Under one lamp, find the lowest reliably clean setting and leave a little margin.
 
-**Prime versus purge**  Purging replaces old melt. The prime tower helps steady the flow. If you see gaps, check the tower and feed path before raising flush volume. In Bambu Studio, color flushed into infill can show through a pale wall.
+**Count the swaps**  An extra 50 mm³ on 200 black-to-white changes adds 10,000 mm³, or 10 cm³. At 1.24 g/cm³ that’s 12.4 g more plastic through the nozzle. Leave the return trips out of this sum.
 
-**Protect structural walls**  Keep untested polymer mixes out of loaded parts. A support interface that peels away nicely can weaken a wall. For a cosmetic trial, compare time and waste estimates with the print, then inspect it for color bleed.
+**Protect the part**  In Bambu Studio, color flushed into infill can show through pale walls. Keep untested polymer mixes out of loaded parts. A support material that peels away nicely can weaken a wall.
 
-These numbers illustrate Prusa’s math. Test your own color pairs, especially with clear, white or deeply pigmented filament.
+These numbers illustrate Prusa’s math. Check the direction labels in your slicer. Test your own color pairs, especially clear, white or deeply pigmented filament.
 
 [Purge matrix](https://help.prusa3d.com/article/purging-volumes-mmu_125097) · [Wipe tower](https://help.prusa3d.com/article/wipe-tower_125010) · [Bambu Studio](https://github.com/bambulab/BambuStudio/blob/master/src/libslic3r/PrintConfig.cpp)
 
 [Photo index](#photo-index)
+
+
+### Photograph notes
+
+F03 and F04 show two different prints. [The paired drawing on page 9](README.md#page-9) enlarges both defects against one straightedge. The measurements in F04 come from the maker’s post. The paper and offline layouts crop each picture to put the edge in view.
+
+The first uploads of [F04](https://3dprinting.stackexchange.com/revisions/5865/1) and [F18](https://3dprinting.stackexchange.com/revisions/3431/1) used [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The earlier [blue clip photograph](photos/130.jpg) from Edition 5 remains available by [Nathan Headley](https://3dprinting.stackexchange.com/questions/8493/how-to-fix-bulging-first-layers-of-print) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

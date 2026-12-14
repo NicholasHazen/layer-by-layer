@@ -1,0 +1,59 @@
+﻿Query,Matches,First card,Second card,Third card,"Expected first result, if specified"
+kerf,1,p110,,,110
+SDA,1,p102,,,102
+04103,1,p81,,,81
+F07,1,F07,,,F07
+2,1,p2,,,2
+3,1,p3,,,3
+4,1,p4,,,
+43,1,p43,,,43
+54,1,p54,,,54
+55,1,p55,,,55
+56,1,p56,,,56
+57,24,F01,F02,F03,
+58,12,F01,F02,F03,
+84,1,p84,,,84
+85,1,p85,,,85
+98,1,p98,,,98
+157,0,,,,
+Z offset,3,p8,p80,p40,
+stringing,3,F13,p10,p52,F13
+spaghetti,3,F05,p5,F24,F05
+filament not sticking,2,F01,p8,,F01
+print not sticking,2,F01,p8,,F01
+corner lifting,5,F03,p9,p38,F03
+layer shift,8,F07,p12,p46,F07
+holes after travel,4,F15,p32,p31,F15
+over extrusion,7,F12,p31,p14,
+underextrusion,2,F16,p11,,
+pimples,2,F11,p10,,
+rough surface,4,F12,p31,p8,
+PETG,5,p16,p17,p19,
+PLA temperature,7,p17,p7,p9,17
+flow,34,p31,p29,F09,
+speed,38,p24,p92,p73,
+I2C,1,p102,,,102
+I²C,1,p102,,,102
+multimeter,1,p96,,,96
+LED,8,p95,p96,p97,95
+LED resistor,6,p95,p96,p97,95
+LED not working,2,p95,p96,,95 or 96
+motor,6,p103,F09,p12,
+wire,16,p99,p126,p95,
+droop,3,F24,p13,p33,
+heat creep,10,p11,F22,p77,
+resistor,8,p95,p96,p97,
+lamp,10,p125,p126,F08,
+beacon,2,p125,p126,,125
+electronics,15,p95,p96,p97,
+driver,3,p103,p105,p116,
+ABS,3,p16,p17,p52,
+bench beacon,2,p125,p126,,125
+why is my print stringy,2,F13,p10,,F13
+stringy,2,F13,p10,,F13
+bridging,3,p13,F24,p52,13
+my corners lift,9,F03,p9,p8,F03
+ω,8,p96,p95,p97,
+M3,2,p108,p125,,
+floating input,1,p101,,,
+balloon,0,,,,

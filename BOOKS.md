@@ -56,22 +56,43 @@ So there are three ways in. Start with a [picture](ATLAS.md#photo-index), a [job
 
 The workshop studies start small on purpose. A swatch lets you spend a cuff on a bad idea and keep the shirt. A cardboard hinge shows where the cable catches while you can still move the hinge with a thumb.
 
+## Edition 6
+
+A peel of plastic under one corner can tell you more than a glorious tangle on top. In this round we kept the page numbers and worked on the moments when two fixes look equally tempting. The [full editorial review](https://github.com/NicholasHazen/layer-by-layer/blob/92f74197528a2471c4f77139ae922d0d613fb491/reviews/edition-5/README.md) lists 26 changes.
+
+- **At the printer** · Start with [spaghetti](README.md#page-5) on the new [desk index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Desk-index.pdf). Compare the gap under a [lifted corner](ATLAS.md#f03) with the lip on a [flared foot](ATLAS.md#f04). Try the [seam test](ATLAS.md#f15) before changing flow across a whole wall.
+- **At the keyboard** · The [reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip) understands I2C, I²C and “filament not sticking.” It includes three writable logs with text export. The [PDF logs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf) have independent trial results and spaces for the number of parts started and accepted.
+- **In the slicer** · The [flow row](ATLAS.md#p73) shows which box takes 98 and which takes 0.98. The [purge matrix](ATLAS.md#p83) includes the step that unlocks the cells. Try the [four-print comparison](WORKSHOP.md#p94) with one reject and see which profile wins.
+- **At the drawing board** · The pin drawing now has positive clearance on both sides. Look for the load arrow on [76](ATLAS.md#p76), the sag record on [77](ATLAS.md#p77), the grip check on [78](ATLAS.md#p78) and the slot direction on [87](WORKSHOP.md#p87). The speed example uses 240 mm/s throughout.
+- **At the workbench** · We moved the stock check ahead of the first laser cut, separated the two pours for a badge and added a switch test for the folded swatch. Try the [nine pencil marks](WORKSHOP.md#p120) and the [six button samples](WORKSHOP.md#p122). The PDF now preserves the case of min, mA and ms.
+- **At the soldering station** · Take the [two voltage readings](WORKSHOP.md#p126) before the sleeves hide the joints. The [beacon kit](kit) includes an assembly rendering and a wiring diagram with the three splices, cable stop and slack. The illustration is a design example. We haven’t assembled the lamp or tested its fit.
+
+The [Edition 5 update packet](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Edition-6-Update.pdf) pairs each changed page with its reverse for duplex printing. It omits sheets that only changed in typography or edition marks. Keep 85–86 up front. Save any filled logs before replacing a digital copy. Old values that were already overwritten cannot be recovered from the blank forms.
+
+### What we checked
+
+We compared the printed headings with the source, followed all 24 photo links and their return trips in both PDFs, and filled and reopened the logs with PyMuPDF and pypdf. All 46 fields have independent names and appearances. The [file checks](quality/check_edition.py) run on copies in memory.
+
+We ran [58 offline search queries](quality/search.csv) in Chromium at 375 × 812. All 33 with a specified first destination reached it. These are software checks. We haven’t tested a physical iPhone, timed a reader or run a hardware trial.
+
 ## Give the index a workout
 
-Put the sheet with pages 85–86 up front. Hand the closed binder to a friend and ask one of the questions below. Keep the page numbers to yourself. Time how long it takes to point at the first useful check. Jot down the first wrong turn, especially the words your friend used. Those belong in the next index.
+Put sheet 85–86 behind the cover sheet. Give someone the object and the question. Keep the third column to yourself. Start at the cover and stop the clock when they point to the first thing they would actually do.
 
-The target is 30 seconds per lookup. We haven’t timed a reader yet.
+| Ask | Hand over | Watch for |
+|---|---|---|
+| “This is what I found this morning.” | Two tangles, one with loose first lines and one with a toppled support | They turn the print over, then check contact on 8 or the missing support on 5. |
+| “Why do these both jam?” | A lifted block and a flared one, a straightedge and calipers | They look for daylight before measuring the flat lip on 9. |
+| “Should I turn up the flow?” | A seam with holes and a porous wall | They move the seam on a copy for F15 and check the feed path for F16. |
+| “Where did my sensor go?” | A phone with the reader open and a card marked I2C | They reach 102 and check one board at a time. |
+| “Where would the probes go?” | A loose beacon circuit and dummy cells | They point to both ends of the resistor before assembly and remove the dummy cells before soldering. |
+| “Save these four results for tomorrow.” | Both PDFs and the words smooth, ridged, thin and best | They close and reopen the files. Each result is still beside its own letter. |
 
-- Threads between posts → 10 or 66
-- Faster print without losing fit → 94
-- Open switch reading randomly → 101
-- Loose laser slot → 110
-- Room for a plug inside a lid → 87
-- Controller resets as lights start → 98 or 106
+For a small pilot, try three newcomers and two experienced makers. Alternate paper and phone for the print questions. Aim for four of five people to find the first check within 30 seconds for each of the first four tasks. For the last two, watch the sequence and check every result. Write down the first page or search, elapsed seconds, wrong turns and the exact words people used. Those words belong in the next index.
 
 ## Technical evidence
 
-Tap the source names at the foot of each workshop page for the technical background. The worked numbers are examples. Check them against your hardware. The gear, circuit board and mounting boss illustrations simplify the details. The beacon picture uses the actual STL geometry in the kit. The electrical projects cover isolated low-voltage circuits only. We checked the files digitally and haven’t built or bench-tested the hardware.
+Tap the source names at the foot of each workshop page for the technical background. The worked numbers are examples. Check them against your hardware. The gear, circuit board and mounting boss illustrations simplify the details. The beacon picture uses the STL geometry in the kit. The cord, electronics and hardware are illustrative. The electrical projects cover isolated low-voltage circuits only. We checked the files digitally and haven’t built or bench-tested the hardware.
 
 - [Adafruit • Breadboard](https://learn.adafruit.com/breadboards-for-beginners/breadboards) · 97
 - [Adafruit • I²C](https://learn.adafruit.com/working-with-i2c-devices/pull-up-resistors) · 102

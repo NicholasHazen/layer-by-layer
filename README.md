@@ -1,5 +1,5 @@
 # Layer by Layer
-**3D printing, electronics & the fine art of fixing things · Edition 5**
+**3D printing, electronics & the fine art of fixing things · Edition 6**
 
 [Open the book](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Find a task](WORKSHOP.md#p85) · [Match a failed print](ATLAS.md#photo-index) · [Browse A–Z](WORKSHOP.md#p128)
 
@@ -9,12 +9,14 @@ Pull up a stool. If you’ve got a print in two pieces, keep both halves. If you
 
 The [desk index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Desk-index.pdf) is the place to start when you know what you want to do. If you’re here for a good rummage, try the [workshop studies](WORKSHOP.md#p117). You can make a moving mechanism with a strip of card and a couple of paper fasteners.
 
+**Already have Edition 5 in a binder?** [Print the 33 replacement sheets](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Edition-6-Update.pdf) double-sided, flipping on the long edge. Swap by the printed page numbers. Leave the sheets you wrote on behind their fresh copies. [See what changed](BOOKS.md#edition-6).
+
 ### Set up your copy
 
 - **On iPhone**  Open the [128-page PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) in Safari and choose Share → Save to Files. Tap the cover illustration to open the task index.
 - **At the bench**  Print US Letter, double-sided, flipping on the long edge. Punch the wide margin. Slip the sheet with pages 85–86 behind the cover sheet. Leave the A–Z at the back.
 - **For the binder**  Print the [three bookmarks and twelve tabs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Bench-cards.pdf) on a single sheet of card stock. Pick the tabs you’ll reach for with glue on your fingers.
-- **Offline**  Unzip the [searchable reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip) and open index.html in a browser that runs local scripts. Try “stringing,” “solder,” or a photo code such as F07.
+- **Offline**  Unzip the [searchable reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip) and open index.html in a browser that runs local scripts. Try “filament not sticking,” “I2C” or a photo code such as F07. Type 55 to keep a calibration record. Save or copy your notes before you close the reader.
 
 [Book notes](BOOKS.md) · [Workshop chapters 85–128](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop.pdf) · [Fillable bench sheets](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf)
 
@@ -41,7 +43,7 @@ The [desk index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/
 
 Photos by Lithanium, Fredo Corleone and Tinkerman255 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Credits and original posts](ATLAS.md)
 
-[Choose filament](#page-16) · [Compare infill](#page-22) · [Calibrate](#page-27) · [Check a fit](#page-51) · [Edition 2.1 editorial review](EDITORIAL-REVIEW.md)
+[Choose filament](#page-16) · [Compare infill](#page-22) · [Calibrate](#page-27) · [Check a fit](#page-51) · [Edition 6 notes](BOOKS.md#edition-6)
 
 ## Contents
 
@@ -250,7 +252,7 @@ Try adaptive cubic with extra material under the screws. Compare grams and minut
 
 Peel a cool, one-layer patch and hold it up to a window. Look between the lines, then compare the center with each corner.
 
-<img src="images/112364_2.jpg" width="12%" alt="Left to right · excessive gap, fused roads, nozzle too close"> 
+<img src="images/112364_2.jpg" width="98%" alt="Left to right · excessive gap, fused roads, nozzle too close">
 
 _Left to right · excessive gap, fused roads, nozzle too close · Prusa Research_
 
@@ -276,11 +278,11 @@ Print five patches, one layer each. Once cool, each should peel off intact witho
 
 ## 09 · Corners lift or the base flares
 
-Lay a straightedge across the base. A gap under one corner suggests shrinkage. A flat base with a lip looks like elephant’s foot.
+Lay a straightedge across the cool base. Daylight under a corner? It lifted. Flat with a wide lip? That’s elephant’s foot.
 
-<img src="images/warp.jpg" width="12%" alt="The right corner curls upward. A flared base stays flat."> 
+<img src="images/footpair.jpg" width="98%" alt="A curled corner leaves daylight under the part. A flared lip sticks out but stays flat.">
 
-_The right corner curls upward. A flared base stays flat. · Illustration_
+_Both defects are enlarged. Compare your print with photos F03 and F04 on 61. · Illustration_
 
 **Loose immediately**  
 Did you flip the plate? Check the finish, cleaning method and bed temperature for that face and filament. Keep fingers off the clean area. Check layer one on page 8.
@@ -292,9 +294,11 @@ As upper layers cool and shrink, they tug on the corners. Block drafts while kee
 Try a 5 mm brim or thin removable discs at sharp corners. Zoom in on the brim gap in preview. If a slab still bows, round its corners or split it.
 
 **Flat but wide**  
-Check the nozzle gap. If a cool 20.00 mm block measures 20.30 mm at the base alone, try up to 0.15 mm inward per side. Confirm compensation direction and tiny details in preview.
+Check the nozzle gap. A 20.00 mm block measures 20.30 mm only at its base? Try up to 0.15 mm inward per side. Check the sign and fine details in preview. Still tight? See 33.
 
 > A brim can hold a stressed part flat until you peel it off. Check with the straightedge again.
+
+[F03 · Lifted corner](ATLAS.md#f03) · [F04 · Lip at the bottom](ATLAS.md#f04)
 
 [08 Read the first layer](#page-8) · [20 Plate compatibility and release](#page-20) · [33 Fit, clearance and holes](#page-33)
 
@@ -306,7 +310,7 @@ Check the nozzle gap. If a cool 20.00 mm block measures 20.30 mm at the base alo
 
 Turn on travel and seam overlays. A wisp traces a trip through air. A seam marks a perimeter’s start or finish.
 
-<img src="images/1805_0.jpg" width="7%" alt="Fine strands between posts and thicker deposits around an opening"> <img src="images/1805_1.jpg" width="7%" alt="Fine strands between posts and thicker deposits around an opening"> 
+<img src="images/1805_0.jpg" width="49%" alt="Fine strands between posts and thicker deposits around an opening"> <img src="images/1805_1.jpg" width="49%" alt="Fine strands between posts and thicker deposits around an opening">
 
 _Fine strands between posts and thicker deposits around an opening · Prusa Research_
 
@@ -332,9 +336,9 @@ Check for random seams, damp filament or a pause on each tiny curve. If the bump
 
 ## 11 · Thin walls and missing lines
 
-Are lines missing from the whole print, the fast bits or only the top half? Where the gaps begin narrows the search.
+Holes down one edge? Move the seam on a copy. Do the holes follow it? See F15 on 67. Gaps halfway along a straight wall? Compare F16 on 67.
 
-<img src="images/2007_0.jpg" width="16%" alt="Compare the broken texture at left with the continuous wall at right"> 
+<img src="images/2007_0.jpg" width="98%" alt="Compare the broken texture at left with the continuous wall at right">
 
 _Compare the broken texture at left with the continuous wall at right · Prusa Research_
 
@@ -352,6 +356,8 @@ Can you see the rib in preview? If it’s too thin for a path, try variable line
 
 > Pause a clicking feeder. Once it chews a deep notch, the teeth have very little left to grip.
 
+[F15 · Holes down one edge](ATLAS.md#f15) · [F16 · Porous walls](ATLAS.md#f16)
+
 [19 Dry, store and recover a spool](#page-19) · [29 Find the flow ceiling](#page-29) · [35 Change filament or clear a jam](#page-35)
 
 [Contents](#contents)
@@ -362,7 +368,7 @@ Can you see the rib in preview? If it’s too thin for a path, try variable line
 
 Follow a corner up the print. After a shift, the next layers stay out of line. Ringing leaves a row of fading echoes beside it.
 
-<img src="images/shift.jpg" width="10%" alt="The upper walls step sideways together. Compare ringing on 46."> 
+<img src="images/shift.jpg" width="98%" alt="The upper walls step sideways together. Compare ringing on 46.">
 
 _The upper walls step sideways together. Compare ringing on 46. · Illustration_
 
@@ -390,7 +396,7 @@ Measure the vertical spacing on two different shapes. Repeats at the same interv
 
 A bridge has a landing at each end. An overhang grows out past the line below. Which do you have?
 
-<img src="images/1802_0.jpg" width="16%" alt="Loose strands below a span indicate that the first crossing sagged"> 
+<img src="images/1802_0.jpg" width="98%" alt="Loose strands below a span indicate that the first crossing sagged">
 
 _Loose strands below a span indicate that the first crossing sagged · Prusa Research_
 
@@ -418,7 +424,7 @@ Increase minimum layer time. If the nozzle lingers over a tiny tip, print a seco
 
 Check two layers. What held up the first solid pass? What did the nozzle leave on the last one?
 
-<img src="images/2257_0.jpg" width="16%" alt="Top surfaces · too little material, balanced flow and excess material"> 
+<img src="images/2257_0.jpg" width="98%" alt="Top surfaces · too little material, balanced flow and excess material">
 
 _Top surfaces · too little material, balanced flow and excess material · Prusa Research_
 
@@ -476,7 +482,7 @@ A hook that slowly sags may be creeping well below its softening point. Lighten 
 
 Think of the toughest day this part will see. A hot car, a wet sill or a thousand bends can settle the choice.
 
-<img src="images/reels.jpg" width="10%" alt="Filament selection"> 
+<img src="images/reels.jpg" width="98%" alt="Filament selection">
 
 _Filament selection · Illustration_
 
@@ -630,7 +636,7 @@ Check sheet preset, nozzle cleanliness and probing routine. Look beneath the pla
 
 Cut through a beam in preview. Its outer walls take bending stress, the sparse middle props up the skins and solid layers close the ends.
 
-<img src="images/shell.jpg" width="10%" alt="Roof, walls and infill"> 
+<img src="images/shell.jpg" width="98%" alt="Roof, walls and infill">
 
 _Roof, walls and infill · Illustration_
 
@@ -664,7 +670,7 @@ Smaller layers help slopes. On a flat lid, line width decides whether a tiny “
 
 Slice one part with the same walls. At equal density settings, pattern, clipped cells and solid patches change the weight.
 
-<img src="images/177130_0.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_1.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_4.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_6.jpg" width="2%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> 
+<img src="images/177130_0.jpg" width="24%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_1.jpg" width="24%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_4.jpg" width="24%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid"> <img src="images/177130_6.jpg" width="24%" alt="PrusaSlicer previews · gyroid, cubic, rectilinear and grid">
 
 _PrusaSlicer previews · gyroid, cubic, rectilinear and grid · Prusa Research_
 
@@ -692,7 +698,7 @@ Two directions per layer. At each crossing the tip may catch plastic left by the
 
 What does the inside have to hold up? Sometimes the entire job is carrying the next layer.
 
-<img src="images/177130_3.jpg" width="3%" alt="Support cubic, lightning and concentric"> <img src="images/177130_17.jpg" width="3%" alt="Support cubic, lightning and concentric"> <img src="images/177130_11.jpg" width="3%" alt="Support cubic, lightning and concentric"> 
+<img src="images/177130_3.jpg" width="32%" alt="Support cubic, lightning and concentric"> <img src="images/177130_17.jpg" width="32%" alt="Support cubic, lightning and concentric"> <img src="images/177130_11.jpg" width="32%" alt="Support cubic, lightning and concentric">
 
 _Support cubic, lightning and concentric · Prusa Research_
 
@@ -846,7 +852,7 @@ In OrcaSlicer, leave calibration mode by starting a new project. Reload your pre
 
 Pick a tower with a bridge, overhang, two posts and clear bands. Those numbers are just decoration until you program the heat changes.
 
-<img src="images/temp8.jpg" width="8%" alt="Match each band on the tower to its temperature in preview."> <img src="images/temp10.jpg" width="8%" alt="Match each band on the tower to its temperature in preview."> 
+<img src="images/temp8.jpg" width="49%" alt="Match each band on the tower to its temperature in preview."> <img src="images/temp10.jpg" width="49%" alt="Match each band on the tower to its temperature in preview.">
 
 _Match each band on the tower to its temperature in preview. · OrcaSlicer wiki_
 
@@ -874,7 +880,7 @@ Print separate samples at your two favorite temperatures at production speed. Co
 
 A loop can look great at a rate the nozzle can’t sustain on a long wall. Test this nozzle, spool and temperature together.
 
-<img src="images/volumetric_speed10.jpg" width="2%" alt="Flow ramp in preview and on the test wall."> <img src="images/volumetric_speed8.jpg" width="2%" alt="Flow ramp in preview and on the test wall."> 
+<img src="images/volumetric_speed10.jpg" width="49%" alt="Flow ramp in preview and on the test wall."> <img src="images/volumetric_speed8.jpg" width="49%" alt="Flow ramp in preview and on the test wall.">
 
 _Flow ramp in preview and on the test wall. · OrcaSlicer wiki_
 
@@ -902,7 +908,7 @@ Back off 10–20% from the first distortion. For 13 mm³/s, try 10.4–11.7 mm³
 
 Plastic keeps coming out for a moment as the nozzle slows into a corner. Pressure advance helps it stop on cue. Match the test to your firmware.
 
-<img src="images/pressure_advance10.jpg" width="2%" alt="Measure up the corner tower from the start of the test section."> <img src="images/pressure_advance12.jpg" width="2%" alt="Measure up the corner tower from the start of the test section."> 
+<img src="images/pressure_advance10.jpg" width="49%" alt="Measure up the corner tower from the start of the test section."> <img src="images/pressure_advance12.jpg" width="49%" alt="Measure up the corner tower from the start of the test section.">
 
 _Measure up the corner tower from the start of the test section. · OrcaSlicer wiki_
 
@@ -930,7 +936,7 @@ On a linear tower starting at 0, 8 mm × 0.002 per mm gives 0.016. Use your own 
 
 Once the first layer and feed check out, put a lamp at bench height. Even a tiny ridge on the top skin will cast a shadow.
 
-<img src="images/2257_4.jpg" width="7%" alt="Judge the center. Edges tend to collect extra plastic."> <img src="images/2257_5.jpg" width="7%" alt="Judge the center. Edges tend to collect extra plastic."> 
+<img src="images/2257_4.jpg" width="49%" alt="Judge the center. Edges tend to collect extra plastic."> <img src="images/2257_5.jpg" width="49%" alt="Judge the center. Edges tend to collect extra plastic.">
 
 _Judge the center. Edges tend to collect extra plastic. · Prusa Research_
 
@@ -958,7 +964,7 @@ Try finer steps around the winner, say 1%. Check a real roof and perimeter. If e
 
 The first millimeter after the gap matters as much as the gap. Find the shortest pull that leaves the air clear and the new line full.
 
-<img src="images/retraction10.jpg" width="3%" alt="Read each pair of posts at the height of the programmed pull."> <img src="images/retraction11.jpg" width="3%" alt="Read each pair of posts at the height of the programmed pull."> 
+<img src="images/retraction10.jpg" width="49%" alt="Read each pair of posts at the height of the programmed pull."> <img src="images/retraction11.jpg" width="49%" alt="Read each pair of posts at the height of the programmed pull.">
 
 _Read each pair of posts at the height of the programmed pull. · OrcaSlicer wiki_
 
@@ -986,7 +992,7 @@ Try a part with plenty of short hops. At that distance, compare two supported re
 
 Does the lid need a nudge or should it slide under its own weight? Decide what a good fit feels like before measuring the cooled sample.
 
-<img src="images/bore.jpg" width="12%" alt="Pin clearance"> 
+<img src="images/bore.jpg" width="98%" alt="Pin clearance">
 
 _Pin clearance · Illustration_
 
@@ -1050,7 +1056,7 @@ Choose a seam you can reach in a lightly loaded area. Add locating pins and a la
 
 Start at the reel. A crossed loop is a much nicer find than a blocked nozzle. Use the service steps for your exact hotend.
 
-<img src="images/2007_2.jpg" width="7%" alt="Trace the feed path and locate the fan that cools the heatsink."> <img src="images/2007_4.jpg" width="7%" alt="Trace the feed path and locate the fan that cools the heatsink."> 
+<img src="images/2007_2.jpg" width="49%" alt="Trace the feed path and locate the fan that cools the heatsink."> <img src="images/2007_4.jpg" width="49%" alt="Trace the feed path and locate the fan that cools the heatsink.">
 
 _Trace the feed path and locate the fan that cools the heatsink. · Prusa Research_
 
@@ -1108,7 +1114,7 @@ Keep a matching nozzle or module, service tools, approved lubricant, lint-free w
 
 Print a scrap in the same material and orientation. Try the whole finish on it, primer through topcoat. Keep a bare twin beside it.
 
-<img src="images/inserts.jpg" width="8%" alt="Insert and sectioned boss"> 
+<img src="images/inserts.jpg" width="98%" alt="Insert and sectioned boss">
 
 _Insert and sectioned boss · Illustration_
 
@@ -1172,7 +1178,7 @@ If the break is clean, remove the print and measure to the last usable flat surf
 
 Tooth marks on filament, a skip in a wall, a lifted corner. Each tells you where to pick up the trail.
 
-<img src="images/nozzle.jpg" width="9%" alt="First pass"> 
+<img src="images/nozzle.jpg" width="98%" alt="First pass">
 
 _First pass · Illustration_
 
@@ -1296,7 +1302,7 @@ If a “6 h” job takes 6 h 36 min, multiply similar estimates by 1.10. For a 1
 
 Three orange loops hug the rim. We’ve stopped the ivory roof halfway across so you can follow a single strand out over the teal infill.
 
-<img src="images/cover.jpg" width="10%" alt="Cutaway model. Each color marks a different kind of path."> 
+<img src="images/cover.jpg" width="98%" alt="Cutaway model. Each color marks a different kind of path.">
 
 _Cutaway model. Each color marks a different kind of path. · Illustration_
 
@@ -1318,7 +1324,7 @@ Stand the model on edge in preview. A teal line two layers down looks reassuring
 
 Give two lids the same roof thickness and one can still sag. The clue lies one layer below the roof.
 
-<img src="images/bridge.jpg" width="9%" alt="Three orange strands droop below the pale paths they were meant to follow."> 
+<img src="images/bridge.jpg" width="98%" alt="Three orange strands droop below the pale paths they were meant to follow.">
 
 _Three orange strands droop below the pale paths they were meant to follow. · Illustration_
 
@@ -1343,7 +1349,7 @@ If only the denser lid closes, tighten the spacing. If both lids improve a littl
 
 Look at the silhouette. A shift moves the wall. Ringing leaves it in place with a row of ever fainter copies of the corner beside it.
 
-<img src="images/echo.jpg" width="12%" alt="A magnified view of the ripples trailing the left corner."> 
+<img src="images/echo.jpg" width="98%" alt="A magnified view of the ripples trailing the left corner.">
 
 _A magnified view of the ripples trailing the left corner. · Illustration_
 
@@ -1365,7 +1371,7 @@ Skim a lamp beam across the face and turn the part a little. Watch the bands of 
 
 A square tower gives you four sharp turns to study. Change only the acceleration and watch what happens to the ripples.
 
-<img src="images/shift.jpg" width="10%" alt="A true shift for comparison. Every layer above the step stays offset."> 
+<img src="images/shift.jpg" width="98%" alt="A true shift for comparison. Every layer above the step stays offset.">
 
 _A true shift for comparison. Every layer above the step stays offset. · Illustration_
 
@@ -1390,7 +1396,7 @@ Quieter ripples suggest vibration. Check for play before tuning resonance. A las
 
 The nozzle lays a flattened strand. Its neighbor should just meet it, leaving no ridge for the tip to plow through.
 
-<img src="images/nozzle.jpg" width="9%" alt="The flat ring around the nozzle opening shapes the new bead against the plate."> 
+<img src="images/nozzle.jpg" width="98%" alt="The flat ring around the nozzle opening shapes the new bead against the plate.">
 
 _The flat ring around the nozzle opening shapes the new bead against the plate. · Illustration_
 
@@ -1412,7 +1418,7 @@ One gorgeous line tells you little about how two will join. Check several passes
 
 Draw the plate on a scrap of paper. Mark the front. Print one patch in the middle and one near each usable corner.
 
-<img src="images/gap.jpg" width="14%" alt="Enlarged gaps at left, joined lines in the middle, crowding at right."> 
+<img src="images/gap.jpg" width="98%" alt="Enlarged gaps at left, joined lines in the middle, crowding at right.">
 
 _Enlarged gaps at left, joined lines in the middle, crowding at right. · Illustration_
 
@@ -1437,7 +1443,7 @@ Clean and reseat the plate. On Klipper, check that startup probes a fresh mesh o
 
 One pin glides home. The other sticks halfway. Start with two round, parallel parts. Bore diameter minus pin diameter gives the total gap across the hole.
 
-<img src="images/bore.jpg" width="12%" alt="Same nominal bore, two pin sizes. We’ve exaggerated the gaps so you can see them."> 
+<img src="images/bore.jpg" width="98%" alt="Same nominal bore, two pin sizes. We’ve exaggerated the gaps so you can see them.">
 
 _Same nominal bore, two pin sizes. We’ve exaggerated the gaps so you can see them. · Illustration_
 
@@ -1459,7 +1465,7 @@ Try the pin from both ends. If it catches only at the plate side, fix that lip b
 
 Put the pin and its test strip in the same drawer. This one assumes a 6.00 mm pin. Measure yours before drawing the holes.
 
-<img src="images/fit.jpg" width="32%" alt="Bore diameters in mm. Count the notches to identify each hole."> 
+<img src="images/fit.jpg" width="98%" alt="Bore diameters in mm. Count the notches to identify each hole.">
 
 _Bore diameters in mm. Count the notches to identify each hole. · Illustration_
 
