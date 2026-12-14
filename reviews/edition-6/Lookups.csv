@@ -1,0 +1,230 @@
+﻿Run,Phase,Job,Route,Event,Elapsed (s),Operation,Request or response,Rendered page or card,Matches,First 10 in order,Helper rejected navigation,Processing (s)
+T01,Primary,Lines at the windows,Binder,0,0,start,,,,,False,0.001
+T01,Primary,Lines at the windows,Binder,1,2.547,page,58,58,,,False,0.0
+T01,Primary,Lines at the windows,Binder,2,4.765,page,64,64,,,False,0.0
+T01,Primary,Lines at the windows,Binder,3,7.236,try,F10 p64 Check speed and layer-time previews at the marked heights.,,,,False,0.0
+T01,Primary,Lines at the windows,Binder,4,9.082,page,63,63,,,False,0.0
+T01,Primary,Lines at the windows,Binder,5,13.224,end,"Likely F10, Band at a feature (pp. 58, 64). Trace a vertical edge across each mark. A slip offsets the whole outline above it (F07, p. 63). Straight edges favor banding. Check speed and layer-time previews for changes at window and roof heights. Nothing missing.",,,,False,0.0
+T02,Primary,Lines at the windows,Offline,0,0,start,,,,,False,0.0
+T02,Primary,Lines at the windows,Offline,1,2.706,q,horizontal lines,,2,F21 F10,False,0.057
+T02,Primary,Lines at the windows,Offline,2,5.226,open,F10,F10,,,False,0.162
+T02,Primary,Lines at the windows,Offline,3,8.58,try,F10 p64 Compare marked heights with slicer speed and layer-time previews.,,,,False,0.0
+T02,Primary,Lines at the windows,Offline,4,11.83,q,layer shift,,8,F07 p12 p46 p24 p47 p30 p36 p52,False,0.026
+T02,Primary,Lines at the windows,Offline,5,14.426,open,F07,F07,,,False,0.16
+T02,Primary,Lines at the windows,Offline,6,18.016,end,"Likely feature banding, closest to F10 (p. 64). Follow a vertical edge. A sideways step persisting through every layer above means a shift (F07, p. 63). If straight, check speed and layer-time previews at the window and roof heights. The photo alone cannot confirm cause.",,,,False,0.0
+T03,Primary,Paper between walls,Binder,0,0,start,,,,,False,0.0
+T03,Primary,Paper between walls,Binder,1,2.988,page,58,58,,,False,0.0
+T03,Primary,Paper between walls,Binder,2,6.221,page,59,59,,,False,0.0
+T03,Primary,Paper between walls,Binder,3,8.871,page,85,85,,,False,0.0
+T03,Primary,Paper between walls,Binder,4,10.954,page,11,11,,,False,0.0
+T03,Primary,Paper between walls,Binder,5,13.752,try,"p11 Check slicer nozzle size, filament diameter and flow ratio.",,,,False,0.0
+T03,Primary,Paper between walls,Binder,6,16.387,page,67,67,,,False,0.0
+T03,Primary,Paper between walls,Binder,7,18.873,page,128,128,,,False,0.0
+T03,Primary,Paper between walls,Binder,8,21.143,page,43,43,,,False,0.0
+T03,Primary,Paper between walls,Binder,9,23.521,page,45,45,,,False,0.0
+T03,Primary,Paper between walls,Binder,10,27.591,end,"No direct match (58–59). F16 (67) shows porous walls. Check slicer nozzle size, filament diameter, flow ratio and feed path (11). Reprint the same four walls and see whether paper still slips between them. No specific inter-wall fix or test found.",,,,False,0.0
+T04,Primary,Paper between walls,Offline,0,0,start,,,,,False,0.0
+T04,Primary,Paper between walls,Offline,1,2.464,q,gaps between walls,,3,p16 p26 p51,False,0.018
+T04,Primary,Paper between walls,Offline,2,4.429,photos,,,24,F01 F02 F03 F04 F05 F06 F07 F08 F09 F10,False,0.015
+T04,Primary,Paper between walls,Offline,3,7.352,open,F16,F16,,,False,0.145
+T04,Primary,Paper between walls,Offline,4,10.196,try,F16 p67 check for spool drag or a blocked filament path,,,,False,0.0
+T04,Primary,Paper between walls,Offline,5,12.278,q,wall separation,p75,1,p75,False,0.036
+T04,Primary,Paper between walls,Offline,6,14.416,q,walls,,39,F16 p72 p11 p21 F04 F13 F22 p74 p83 p4,False,0.019
+T04,Primary,Paper between walls,Offline,7,16.472,open,p11,p11,,,False,0.121
+T04,Primary,Paper between walls,Offline,8,19.758,open,p21,p21,,,False,0.22
+T04,Primary,Paper between walls,Offline,9,22.483,q,44,p44,1,p44,False,0.298
+T04,Primary,Paper between walls,Offline,10,26.304,end,"No exact photo. F16 p67 shows porous faces. Check free feed, nozzle size, filament diameter and flow ratio (p11). Inspect four wall paths in preview (p21). Reprint with one change and repeat the paper test. No specific inter-wall separation fix or acceptance test found.",,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,0,0,start,,,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,1,3.165,page,85,85,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,2,5.73,page,5,5,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,3,8.229,try,5 In Cura Preview inspect what supports the peg’s first stray line.,,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,4,10.227,page,13,13,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,5,13.483,page,25,25,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,6,15.944,page,72,72,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,7,18.683,page,73,73,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,8,20.978,page,74,74,,,False,0.0
+T05,Primary,Loose strands under a peg,Binder,9,25.121,end,"In Cura Preview, check the peg’s first path against the previous layer in print orientation. If it starts in air, add local support. Test just that underside with 2–3 dense interface layers and two visible nonzero Support Top Distances. No Cura-specific gap given (5, 13, 25, 74).",,,,False,0.0
+T06,Primary,Loose strands under a peg,Offline,0,0,start,,,,,False,0.0
+T06,Primary,Loose strands under a peg,Offline,1,2.993,q,peg,,2,p87 F09,False,0.012
+T06,Primary,Loose strands under a peg,Offline,2,5.039,q,nest,,3,F05 p5 F06,False,0.018
+T06,Primary,Loose strands under a peg,Offline,3,7.448,open,F05,F05,,,False,0.238
+T06,Primary,Loose strands under a peg,Offline,4,10.061,try,F05 Check for a toppled support or peg starting in midair.,,,,False,0.0
+T06,Primary,Loose strands under a peg,Offline,5,12.339,open,p5,p5,,,False,0.019
+T06,Primary,Loose strands under a peg,Offline,6,14.226,q,overhang,,6,F23 p13 p25 p28 p21 p23,False,0.015
+T06,Primary,Loose strands under a peg,Offline,7,16.625,open,p13,p13,,,False,0.137
+T06,Primary,Loose strands under a peg,Offline,8,18.766,open,p25,p25,,,False,0.03
+T06,Primary,Loose strands under a peg,Offline,9,21.502,q,Cura,,4,p72 p73 p74 p75,False,0.015
+T06,Primary,Loose strands under a peg,Offline,10,25.026,end,"F05 p62, pp5,13,25. In Cura Preview use print orientation. Step above last good layer. Check what holds peg’s first lines, both bridge landings or fallen support. If unsupported, add local support and test just that underside. Didn’t reach Cura settings p74. L-test relevance unclear.",,,,False,0.0
+T07,Primary,Two sensors at 0x48,Binder,0,0,start,,,,,False,0.0
+T07,Primary,Two sensors at 0x48,Binder,1,2.584,page,85,85,,,False,0.0
+T07,Primary,Two sensors at 0x48,Binder,2,6.016,page,102,102,,,False,0.0
+T07,Primary,Two sensors at 0x48,Binder,3,8.7,try,"102 Power off to isolate each board, then test its response to warmth.",,,,False,0.0
+T07,Primary,Two sensors at 0x48,Binder,4,11.015,page,128,128,,,False,0.0
+T07,Primary,Two sensors at 0x48,Binder,5,13.98,page,104,104,,,False,0.0
+T07,Primary,Two sensors at 0x48,Binder,6,16.832,page,106,106,,,False,0.0
+T07,Primary,Two sensors at 0x48,Binder,7,20.003,end,Page 102 says power off before rewiring. Connect each alone at 0x48 and bring a warm finger near it to verify the reading changes. One address only proves something answered. I found no way to select each independently with both connected and no jumpers.,,,,False,0.0
+T08,Primary,Two sensors at 0x48,Offline,0,0,start,,,,,False,0.0
+T08,Primary,Two sensors at 0x48,Offline,1,2.911,q,I2C same address,,0,,False,0.012
+T08,Primary,Two sensors at 0x48,Offline,2,4.961,q,I2C,p102,1,p102,False,0.037
+T08,Primary,Two sensors at 0x48,Offline,3,7.439,try,"p102 Power off, connect one sensor, scan and warm it to verify.",,,,False,0.0
+T08,Primary,Two sensors at 0x48,Offline,4,9.775,q,address,p102,1,p102,False,0.042
+T08,Primary,Two sensors at 0x48,Offline,5,12.353,q,106,p106,1,p106,False,0.029
+T08,Primary,Two sensors at 0x48,Offline,6,14.543,q,101,p101,1,p101,False,0.12
+T08,Primary,Two sensors at 0x48,Offline,7,16.804,q,96,p96,1,p96,False,0.031
+T08,Primary,Two sensors at 0x48,Offline,8,19.032,q,sensor,,4,p102 p81 p36 p39,False,0.014
+T08,Primary,Two sensors at 0x48,Offline,9,20.954,q,bus,,3,p102 p36 p109,False,0.015
+T08,Primary,Two sensors at 0x48,Offline,10,24.136,end,Page 102. Power off between swaps. Test each alone at 0x48 and warm it to confirm a temperature rise. One scan result only proves something answered. The book lacks a way to select two fixed-address boards independently and verify their readings together.,,,,False,0.0
+T09,Primary,Display resets on white,Binder,0,0,start,,,,,False,0.0
+T09,Primary,Display resets on white,Binder,1,3.172,page,85,85,,,False,0.0
+T09,Primary,Display resets on white,Binder,2,6.252,page,106,106,,,False,0.0
+T09,Primary,Display resets on white,Binder,3,8.87,try,106 Compare controller rail voltage with lights off and switching to white.,,,,False,0.0
+T09,Primary,Display resets on white,Binder,4,11.621,page,96,96,,,False,0.0
+T09,Primary,Display resets on white,Binder,5,14.007,page,98,98,,,False,0.0
+T09,Primary,Display resets on white,Binder,6,18.344,end,"pp. 96, 98, 106. DC volts above 5 V, black COM to negative, red V/Ω to positive. Compare source, controller rail and last pixel, lights off then full white. Steady? Brief dips can escape detection. Try minimum capture or isolated low-voltage gear and check reset logs. Device limits unspecified.",,,,False,0.0
+T10,Primary,Display resets on white,Offline,0,0,start,,,,,False,0.0
+T10,Primary,Display resets on white,Offline,1,2.456,q,reboots white,,0,,False,0.013
+T10,Primary,Display resets on white,Offline,2,4.643,q,white,,6,F13 F24 p83 p98 p122 p78,False,0.012
+T10,Primary,Display resets on white,Offline,3,8.198,open,p98,p98,,,False,0.024
+T10,Primary,Display resets on white,Offline,4,12.895,try,p98 Measure voltage at source and last pixel under full white load.,,,,False,0.0
+T10,Primary,Display resets on white,Offline,5,14.446,open,p122,p122,,,False,0.02
+T10,Primary,Display resets on white,Offline,6,16.675,q,restart,,11,F15 p10 p27 p32 p38 p98 p101 F11 F13 p81,False,0.017
+T10,Primary,Display resets on white,Offline,7,20.661,q,meter,,7,p96 p42 p106 p125 p126 p95 p97,False,0.016
+T10,Primary,Display resets on white,Offline,8,22.813,open,p96,p96,,,False,0.019
+T10,Primary,Display resets on white,Offline,9,25.882,open,p106,p106,,,False,0.022
+T10,Primary,Display resets on white,Offline,10,29.144,end,"pp. 96, 98, 106. DC volts above 5 V, black COM to local negative, red V/Ω to positive. Compare source, controller rail and last pixel, lights off then full white. Steady meter may miss dips. Try minimum capture, isolated gear and reset log. Device thresholds unspecified.",,,,False,0.0
+T11,Primary,Interchangeable lids,Binder,0,0,start,,,,,False,0.0
+T11,Primary,Interchangeable lids,Binder,1,2.396,page,85,85,,,False,0.0
+T11,Primary,Interchangeable lids,Binder,2,4.588,page,89,89,,,False,0.0
+T11,Primary,Interchangeable lids,Binder,3,7.099,try,p89 Print working-orientation tongue and groove strips at bed center and edges.,,,,False,0.0
+T11,Primary,Interchangeable lids,Binder,4,11.539,end,"No (p. 89). Worst gap 12.15 − 12.05 = 0.10 mm, only 0.05 per side versus 0.08 required. Best 0.60 total, 0.30 per side. Print working-orientation strips at bed center and edges. Label before lifting, measure, cross-test every pair cold and in use.",,,,False,0.0
+T12,Primary,Interchangeable lids,Offline,0,0,start,,,,,False,0.0
+T12,Primary,Interchangeable lids,Offline,1,2.239,q,clearance,,21,p33 F06 F07 p75 p79 p5 p9 p12 p18 p25,False,0.018
+T12,Primary,Interchangeable lids,Offline,2,5.083,open,p33,p33,,,False,0.302
+T12,Primary,Interchangeable lids,Offline,3,7.567,try,"p33 Print a labeled clearance ladder matching rail shape, orientation, walls and seam.",,,,False,0.0
+T12,Primary,Interchangeable lids,Offline,4,10.053,q,51,p51,1,p51,False,0.185
+T12,Primary,Interchangeable lids,Offline,5,12.338,q,tolerance,,4,p33 p89 p112 p53,False,0.035
+T12,Primary,Interchangeable lids,Offline,6,14.294,open,p89,p89,,,False,0.026
+T12,Primary,Interchangeable lids,Offline,7,17.527,end,"pp. 89, 33, 51. No. Worst case 12.15 − 12.05 = 0.10 mm total, 0.05 per side versus 0.08 required. Best 0.30 per side. Print labeled working-orientation strips at bed center and edges. Measure and cross-test every pairing cold and in use before batching. Nothing missing.",,,,False,0.0
+T13,Primary,Laser-cut slot,Binder,0,0,start,,,,,False,0.0
+T13,Primary,Laser-cut slot,Binder,1,2.186,page,85,85,,,False,0.0
+T13,Primary,Laser-cut slot,Binder,2,4.463,page,110,110,,,False,0.0
+T13,Primary,Laser-cut slot,Binder,3,6.998,try,p110 Halve the opening minus plug width to get 0.18 mm kerf.,,,,False,0.0
+T13,Primary,Laser-cut slot,Binder,4,10.598,end,"p110 via p85. Kerf (20.18−19.82)/2 = 0.18 mm. Draw 2.92 mm uncompensated or 3.10 mm with software compensation. Cut a comb in 0.05 mm steps around that width, test with mating offcut, then verify a whole corner. Nothing missing.",,,,False,0.0
+T14,Primary,Laser-cut slot,Offline,0,0,start,,,,,False,0.0
+T14,Primary,Laser-cut slot,Offline,1,2.24,q,laser slot,p110,1,p110,False,0.051
+T14,Primary,Laser-cut slot,Offline,2,4.589,try,"p110 Check both axes on same face, halve opening minus plug for kerf.",,,,False,0.0
+T14,Primary,Laser-cut slot,Offline,3,7.673,end,"p110 Kerf (20.18−19.82)/2 = 0.18 mm. Draw 2.92 mm with compensation off, 3.10 mm with automatic offsets. Test a scrap comb in 0.05 mm steps with the mating offcut, then a whole corner. Use extraction and supervise. Nothing missing.",,,,False,0.0
+T15,Primary,PETG stuck to the sheet,Binder,0,0,start,,,,,False,0.001
+T15,Primary,PETG stuck to the sheet,Binder,1,2.226,page,85,85,,,False,0.0
+T15,Primary,PETG stuck to the sheet,Binder,2,4.454,page,128,128,,,False,0.0
+T15,Primary,PETG stuck to the sheet,Binder,3,6.639,page,8,8,,,False,0.0
+T15,Primary,PETG stuck to the sheet,Binder,4,9.17,try,p8 Let the first layer cool before attempting to peel it off.,,,,False,0.0
+T15,Primary,PETG stuck to the sheet,Binder,5,11.598,page,20,20,,,False,0.0
+T15,Primary,PETG stuck to the sheet,Binder,6,15.314,end,"P20. Check maker’s chart. Use PETG-compatible textured PEI, rechecking Z if thickness isn’t compensated. Smooth PEI risks damage. Use an approved separator as specified. Cool to maker’s release temperature (number missing), gently flex removed sheet if permitted. Push plastic tool under tab away from hand. Stop if coating lifts.",,,,False,0.0
+T16,Primary,PETG stuck to the sheet,Offline,0,0,start,,,,,False,0.001
+T16,Primary,PETG stuck to the sheet,Offline,1,2.343,q,PETG stuck,,0,,False,0.029
+T16,Primary,PETG stuck to the sheet,Offline,2,4.474,q,PETG,,5,p16 p17 p19 p20 p53,False,0.018
+T16,Primary,PETG stuck to the sheet,Offline,3,6.666,open,p20,p20,,,False,0.028
+T16,Primary,PETG stuck to the sheet,Offline,4,8.966,try,p20 Check maker’s PETG chart and fit the compatible textured PEI sheet.,,,,False,0.0
+T16,Primary,PETG stuck to the sheet,Offline,5,11.007,q,17,p17,1,p17,False,0.038
+T16,Primary,PETG stuck to the sheet,Offline,6,14.49,end,"pp. 20, 17. Prefer maker-approved textured PEI and matching PETG preset. Recheck Z if thickness isn’t compensated. Smooth PEI risks tearing, so follow separator directions. Wait for maker’s release temperature (unspecified), gently flex removed sheet if allowed, use plastic tool away from hand. Stop if coating lifts.",,,,False,0.0
+T17,Primary,Thin walls at speed,Binder,0,0,start,,,,,False,0.0
+T17,Primary,Thin walls at speed,Binder,1,2.336,page,85,85,,,False,0.0
+T17,Primary,Thin walls at speed,Binder,2,4.676,page,29,29,,,False,0.0
+T17,Primary,Thin walls at speed,Binder,3,7.016,try,p29 Compare a long wall with a slower one using the same spool.,,,,False,0.0
+T17,Primary,Thin walls at speed,Binder,4,9.02,page,24,24,,,False,0.0
+T17,Primary,Thin walls at speed,Binder,5,13.352,end,"pp. 24, 29. No. 0.60 × 0.24 × 110 ≈ 15.84 mm³/s exceeds 10. Ceiling ≈ 69.4 mm/s. Try 60 mm/s (8.64 mm³/s). Check flow preview and compare identical long walls at both speeds for thinning. Actual sustained flow is unknown.",,,,False,0.0
+T18,Primary,Thin walls at speed,Offline,0,0,start,,,,,False,0.0
+T18,Primary,Thin walls at speed,Offline,1,2.231,q,volumetric flow,,7,p29 p73 p6 p11 p40 p92 p53,False,0.016
+T18,Primary,Thin walls at speed,Offline,2,4.384,open,p29,p29,,,False,0.191
+T18,Primary,Thin walls at speed,Offline,3,6.477,try,"p29 Compare the long wall with one printed slower, holding temperature constant.",,,,False,0.0
+T18,Primary,Thin walls at speed,Offline,4,8.374,q,24,p24,1,p24,False,0.028
+T18,Primary,Thin walls at speed,Offline,5,10.25,q,11,p11,1,p11,False,0.027
+T18,Primary,Thin walls at speed,Offline,6,14.17,end,"No. 0.60 × 0.24 × 110 ≈ 15.84 mm³/s exceeds 10 (≈69 mm/s ceiling). Try 60 mm/s (8.64 mm³/s). Check preview and reprint the same wall at 5 mm³/s. If gaps close, suspect melt capacity or restriction. Pages 24, 29, 11. Nothing missing.",,,,False,0.0
+T19,Primary,A cuff that goes dark,Binder,0,0,start,,,,,False,0.0
+T19,Primary,A cuff that goes dark,Binder,1,2.47,page,85,85,,,False,0.0
+T19,Primary,A cuff that goes dark,Binder,2,4.722,page,115,115,,,False,0.0
+T19,Primary,A cuff that goes dark,Binder,3,7.733,try,"115 Unsnap pack and module, close switch, meter each path flat and folded.",,,,False,0.0
+T19,Primary,A cuff that goes dark,Binder,4,9.675,page,96,96,,,False,0.0
+T19,Primary,A cuff that goes dark,Binder,5,12.973,end,"Pages 115, 96. Unsnap battery and module. Close any switch. Measure resistance flat and folded. Each stitched path should conduct end to end. Going open on bending indicates a break. Conduction between paths only when folded means contact. Check snaps and thread tails. No fixed resistance cutoff given.",,,,False,0.0
+T20,Primary,A cuff that goes dark,Offline,0,0,start,,,,,False,0.0
+T20,Primary,A cuff that goes dark,Offline,1,2.199,q,led,,8,p95 p96 p97 p104 p106 p115 p125 p126,False,0.016
+T20,Primary,A cuff that goes dark,Offline,2,4.952,open,p115,p115,,,False,0.022
+T20,Primary,A cuff that goes dark,Offline,3,6.924,try,p115 Unplug pack and module. Check each path flat and folded.,,,,False,0.0
+T20,Primary,A cuff that goes dark,Offline,4,8.838,open,p96,p96,,,False,0.02
+T20,Primary,A cuff that goes dark,Offline,5,12.071,end,"pp. 115, 96. Unsnap pack and module, close any switch. Check meter tips together on Ω (COM, V/Ω). Compare flat and bent. One path going open end-to-end indicates a break. Conduction between paths only when bent indicates touching threads or snaps. No exact resistance cutoff given.",,,,False,0.0
+T21,Primary,Seasonal wood movement,Binder,0,0,start,,,,,False,0.0
+T21,Primary,Seasonal wood movement,Binder,1,2.238,page,85,85,,,False,0.0
+T21,Primary,Seasonal wood movement,Binder,2,5.196,page,112,112,,,False,0.0
+T21,Primary,Seasonal wood movement,Binder,3,8.615,try,"112 Mark the grain, fix the center and slot the frame across the grain.",,,,False,0.0
+T21,Primary,Seasonal wood movement,Binder,4,11.869,end,"pp. 85, 112. Fix the center. Slot outer frame holes across the grain. Each edge travels 3 mm total, so center each screw with 1.5 mm free each way plus fitting tolerance. Keep washers spanning slots without clamping tight. No essential information missing.",,,,False,0.0
+T22,Primary,Seasonal wood movement,Offline,0,0,start,,,,,False,0.0
+T22,Primary,Seasonal wood movement,Offline,1,2.474,q,wood movement,p112,1,p112,False,0.127
+T22,Primary,Seasonal wood movement,Offline,2,4.793,try,p112 Mark the grain and fix the top at the center of its width.,,,,False,0.0
+T22,Primary,Seasonal wood movement,Offline,3,7.913,end,"Page 112. Fix the center of the width. Slot the frame across the grain. Each outside screw needs 3 mm total travel, 1.5 mm each way from midseason, plus fitting tolerance. Use washers spanning the slots and hardware that permits sliding. Nothing missing.",,,,False,0.0
+T23,Primary,MMU3 code 04103,Binder,0,0,start,,,,,False,0.0
+T23,Primary,MMU3 code 04103,Binder,1,2.312,page,85,85,,,False,0.0
+T23,Primary,MMU3 code 04103,Binder,2,4.402,page,128,128,,,False,0.0
+T23,Primary,MMU3 code 04103,Binder,3,6.347,page,81,81,,,False,0.0
+T23,Primary,MMU3 code 04103,Binder,4,9.504,try,"p81 Record slot, load/unload, code and tip location before retracting. Check downstream.",,,,False,0.0
+T23,Primary,MMU3 code 04103,Binder,5,13.273,end,"p81 #04103 checks downstream PTFE and extruder sensor. Try one trusted spool in two compatible slots. One failure suggests path drag or misalignment, both suggest shared path. Reload via prompts. Restart after sensor changes, steady purge and successful two-color block with several swaps each way. Nothing essential missing.",,,,False,0.0
+T24,Primary,MMU3 code 04103,Offline,0,0,start,,,,,False,0.0
+T24,Primary,MMU3 code 04103,Offline,1,2.319,q,04103,p81,1,p81,False,0.034
+T24,Primary,MMU3 code 04103,Offline,2,4.439,try,"p81 Record slot, operation and code. Locate tip before retracting at extruder end.",,,,False,0.0
+T24,Primary,MMU3 code 04103,Offline,3,7.602,end,"p81 #04103: Check downstream PTFE and extruder. Test sensor if tip arrived. Try one trusted spool in two compatible slots. One failure suggests slot drag or misalignment, both suggest shared path. Recover via menu. Restart after sensors switch, purge steadies and a two-color block swaps repeatedly both ways.",,,,False,0.0
+R01,Repeat,Paper between walls,Binder,0,0,start,,,,,False,0.0
+R01,Repeat,Paper between walls,Binder,1,2.283,page,58,58,,,False,0.0
+R01,Repeat,Paper between walls,Binder,2,4.675,page,59,59,,,False,0.001
+R01,Repeat,Paper between walls,Binder,3,6.836,page,57,57,,,False,0.0
+R01,Repeat,Paper between walls,Binder,4,9.205,page,72,72,,,False,0.0
+R01,Repeat,Paper between walls,Binder,5,11.643,try,p72 Count four paths in preview and check inner and outer line widths.,,,,False,0.0
+R01,Repeat,Paper between walls,Binder,6,13.639,page,85,85,,,False,0.0
+R01,Repeat,Paper between walls,Binder,7,15.835,page,11,11,,,False,0.0
+R01,Repeat,Paper between walls,Binder,8,18.252,page,67,67,,,False,0.0
+R01,Repeat,Paper between walls,Binder,9,20.911,page,70,70,,,False,0.001
+R01,Repeat,Paper between walls,Binder,10,25.169,end,"No exact match. F16 p67 shows mesh, F21 p70 a horizontal split. Preview four touching paths and check widths (p72), then nozzle, filament diameter and flow ratio (p11). Reprint and repeat paper test after cooling. Success means the paper cannot enter. No specific fix given.",,,,False,0.0
+R02,Repeat,Paper between walls,Offline,0,0,start,,,,,False,0.0
+R02,Repeat,Paper between walls,Offline,1,2.424,q,gaps between walls,,3,p16 p26 p51,False,0.025
+R02,Repeat,Paper between walls,Offline,2,4.377,q,paper,,8,p42 p49 p87 p95 p105 p117 p120 p54,False,0.02
+R02,Repeat,Paper between walls,Offline,3,6.311,photos,,,24,F01 F02 F03 F04 F05 F06 F07 F08 F09 F10,False,0.015
+R02,Repeat,Paper between walls,Offline,4,8.281,open,F16,F16,,,False,0.021
+R02,Repeat,Paper between walls,Offline,5,10.566,q,wall thickness,,9,p72 p74 p15 p21 p40 p45 p91 p93 p42,False,0.016
+R02,Repeat,Paper between walls,Offline,6,12.739,open,p21,p21,,,False,0.03
+R02,Repeat,Paper between walls,Offline,7,15.395,try,"p21 Zoom into sliced wall and check widths, continuity and gaps between lines.",,,,False,0.0
+R02,Repeat,Paper between walls,Offline,8,19.45,q,44,p44,1,p44,False,0.046
+R02,Repeat,Paper between walls,Offline,9,22.836,open,p15,,,,True,0.0
+R02,Repeat,Paper between walls,Offline,10,26.099,end,"No exact photo. F16 (p67) shows mesh, F21 a horizontal slit. Check whether all four adjacent wall lines meet in preview (p21). Test a wider line if gaps appear. Reprint and repeat the paper test. The book lacks a specific diagnosis or pass criterion.",,,,False,0.0
+R03,Repeat,Two sensors at 0x48,Binder,0,0,start,,,,,False,0.0
+R03,Repeat,Two sensors at 0x48,Binder,1,2.284,page,85,85,,,False,0.0
+R03,Repeat,Two sensors at 0x48,Binder,2,4.585,page,102,102,,,False,0.0
+R03,Repeat,Two sensors at 0x48,Binder,3,7.437,try,"102 Power off, connect each alone, warm one sensor and watch readings.",,,,False,0.0
+R03,Repeat,Two sensors at 0x48,Binder,4,9.658,page,128,128,,,False,0.0
+R03,Repeat,Two sensors at 0x48,Binder,5,13.06,page,106,106,,,False,0.0
+R03,Repeat,Two sensors at 0x48,Binder,6,17.268,end,"Page 102 says to power off between swaps, connect one board at a time, read 0x48 and warm each sensor to confirm its response. One scan entry only proves something answered. I found no way to select two fixed-address boards independently while both are connected.",,,,False,0.0
+R04,Repeat,Two sensors at 0x48,Offline,0,0,start,,,,,False,0.0
+R04,Repeat,Two sensors at 0x48,Offline,1,3.544,q,i2c same address,,0,,False,0.02
+R04,Repeat,Two sensors at 0x48,Offline,2,7.379,q,i2c,p102,1,p102,False,0.043
+R04,Repeat,Two sensors at 0x48,Offline,3,10.712,try,p102 Warm each board separately and verify its reading at 0x48.,,,,False,0.0
+R04,Repeat,Two sensors at 0x48,Offline,4,12.881,q,address,p102,1,p102,False,0.055
+R04,Repeat,Two sensors at 0x48,Offline,5,14.972,q,bus,,3,p102 p36 p109,False,0.025
+R04,Repeat,Two sensors at 0x48,Offline,6,16.974,q,sensor,,4,p102 p81 p36 p39,False,0.031
+R04,Repeat,Two sensors at 0x48,Offline,7,18.867,q,106,p106,1,p106,False,0.049
+R04,Repeat,Two sensors at 0x48,Offline,8,20.671,q,101,p101,1,p101,False,0.032
+R04,Repeat,Two sensors at 0x48,Offline,9,23.508,q,96,p96,1,p96,False,0.031
+R04,Repeat,Two sensors at 0x48,Offline,10,26.436,end,"Page 102 says to power off before rewiring, test each board alone at 0x48 and warm it with a finger to confirm the reading rises. One scan only proves something answered. No instructions for independently reading both fixed-address boards or identifying each while connected.",,,,False,0.0
+R05,Repeat,Display resets on white,Binder,0,0,start,,,,,False,0.0
+R05,Repeat,Display resets on white,Binder,1,2.766,page,85,85,,,False,0.0
+R05,Repeat,Display resets on white,Binder,2,6.011,page,106,106,,,False,0.0
+R05,Repeat,Display resets on white,Binder,3,9.331,try,106 Compare controller rail voltage with lights off and full white.,,,,False,0.0
+R05,Repeat,Display resets on white,Binder,4,12.126,page,96,96,,,False,0.0
+R05,Repeat,Display resets on white,Binder,5,14.625,page,98,98,,,False,0.0
+R05,Repeat,Display resets on white,Binder,6,18.048,end,"pp. 96, 98, 106. DC volts above 5 V, black COM to negative, red V/Ω to positive. Compare source, controller rail and last pixel with lights off and switching to full white. Steady? Try minimum capture, isolated low-voltage gear and reset log. Device voltage limits unspecified.",,,,False,0.0
+R06,Repeat,Display resets on white,Offline,0,0,start,,,,,False,0.0
+R06,Repeat,Display resets on white,Offline,1,2.057,q,reboots white,,0,,False,0.013
+R06,Repeat,Display resets on white,Offline,2,4.027,q,reboot,,0,,False,0.011
+R06,Repeat,Display resets on white,Offline,3,6.321,q,voltage,,8,p96 p98 p101 p103 p106 p115 p124 p102,False,0.014
+R06,Repeat,Display resets on white,Offline,4,9.525,open,p98,p98,,,False,0.037
+R06,Repeat,Display resets on white,Offline,5,12.127,try,p98 Measure source and last pixel voltage at full white brightness.,,,,False,0.0
+R06,Repeat,Display resets on white,Offline,6,14.092,open,p96,p96,,,False,0.027
+R06,Repeat,Display resets on white,Offline,7,15.994,open,p106,p106,,,False,0.032
+R06,Repeat,Display resets on white,Offline,8,20.149,end,"pp. 96, 98, 106. DC volts above 5 V, black COM to local negative, red V/Ω to positive. Compare source, controller rail and last pixel lights off versus full white. Steady readings can miss dips. Try MIN capture or isolated low-voltage gear and check reset log. Device limits unspecified.",,,,False,0.0
