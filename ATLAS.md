@@ -6,7 +6,11 @@ A print keeps a diary, one layer at a time. Read from the bottom. When you spot 
 
 Each photo has its own credit and CC BY-SA version. The same license covers its layout crops and scaling. Marks within the photos are from the sources. A photo gives you a hunch. The checks below are our suggestions for testing it.
 
+[Download the standalone atlas](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Photo-Atlas.pdf) for all 25 photographs, the slicer dictionary, engineering and machine guides, plus the six most relevant pages from the binder. The six pages keep their original numbers.
+
 ## Photo index
+
+[F25 · Walls peel apart](#f25) · [F16 · Holes through the face](#f16) · [F21 · Split along a layer](#f21)
 
 [F01 · Loose starts](#f01) | [F02 · Ripples in a solid patch](#f02)
 ---|---
@@ -38,7 +42,7 @@ Each photo has its own credit and CC BY-SA version. The same license covers its 
 
 [F15 · Holes down one edge](#f15) | [F16 · Porous walls](#f16)
 ---|---
-[![Tiny holes hug one blue edge. Follow a line past them and it fills out again.](photos/39.jpg)](#f15) | [![The black wall looks like mesh even halfway along a straight run.](photos/38.jpg)](#f16)
+[![Tiny holes hug one blue edge. Follow a line past them and it fills out again.](photos/39.jpg)](#f15) | [![Holes go through the face. Paper slips between solid walls? See F25 on 11.](photos/38.jpg)](#f16)
 
 [F17 · Filament chewed flat](#f17) | [F18 · Pits in a purge line](#f18)
 ---|---
@@ -55,6 +59,10 @@ Each photo has its own credit and CC BY-SA version. The same license covers its 
 [F23 · Broken sloping shoulder](#f23) | [F24 · Loose bridge strands](#f24)
 ---|---
 [![Follow the gray upright down to the shoulder. Its rough edge has started to peel.](photos/61.jpg)](#f23) | [![Strands dangle across the white opening. Look just above the first span as the ceiling widens.](photos/185.jpg)](#f24)
+
+[<img alt="Paper between the walls of a blue print" src="photos/10276.jpg" width="200">](#f25)
+
+[F25 · Walls peel apart](#f25)
 
 ## A loose start or a crowded surface?
 
@@ -154,13 +162,15 @@ Cancel a loose print. Look under the spaghetti. What survived?
 
 **Check first**  Turn a loose print over. Lines peel apart? Check first contact on 8. One corner curled? See 9.
 
-**Try this**  Base still stuck? See 5 for fallen towers and lines that start in midair. Turn the part or support the first island.
+**Try this**  Base still stuck? See 5. A bridge needs two landings. Peg starts in air? Support its tip (25). In Cura, see Support Top Distance on 74.
 
-**Look for**  A short test clears the spot where the nest began.
+**Look for**  Print just the underside in its original orientation. The first line stays put.
 
 Photo by [Daan Broux](https://3dprinting.stackexchange.com/questions/19595/print-turns-into-spaghetti-on-ender-3-pro) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 [Binder p. 5](README.md#page-5) · [Photo index](#photo-index)
+
+[Bridge or peg on 5](README.md#page-5) · [Local support on 25](README.md#page-25) · [Cura settings on 74](#p74)
 
 ### F06
 
@@ -376,9 +386,9 @@ Photo by [teovall](https://3dprinting.stackexchange.com/questions/23122/what-is-
 
 **Porous walls** · p. 67 · [Compare F15 · Holes down one edge](#f15)
 
-![The black wall looks like mesh even halfway along a straight run.](photos/38.jpg)
+![Holes go through the face. Paper slips between solid walls? See F25 on 11.](photos/38.jpg)
 
-The black wall looks like mesh even halfway along a straight run.
+Holes go through the face. Paper slips between solid walls? See F25 on 11.
 
 **Likely causes**  The hotend can’t keep up. Look for spool drag, a partial clog or too much plastic to melt at once.
 
@@ -391,6 +401,8 @@ The black wall looks like mesh even halfway along a straight run.
 Photo by [Tinkerman255](https://3dprinting.stackexchange.com/questions/8439/ender-3-severe-under-extrusion) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 [Binder p. 11](README.md#page-11) · [Photo index](#photo-index)
+
+[Paper fits between intact walls? Compare F25](#f25)
 
 ## A damaged strand or a pitted purge?
 
@@ -498,6 +510,8 @@ Photo by [TreeBarkEater](https://3dprinting.stackexchange.com/questions/19057/pr
 
 [Binder p. 15](README.md#page-15) · [Photo index](#photo-index)
 
+[Paper fits between intact walls? Compare F25](#f25)
+
 ### F22
 
 **A band of broken roads** · p. 70 · [Compare F21 · A dark horizontal slit](#f21)
@@ -560,6 +574,28 @@ Photo by [Victor Oliva](https://3dprinting.stackexchange.com/questions/11982/slo
 
 [Binder p. 13](README.md#page-13) · [Photo index](#photo-index)
 
+## A gap at the rim
+
+### F25
+
+**Walls peel apart** · p. 11 · [Compare F16 · Porous walls](#f16) · [Compare F21 · Split along a layer](#f21)
+
+<img src="photos/10276.jpg" width="345" alt="The blue print has a solid floor. A slip of paper goes straight down between the wall lines at the rim.">
+
+The blue print has a solid floor. A slip of paper goes straight down between the wall lines at the rim.
+
+**Likely causes**  The slicer may have left a gap. If the paths touch in preview, the printer may be feeding too little plastic.
+
+**Check first**  Look straight down at the rim. At that height in preview, count the paths. Do the edges of neighboring lines meet?
+
+**Try this**  Gap on screen? Compare the wall thickness with the line widths on 72. Try variable width or change the rib to fit the paths. Slice again. Paths already touching? Check the profile and feed on 11.
+
+**Look for**  Print a short open box with the same wall settings and orientation. Let it cool. The same paper should stop at the rim without any force.
+
+Photo by [theMouse](https://3dprinting.stackexchange.com/questions/10276/how-to-fix-wall-separation-in-3d-prints-gaps-in-between-wall-perimeters) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+[Check the feed on 11](README.md#page-11) · [Check wall paths on 72](#p72) · [Photo index](#photo-index)
+
 ## Slicer dictionary
 
 [72 · Walls and surfaces](#p72) · [73 · Material and speed](#p73) · [74 · Travel and supports](#p74) · [75 · Fit and contact](#p75)
@@ -569,6 +605,8 @@ Photo by [Victor Oliva](https://3dprinting.stackexchange.com/questions/11982/slo
 **Walls and surfaces**
 
 Count the paths in preview, then check their size. Five layers can make a thick lid or a very thin one.
+
+[Compare walls that peel apart](#f25)
 
 #### First layer
 
@@ -586,7 +624,7 @@ Often in mm. Make the test patch just one layer tall.
 - **OrcaSlicer** · Wall loops
 - **Bambu Studio** · Wall loops
 
-Count around each edge. On a slim rib, the walls may meet in the middle.
+Count the paths at the open rim. Do their edges touch? If paper slips between walls, see F25 on 11.
 
 #### Default width
 
@@ -702,6 +740,8 @@ A 0.45 × 0.20 mm rectangle at 100 mm/s gives roughly 9 mm³/s. With a tested ca
 
 Search for these English labels. Can’t find one? Try advanced mode or check that retraction or supports are on.
 
+[Try the underside test on 25](README.md#page-25)
+
 #### Retract
 
 - **PrusaSlicer** · Retraction length
@@ -736,7 +776,7 @@ These steer travel differently. Cura combing tries to keep moves inside the prin
 - **OrcaSlicer** · Top Z distance
 - **Bambu Studio** · Top Z distance
 
-Gap under a shelf. Check rounding to layers. Zero can weld matching plastics together.
+Gap under a shelf. Check rounding to layers. Zero can weld matching plastics together. Try the test on 25.
 
 #### Support floor
 
@@ -756,7 +796,7 @@ Gap where a support starts on the part. A scar at the top needs a different fix.
 
 Check layers versus mm. In Cura, check roof overrides and count the layers in preview.
 
-A shelf can sag in one spot and weld in another. Check for wobbly or uneven support. Print just that shelf at two gaps you can see in preview.
+Same plastic? Start at the profile’s nonzero gap. For sag, try one layer closer if a gap remains. For sticking, go one layer wider. Check both gaps in preview and try removal.
 
 [PrusaSlicer 2.9.4](https://github.com/prusa3d/PrusaSlicer/blob/version_2.9.4/src/libslic3r/PrintConfig.cpp) · [UltiMaker Cura](https://github.com/Ultimaker/Cura/blob/main/resources/definitions/fdmprinter.def.json) · [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer/blob/main/src/libslic3r/PrintConfig.cpp) · [Bambu Studio](https://github.com/bambulab/BambuStudio/blob/master/src/libslic3r/PrintConfig.cpp)
 
@@ -1050,6 +1090,8 @@ These numbers illustrate Prusa’s math. Check the direction labels in your slic
 
 
 ### Photograph notes
+
+[F25](#f25) shows [theMouse’s PLA sample](https://3dprinting.stackexchange.com/questions/10276). The maker reported that paper slipped between four walls, with the floor still solid. We cropped the index view and kept the full photograph on page 11. The proposed short print checks this particular symptom. It cannot certify the strength of a part.
 
 F03 and F04 show two different prints. [The paired drawing on page 9](README.md#page-9) enlarges both defects against one straightedge. The measurements in F04 come from the maker’s post. The paper and offline layouts crop each picture to put the edge in view.
 

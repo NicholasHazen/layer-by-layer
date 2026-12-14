@@ -1,5 +1,5 @@
 # Layer by Layer
-**3D printing, electronics & the fine art of fixing things · Edition 6**
+**3D printing, electronics & the fine art of fixing things · Edition 7**
 
 [Open the book](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Find a task](WORKSHOP.md#p85) · [Match a failed print](ATLAS.md#photo-index) · [Browse A–Z](WORKSHOP.md#p128)
 
@@ -9,14 +9,14 @@ Pull up a stool. If you’ve got a print in two pieces, keep both halves. If you
 
 The [desk index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Desk-index.pdf) is the place to start when you know what you want to do. If you’re here for a good rummage, try the [workshop studies](WORKSHOP.md#p117). You can make a moving mechanism with a strip of card and a couple of paper fasteners.
 
-**Already have Edition 5 in a binder?** [Print the 33 replacement sheets](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Edition-6-Update.pdf) double-sided, flipping on the long edge. Swap by the printed page numbers. Leave the sheets you wrote on behind their fresh copies. [See what changed](BOOKS.md#edition-6).
+**Updating an Edition 6 binder?** [Print these 21 replacement sheets](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Edition-7-Update.pdf) double-sided, flipping on the long edge. Swap by the page numbers in the corners. Your logs stay put. [See what changed](BOOKS.md#edition-7).
 
 ### Set up your copy
 
 - **On iPhone**  Open the [128-page PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) in Safari and choose Share → Save to Files. Tap the cover illustration to open the task index.
 - **At the bench**  Print US Letter, double-sided, flipping on the long edge. Punch the wide margin. Slip the sheet with pages 85–86 behind the cover sheet. Leave the A–Z at the back.
 - **For the binder**  Print the [three bookmarks and twelve tabs](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Bench-cards.pdf) on a single sheet of card stock. Pick the tabs you’ll reach for with glue on your fingers.
-- **Offline**  Unzip the [searchable reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip) and open index.html in a browser that runs local scripts. Try “filament not sticking,” “I2C” or a photo code such as F07. Type 55 to keep a calibration record. Save or copy your notes before you close the reader.
+- **Offline**  Unzip the [searchable reader](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Offline-reader.zip) and open index.html in a browser that runs local scripts. Try “PETG stuck,” “I2C same address” or a photo code such as F25. Type 55 to keep a calibration record. Save or copy your notes before you close the reader.
 
 [Book notes](BOOKS.md) · [Workshop chapters 85–128](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop.pdf) · [Fillable bench sheets](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-Logs.pdf)
 
@@ -33,9 +33,11 @@ The [desk index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/
 | [Try a master study](WORKSHOP.md#p117) | 117–124 |
 | [Build a desk beacon](WORKSHOP.md#p125) | 125–126 |
 
-[Project kit](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-kit.zip) · [Editable CAD, models and Arduino sketch](kit) · [Printable tests](tests) · [Photo supplement 57–84](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Photo-Atlas.pdf)
+[Project kit](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-kit.zip) · [Editable CAD, models and Arduino sketch](kit) · [Printable tests](tests) · [Photo atlas with six bench pages](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Photo-Atlas.pdf)
 
 ### Print troubleshooting
+
+Can you slip paper between the walls? Try [F25](ATLAS.md#f25). If you can see daylight through the face instead, try [F16](ATLAS.md#f16). If the trouble is a bird’s nest under a peg, [find the first unsupported line](#page-5).
 
 [![Shifted layers](photos/110.jpg)](ATLAS.md#f07) | [![Stringing](photos/23.jpg)](ATLAS.md#f13) | [![Porous walls](photos/38.jpg)](ATLAS.md#f16)
 ---|---|---
@@ -43,7 +45,7 @@ The [desk index](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/
 
 Photos by Lithanium, Fredo Corleone and Tinkerman255 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Credits and original posts](ATLAS.md)
 
-[Choose filament](#page-16) · [Compare infill](#page-22) · [Calibrate](#page-27) · [Check a fit](#page-51) · [Edition 6 notes](BOOKS.md#edition-6)
+[Choose filament](#page-16) · [Compare infill](#page-22) · [Calibrate](#page-27) · [Check a fit](#page-51) · [Edition 7 notes](BOOKS.md#edition-7)
 
 ## Contents
 
@@ -160,13 +162,15 @@ Look under the first crossing for loops. See page 13.
 
 ## 05 · What failed first?
 
-The spaghetti gets all the attention. Find the last good layer under it and look one layer higher in the slicer preview.
+The spaghetti gets all the attention. Put the part back in its print orientation in preview. Find the last good layer and go up one. What holds the first stray line up?
+
+![A bridge lands on two printed walls. A sideways peg has no support under its tip. The orange line prints first.](images/bridge-peg.png)
 
 **The base moved**  
 Look under the tangle. If the whole print came loose, turn it over. Can you pick apart the lines? See page 8 for first contact. One curled edge? See page 9 for shrinkage.
 
 **The base stayed put**  
-Find the stray line in preview. What should hold it up? If it starts in midair, turn the part or paint support there. If you see support in preview, look for a fallen tower on the bed.
+A bridge lands at both ends (13). If a peg starts in air, turn the part or paint support under the tip (25). Support in preview? Look for a fallen tower on the bed.
 
 **Plastic coats the tip**  
 Cancel before the blob reaches the wires. Once cool, look under the nozzle for the missing first layer. Plastic oozing above the heater block suggests a leak. Never tug on buried wires.
@@ -180,7 +184,9 @@ Do different prints quit feeding after about the same time? Check the heatsink f
 **One object failed**  
 If your printer can skip an object, use that option only when debris is clear of the nozzle’s path. Cancel if a loose part could catch the nozzle or knock its neighbors over.
 
-> Before clearing the plate, take two photos, one at bed height and one from above. Mark the front so you can line them up with the preview later.
+> An L-shaped test can pass if its first line lands where the peg hangs free. Print just the real underside, the same way up. In Cura, try Support Top Distance on 74.
+
+[Try local support](#page-25) · [Cura support settings](ATLAS.md#p74) · [Compare F05](ATLAS.md#f05)
 
 [08 Read the first layer](#page-8) · [11 Thin walls and missing lines](#page-11) · [38 Can I save a long print?](#page-38)
 
@@ -336,17 +342,26 @@ Check for random seams, damp filament or a pause on each tiny curve. If the bump
 
 ## 11 · Thin walls and missing lines
 
-Holes down one edge? Move the seam on a copy. Do the holes follow it? See F15 on 67. Gaps halfway along a straight wall? Compare F16 on 67.
+Holes down one edge? Move the seam on a copy. If the holes follow it, see F15 on 67. Holes through the face? Compare F16. Two solid walls that peel apart? Look down at the rim.
 
-<img src="images/2007_0.jpg" width="98%" alt="Compare the broken texture at left with the continuous wall at right">
+<img src="photos/10276.jpg" width="290" alt="Paper between the perimeters of a solid-looking blue wall.">
 
-_Compare the broken texture at left with the continuous wall at right · Prusa Research_
+Photo by [theMouse](https://3dprinting.stackexchange.com/questions/10276) · 3D Printing Stack Exchange · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-**Everywhere**  
-Check nozzle size, filament diameter and flow ratio in the slicer. Trace the feed path for snags, tight bends or chewed spots. Retry with known dry stock and a standard profile.
+**F25 · Walls peel apart**<br>
+The floor is solid, yet paper slips between the walls. In preview, count the paths at that height. Do their edges touch?
+
+**A gap on screen**<br>
+Check the wall thickness and line widths on 72. Try variable width or change the rib to fit the paths. Slice again. If the lines already touch in preview, check the feed below.
+
+**The paper test**<br>
+Print a short open box with the same walls and orientation. After it cools, the same paper should stop at the rim. Don’t force it.
+
+**Gaps everywhere**<br>
+Check nozzle size, filament diameter and flow ratio. Look for spool drag, sharp bends and chewed filament. Retry with dry stock and a standard profile.
 
 **Only fast areas**  
-Print the same shape at half the volumetric limit. If that fills the holes, check melt capacity, nozzle restriction and heat before changing flow across the whole print.
+Print the same shape at half the flow limit. If that fills the holes, check melt capacity, nozzle restriction and heat before changing flow for the whole print.
 
 **After a delay**  
 When a warm printer quits feeding and a cool one starts again, suspect heat creep. Check enclosure limits, airflow and the heatsink fan. It’s easy to mistake the part fan for this one.
@@ -357,6 +372,8 @@ Can you see the rib in preview? If it’s too thin for a path, try variable line
 > Pause a clicking feeder. Once it chews a deep notch, the teeth have very little left to grip.
 
 [F15 · Holes down one edge](ATLAS.md#f15) · [F16 · Porous walls](ATLAS.md#f16)
+
+[F25 · Walls peel apart](ATLAS.md#f25) · [Check wall paths and widths](ATLAS.md#p72)
 
 [19 Dry, store and recover a spool](#page-19) · [29 Find the flow ceiling](#page-29) · [35 Change filament or clear a jam](#page-35)
 
@@ -604,7 +621,7 @@ Repeat the same small feature. Listen for hiss and compare the finish and lines.
 
 ## 20 · Plate compatibility and release
 
-A good plate has to let go, too. Check the sheet maker’s compatibility chart for your exact filament and finish before printing.
+PETG stuck fast? Let the sheet cool to its release temperature. For the next print, check the maker’s chart for your exact plastic and finish. A good plate has to let go, too.
 
 **Smooth PEI**  
 Often a fine choice for PLA. PETG and TPU can take the smooth coating with them. Use an approved separator where specified or choose another compatible plate.
@@ -760,7 +777,7 @@ Follow a stripe of gloss around the print. Does preview show a change in outer s
 
 ## 25 · Supports that come away
 
-Picture the tweezers going in and the last scrap coming out. If you can’t see a way, change the setup.
+A nest under a peg (F05 on 62)? Check its first line on 5. If it starts in air, support just that spot. Picture the tweezers going in and the last scrap coming out.
 
 **01  Orient**  
 Stand a bore upright, split the part on a hidden face or swap a flat underside for a chamfer. Check where your slicer starts counting overhang angles. Some start at horizontal, others at vertical.
@@ -780,7 +797,9 @@ Try two or three dense layers just under the shelf. Open the top gap for welds, 
 **06  Remove**  
 Let the part cool fully. Wear eye protection. Brace thin walls and work inward, breaking off small pieces. Note where support snapped cleanly and where it fought back.
 
-> Leave a top gap when supporting a print with the same material. Slice just the tricky underside in its final orientation. Test removal too.
+> In Cura, look for Support Top Distance on 74. With matching plastics leave a gap. Print just the underside in its final orientation and check that the support comes away.
+
+[Bridge or peg](#page-5) · [Compare F05](ATLAS.md#f05) · [Support Top Distance](ATLAS.md#p74)
 
 [13 Bridges and curled edges](#page-13) · [21 Walls, skins and detail](#page-21) · [45 Why a roof falls in](#page-45)
 
@@ -990,7 +1009,7 @@ Try a part with plenty of short hops. At that distance, compare two supported re
 
 ## 33 · Fit, clearance and holes
 
-Does the lid need a nudge or should it slide under its own weight? Decide what a good fit feels like before measuring the cooled sample.
+Does the lid need a nudge or should it slide under its own weight? Making a batch? Pair the widest tongue with the narrowest groove. For interchangeable lids, see 89.
 
 <img src="images/bore.jpg" width="98%" alt="Pin clearance">
 
@@ -1015,6 +1034,8 @@ For a 10.00 mm hole that prints at 9.80 mm, try +0.10 mm radial X-Y hole compens
 Compare short and long samples after mechanical checks. If twice the length gives twice the error, consider material scaling. A fixed error needs another fix. Recheck after moisture conditioning.
 
 > Parts that slide beautifully can fuse when printed together. Test the joint in place, including its vertical gap and first layer.
+
+[89 · Will these parts always slide?](WORKSHOP.md#p89)
 
 [09 Corners lift or the base flares](#page-9) · [50 A pin through a bore](#page-50) · [51 A fit ladder you can keep](#page-51)
 
@@ -1488,6 +1509,8 @@ Work from tight to loose. Never force the pin. Mark where it first slides freely
 
 The 3D illustrations show idealized geometry with some exaggerated features. Photographs and slicer examples are credited to Prusa Research and the OrcaSlicer wiki.
 
+- [theMouse](https://3dprinting.stackexchange.com/questions/10276)
+- [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - [08   First layer calibration · Fig. 8](https://help.prusa3d.com/article/first-layer-calibration-i3_112364)
 - [10   Stringing and oozing · Fig. 10](https://help.prusa3d.com/article/stringing-and-oozing_1805)
 - [09   Warping](https://help.prusa3d.com/article/warping_2011)

@@ -1,26 +1,39 @@
-"""Offline Edition 6 preflight. Run with python quality/check_edition.py [path/to/layer-by-layer].
+"""Offline Edition 7 preflight. Run with python quality/check_edition.py [path/to/layer-by-layer] [--browser].
 
 The default root is the book repository. Only reads the deliverables.
 All form edits and both save/reopen cycles are performed on in-memory copies.
 Requires PyMuPDF and pypdf. Nonzero exit status signals a failed check.
+Add --browser for an offline replay of search.csv with Playwright and Chromium.
 """
+from argparse import ArgumentParser
 from collections import Counter
+import csv
 from contextlib import ExitStack
 from html import unescape
 from io import BytesIO
 from pathlib import Path
 import re
+from shutil import which
 import sys
 from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 
 import fitz
 from pypdf import PdfReader, PdfWriter
+from pypdf.generic import NullObject
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path(sys.argv[1]).resolve() if __name__ == "__main__" and len(sys.argv) > 1 else HERE.parent
+ROOT = HERE.parent
+if __name__ == "__main__":
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("root", nargs="?", type=Path, default=ROOT)
+    parser.add_argument("--browser", action="store_true", help="also check the HTML reader with Playwright")
+    args = parser.parse_args()
+    ROOT = args.root.resolve()
 DOCS = ROOT / "docs"
-PAGES = {"Layer-by-Layer": 128, "Workshop": 44, "Desk-index": 2, "Photo-Atlas": 28,
+ATLAS = [*range(57, 85), 11, 20, 5, 8, 25, 32]
+SHEETS = (1, 3, 5, 11, 19, 25, 33, 43, 57, 59, 61, 67, 71, 73, 83, 85, 97, 101, 105, 115, 127)
+PAGES = {"Layer-by-Layer": 128, "Workshop": 44, "Desk-index": 2, "Photo-Atlas": len(ATLAS),
          "Workshop-Logs": 3, "Bench-cards": 1}
 LABELS = {94: ("A • 64 min", "B • 49 min", "C • 43 min"), 98: ("12 pixels × 60 mA",),
           122: ("0 ms", "5 ms", "12 ms")}
@@ -74,14 +87,14 @@ def structural(name, doc):
             check(any("240 mm/s" in title and n == (92 if len(doc) == 128 else 8)
                       for _, title, n in toc), f"{name}: S3 incorrect 240 mm/s bookmark")
     if name == "Layer-by-Layer":
-        check("Edition 6" in doc.metadata["title"] and re.search(r"EDITION\s+0?6\b", doc[0].get_text()),
-              "Edition 6 missing from cover or metadata")
+        check("Edition 7" in doc.metadata["title"] and re.search(r"EDITION\s+0?7\b", doc[0].get_text()),
+              "Edition 7 missing from cover or metadata")
     for pg in doc:
         label = f"{name} local p{pg.number+1}"
         check((pg.rect.width, pg.rect.height) == (612, 792), f"{label}: unexpected page size")
         text = flat(pg.get_text())
         check(text and "\ufffd" not in text, f"{label}: empty or damaged text")
-        check(not re.search(r"LAYER BY LAYER\s*/\s*05\b|EDITION\s+05\b", text), f"{label}: old edition mark")
+        check(not re.search(r"LAYER BY LAYER\s*/\s*0[56]\b|EDITION\s+0[56]\b", text), f"{label}: old edition mark")
         for lnk in pg.get_links():
             target = link_target(lnk)
             if target is not None:
@@ -99,22 +112,25 @@ def structural(name, doc):
 
 def supplement_parity(docs):
     binder = docs["Layer-by-Layer"]
-    for name, offset in (("Photo-Atlas", 56), ("Workshop", 84), ("Desk-index", 84)):
-        for i, pg in enumerate(docs[name]):
-            check(flat(pg.get_text()) == flat(binder[i+offset].get_text()),
-                  f"{name} local p{i+1} differs from binder p{i+offset+1}")
+    for name, folios in (("Photo-Atlas", ATLAS), ("Workshop", range(85, 129)), ("Desk-index", (85, 86))):
+        for pg, folio in zip(docs[name], folios):
+            check(flat(pg.get_text()) == flat(binder[folio-1].get_text()),
+                  f"{name} local p{pg.number+1} differs from binder p{folio}")
     for n in (54, 55, 56):
         a = [(w.field_name, tuple(w.rect)) for w in binder[n-1].widgets()]
         b = [(w.field_name, tuple(w.rect)) for w in docs["Workshop-Logs"][n-54].widgets()]
         check(a == b, f"p{n}: binder/log field positions or names differ")
 
 
-def gallery(doc, offset):
+def gallery(doc, folios):
+    def local(n):
+        return folios.index(n) + 1
+
     seen = []
     for number in (58, 59):
-        pg = doc[number-offset-1]
+        pg = doc[local(number)-1]
         links = pg.get_links()
-        check(any(link_target(k) == 117-number-offset and k["from"].y0 < 120 for k in links),
+        check(any(link_target(k) == local(117-number) and k["from"].y0 < 120 for k in links),
               f"p{number}: missing top cross-link")
         for link in links:
             match = re.search(r"\bF(\d\d)\b", pg.get_textbox(link["from"]))
@@ -122,18 +138,25 @@ def gallery(doc, offset):
                 continue
             code, idx = match[0], int(match[1])
             seen.append(code)
-            dest = 60 + (idx-1)//2
+            dest = 11 if idx == 25 else 60 + (idx-1)//2
             target = link_target(link)
-            if not check(number == (58 if idx <= 12 else 59) and target == dest-offset,
-                         f"{code}: p{number} linked to local p{target}, expected {dest-offset}"):
+            if not check(number == (58 if idx <= 12 else 59) and target == local(dest),
+                         f"{code}: p{number} linked to local p{target}, expected {local(dest)}"):
                 continue
             detail = doc[target-1]
             check(re.search(r"\b"+code+r"\b", detail.get_text()), f"{code} absent on p{dest}")
             photos = [(flat(detail.get_textbox(k["from"])), link_target(k)) for k in detail.get_links()
                       if k["from"].y0 > 720 and "PHOTOS" in detail.get_textbox(k["from"])]
-            check(photos == [(f"PHOTOS {number}", number-offset)],
-                  f"{code} p{dest}: expected PHOTOS {number} → local p{number-offset}, got {photos}")
-    check(sorted(seen) == [f"F{i:02}" for i in range(1, 25)], f"Missing/duplicate gallery links: {seen}")
+            check(photos == [(f"PHOTOS {number}", local(number))],
+                  f"{code} p{dest}: expected PHOTOS {number} → local p{local(number)}, got {photos}")
+    check(sorted(seen) == [f"F{i:02}" for i in range(1, 26)], f"Missing/duplicate gallery links: {seen}")
+
+    # F06 already points to 25. Check the upper F05 card independently.
+    for n, want in {5:{25}, 11:{67}, 25:{62,74}, 62:{5,25,74}, 67:{11}, 74:{25}}.items():
+        links = doc[local(n)-1].get_links()
+        got = {link_target(k) for k in links if n != 62 or k["from"].y0 < 410}
+        missing = [p for p in sorted(want) if local(p) not in got]
+        check(not missing, f"p{n}: missing link(s) to {missing}")
 
 
 def headings(doc, offset):
@@ -242,7 +265,7 @@ def markdown():
         path = ROOT/name
         body = path.read_text()
         if name in ("README.md","WORKSHOP.md"):
-            check("Edition 6" in body[:200], f"{name}: missing Edition 6")
+            check("Edition 7" in body[:200], f"{name}: missing Edition 7")
         links = re.findall(r'\]\(([^)]+)\)|<img\s+[^>]*src="([^"]+)"', body)
         for a,b in links:
             link = urlsplit(a or b)
@@ -263,8 +286,9 @@ def markdown():
 
 
 def routes(doc):
-    for n,want in {1:{2,58,85,87,95,107}, 2:{3,58,59,85}, 11:{67},
-                   43:{5},56:{94},62:{5},85:{5},94:{56},95:{96,97},126:{95,97,100},128:{5}}.items():
+    for n,want in {1:{2,58,85,87,95,107}, 2:{3,58,59,85}, 33:{89}, 43:{5,11}, 56:{94},
+                   85:{5,11,20,81}, 94:{56}, 95:{96,97}, 98:{96,106}, 115:{96},
+                   126:{95,97,100}, 128:{5,11}}.items():
         pg = doc[n-1]
         links = [k for k in pg.get_links() if n != 2 or 70 < k["from"].y0 < 140]
         got = {link_target(k) for k in links}
@@ -274,7 +298,7 @@ def routes(doc):
           "A1: both p61 cards must point to 9")
     pg = doc[84]
     tasks = [k for k in pg.get_links() if 185 < k["from"].y0 < 665 and link_target(k)]
-    check(len(tasks) == 55, f"p85 has {len(tasks)} task targets, expected 55")
+    check(len(tasks) == 58, f"p85 has {len(tasks)} task targets, expected 58")
     for link in tasks:
         label = flat(pg.get_textbox(link["from"]))
         number = re.search(r"^\d+", label)
@@ -289,7 +313,10 @@ def review(doc):
         content = (ROOT/source).read_text()
         starts = list(re.finditer(pattern,content,re.M))
         for i,m in enumerate(starts):
-            n = 60+(int(m[1][1:])-1)//2 if m[1].startswith("F") else int(m[1].lstrip("P"))
+            if m[1].startswith("F"):
+                n = 11 if m[1] == "F25" else 60+(int(m[1][1:])-1)//2
+            else:
+                n = int(m[1].lstrip("P"))
             end = starts[i+1].start() if i+1 < len(starts) else len(content)
             md[n] = md.get(n,"")+" "+flat(content[m.end():end].replace("**","").replace("`",""))
     checkpoints = {
@@ -329,6 +356,14 @@ def review(doc):
                 hit = body.casefold().find(term.casefold(),pos)
                 if check(hit != -1, f"{finding} p{n} {fmt}: missing or out of order {term!r}"):
                     pos = hit+len(term)
+    for n, terms in {
+        5: ("peg", "bridge", "L-shaped", "Support Top Distance"), 11: ("F25", "paper", "preview", "cool", "theMouse"),
+        25: ("Cura", "Support Top Distance"), 62: ("25", "74"), 74: ("Support Top Distance", "For sag", "For sticking"),
+        98: ("white", "controller"), 102: ("TCA9548A", "0x48", "0x01", "0x02", "channel", "warm"),
+    }.items():
+        for fmt, body in (("PDF", texts[n]), ("Markdown", md[n])):
+            for term in terms:
+                check(term.casefold() in body.casefold(), f"Bench trial p{n} {fmt}: missing {term!r}")
     for n,labels in LABELS.items():
         for label in labels:
             check(label in md[n], f"R1 p{n} Markdown missing {label!r}")
@@ -341,9 +376,11 @@ def review(doc):
     for image in ("assembled.jpg","wiring.png"):
         check((ROOT/"kit"/image).read_bytes() == (ROOT/"workshop"/image).read_bytes(), f"Kit and workshop {image} differ")
     # Check the actual embedded illustrations, not only their Markdown paths.
-    for n,file in [(9,"images/footpair.jpg"),(33,"images/bore.jpg"),(50,"images/bore.jpg"),
+    for n,file in [(5,"images/bridge-peg.png"),(9,"images/footpair.jpg"),(11,"photos/10276.jpg"),
+                   (33,"images/bore.jpg"),(50,"images/bore.jpg"),
                    (61,"photos/5865.jpg"),(76,"images/plate76.png"),(77,"images/plate77.png"),
-                   (87,"workshop/locator.png"),(125,"workshop/assembled.jpg"),(126,"workshop/wiring.png")]:
+                   (87,"workshop/locator.png"),(102,"workshop/i2c.png"),
+                   (125,"workshop/assembled.jpg"),(126,"workshop/wiring.png")]:
         source = fitz.Pixmap(str(ROOT/file))
         if source.alpha:
             source = fitz.Pixmap(source, 0)  # RGB samples in the PDF exclude the alpha channel.
@@ -356,34 +393,50 @@ def review(doc):
 
 
 def replacement_sheets(book):
-    first = (1, 9, 11, 33, 43, 49, 53, 55, 57, 59, 61, 65, 67, 69, 71, 73, 75,
-             77, 83, 85, 87, 91, 93, 95, 97, 103, 109, 113, 115, 119, 121, 125, 127)
-    folios = [page for odd in first for page in (odd, odd+1)]
-    path = DOCS / "Edition-6-Update.pdf"
+    folios = [page for odd in SHEETS for page in (odd, odd+1)]
+    path = DOCS / "Edition-7-Update.pdf"
+    # Start both renderings cold. A cached quarter-scale thumbnail of the F25
+    # photo can alter MuPDF’s resampling of the same image at 0.65×.
+    fitz.TOOLS.store_shrink(100)
+
+    def destination(link, order):
+        n = link_target(link)
+        if n is not None and 1 <= n <= len(order):
+            return order[n-1]
+        uri = link.get("uri", "")
+        target = re.search(r"/Layer-by-Layer\.pdf#page=(\d+)$", uri)
+        return int(target[1]) if target else uri
+
     with fitz.open(path) as update:
-        check(len(update) == len(folios), "Expected 33 duplex sheets")
+        check(len(update) == len(folios), f"Expected {len(SHEETS)} duplex sheets")
         for page, number in zip(update, folios):
             source = book[number-1]
             check(page.get_label() == str(number), f"Missing page label {number}")
             check(flat(page.get_text()) == flat(source.get_text()), f"Text differs at {number}")
             check(page.get_pixmap(matrix=fitz.Matrix(.65,.65)).digest ==
                   source.get_pixmap(matrix=fitz.Matrix(.65,.65)).digest, f"Rendering differs at {number}")
-            check(len(page.get_links()) == len(source.get_links()), f"Links missing at {number}")
+            original = Counter(destination(link, range(1, len(book)+1)) for link in source.get_links())
+            copied = Counter(destination(link, folios) for link in page.get_links())
+            check(original == copied, f"Replacement links differ on page {number}")
             for link in page.get_links():
                 target = link_target(link)
                 check(1 <= target <= len(update) if target is not None else
                       link.get("uri", "").startswith(("https://","http://")), f"Bad link at {number}")
-    check(len(PdfReader(path).get_fields() or {}) == 46, "Incomplete set of form fields in replacement sheets")
+    # No log pages changed. A binder upgrade should leave all three completed sheets in place.
+    pdf = PdfReader(path)
+    form = pdf.root_object.get("/AcroForm")
+    check(isinstance(form, (NullObject, type(None))) or not pdf.get_fields(),
+          "Unexpected form fields in replacement sheets")
 
 
 def reader():
     html = (DOCS/"index.html").read_text()
-    check("EDITION 06" in html, "Reader edition label missing")
+    check("EDITION 07" in html, "Reader edition label missing")
     check("normalize('NFKC')" in html or 'normalize("NFKC")' in html, "D1: no NFKC normalization")
     for alias in ("filament not sticking","stringy","pla temperature","bridging","led not working","i2c","starved restart"):
         check(alias in html, f"D1/D2 missing {alias!r}")
     ids = re.findall(r'<details\b[^>]*?\bid=["\x27]?(\w+)', html)
-    for key in [f"p{n}" for n in (2,3,43,54,55,56,84,92,95,102,126)] + [f"F{n:02}" for n in range(1,25)]:
+    for key in [f"p{n}" for n in (2,3,43,54,55,56,84,92,95,102,126)] + [f"F{n:02}" for n in range(1,26)]:
         check(ids.count(key) == 1, f"D3: card {key} count {ids.count(key)}")
     for labels in LABELS.values():
         for term in labels:
@@ -391,7 +444,57 @@ def reader():
     check("240 mm/s" in html and "250 mm/s" not in html, "Reader S3 speed target")
 
 
-def main():
+def browser_checks():
+    from playwright.sync_api import sync_playwright
+
+    with (HERE/"search.csv").open(encoding="utf-8-sig", newline="") as f:
+        _, *cases = csv.reader(f)
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path=which("chromium"))
+        page = browser.new_page(viewport={"width": 375, "height": 812}, offline=True)
+        page.on("pageerror", lambda err: check(False, f"Reader error: {err}"))
+        # archives() already verifies the reader is byte-identical to the zipped copy.
+        page.set_content((DOCS/"index.html").read_text(), timeout=90000)
+        page.set_default_timeout(5000)
+        search = page.locator("nav input")
+        shown = page.locator("details:not([hidden])")
+        check(len(cases) == len({row[0] for row in cases}) > 0, "Missing or duplicate queries")
+        for phrase, count, first, second, third, target in cases:
+            search.fill(phrase)
+            ids = shown.evaluate_all("items => items.map(d => d.id)")
+            recorded = [k for k in (first, second, third) if k]
+            check(len(ids) == int(count) and ids[:3] == recorded,
+                  f"{phrase!r}: got {len(ids)} {ids[:3]}, expected {count} {recorded}")
+            if target:
+                check(ids and ids[0].removeprefix("p") in target.split(" or "),
+                      f"{phrase!r}: expected {target} first, got {ids[:1]}")
+            if len(ids) == 1:
+                check(shown.get_attribute("open") is not None, f"{phrase!r}: single hit did not open")
+        for phrase in ("L-shaped", "sideways peg"):
+            search.fill(phrase)
+            check(shown.first.get_attribute("id") == "p5", f"{phrase} should open the peg comparison")
+        for n, expected in [(57, 25), (58, 12), (59, 13)]:
+            search.fill(str(n))
+            check(shown.count() == expected, f"Atlas {n}: expected {expected} photos")
+        search.fill("84")
+        credit = page.locator("#credit-list p").filter(has_text="F25")
+        check("theMouse" in credit.inner_text() and "10276" in credit.locator("a").first.get_attribute("href"),
+              "F25: missing credit or source")
+        credit.locator("button").click()
+        check(shown.count() == 1 and shown.get_attribute("id") == "F25", "F25: credit opens wrong photo")
+        for term in ("paper", "preview", "cool"):
+            check(term in shown.inner_text().casefold(), f"F25: missing {term!r}")
+        for card, number in (("F05", 25), ("F05", 74), ("33", 89), ("98", 106), ("115", 96)):
+            search.fill(card)
+            button = shown.locator("button").filter(has_text=re.compile(rf"\b{number}\b"))
+            if check(button.count() == 1, f"{card}: ambiguous or missing jump to {number}"):
+                button.click()
+                check(shown.count() == 1 and shown.get_attribute("id") == f"p{number}",
+                      f"{card}: jump to {number} failed")
+        browser.close()
+
+
+def main(browser=False):
     print(f"Preflight {ROOT}")
     with ExitStack() as stack:
         docs = {}
@@ -404,16 +507,16 @@ def main():
             docs[name] = stack.enter_context(fitz.open(path))
             run(f"Structure, rendering, links: {name} ({len(docs[name])} pages)", structural,name,docs[name])
         run("Supplement contents and log positions",supplement_parity,docs)
-        for name,off in (("Layer-by-Layer",0),("Photo-Atlas",56)):
+        for name,folios in (("Layer-by-Layer",range(1,129)),("Photo-Atlas",ATLAS)):
             if name in docs:
-                run(f"A2 {name}: all 24 gallery round trips",gallery,docs[name],off)
+                run(f"A2 {name}: all 25 gallery round trips",gallery,docs[name],folios)
         for name,off in (("Layer-by-Layer",0),("Workshop",84)):
             if name in docs:
                 run(f"R1/W4 {name}: seven unit labels and six timing samples",headings,docs[name],off)
         if "Layer-by-Layer" in docs:
             run("Index, diagnosis, calibration and wiring links",routes,docs["Layer-by-Layer"])
-            run("33 duplex replacement sheets",replacement_sheets,docs["Layer-by-Layer"])
-            run("Edition 5 review: revised examples, sequence and art",review,docs["Layer-by-Layer"])
+            run(f"{len(SHEETS)} duplex replacement sheets",replacement_sheets,docs["Layer-by-Layer"])
+            run("Edition 5 and 6 reviews: examples, sequence, art and bench checks",review,docs["Layer-by-Layer"])
     run("Markdown local links, images and headings",markdown)
     run("Three ZIP manifests, CRC and exact content",archives)
     run("D1–D3 offline reader static checks",reader)
@@ -422,10 +525,14 @@ def main():
         run(f"R2/S4 {name}: 46 fields, keys and catalog",form_structure,path,off)
         for engine in ("fitz","pypdf"):
             run(f"{name}: {engine} writes C then A/B/D and counts, both engines reopen",roundtrip,path,off,engine)
-    print("Skipped physical builds, human trials, iPhone, live websites and browser interactions.")
+    if browser:
+        run("Offline Chromium search results and card navigation", browser_checks)
+    else:
+        print("Skipped browser interactions. Add --browser to replay search.csv.")
+    print("Skipped physical builds, human trials, iPhone and live websites.")
     print(f"{TOTAL} assertions, {len(ISSUES)} failures")
     return int(bool(ISSUES))
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(args.browser))

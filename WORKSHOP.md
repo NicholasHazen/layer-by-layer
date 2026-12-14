@@ -1,4 +1,4 @@
-# Workshop • Edition 6
+# Workshop • Edition 7
 
 [Complete binder](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) · [Workshop PDF](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop.pdf) · [Project kit](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Workshop-kit.zip) · [Book research](BOOKS.md) · [A–Z](#p128)
 
@@ -10,19 +10,19 @@
 
 ### My print failed
 
-[Match a photo (58)](ATLAS.md#photo-index) · [Spaghetti or nest (5)](README.md#page-5) · [First layer lifts (8)](README.md#page-8) · [Lift or flared base (9)](README.md#page-9) · [Threads between parts (10)](README.md#page-10) · [Walls have gaps (11)](README.md#page-11) · [Layers jump (12)](README.md#page-12) · [Bridges sag (13)](README.md#page-13) · [Top has holes (14)](README.md#page-14) · [Part splits (15)](README.md#page-15)
+[Match a photo (58)](ATLAS.md#photo-index) · [Spaghetti or nest (5)](README.md#page-5) · [First layer lifts (8)](README.md#page-8) · [PETG stuck to sheet (20)](README.md#page-20) · [Lift or flared base (9)](README.md#page-9) · [Threads between parts (10)](README.md#page-10) · [Walls peel apart or have gaps (11)](README.md#page-11) · [Layers jump (12)](README.md#page-12) · [Bridges sag (13)](README.md#page-13) · [Top has holes (14)](README.md#page-14) · [Part splits (15)](README.md#page-15)
 
 ### I need a better profile
 
-[Pick a material (16)](README.md#page-16) · [Set temperature (17)](README.md#page-17) · [Choose infill (22)](README.md#page-22) · [Test melt capacity (29)](README.md#page-29) · [Translate a setting (72)](ATLAS.md#p72) · [Check my machine (80)](ATLAS.md#p80) · [Improve finish (91)](#p91) · [Find lost speed (92)](#p92) · [Rank profiles (94)](#p94)
+[Pick a material (16)](README.md#page-16) · [Set temperature (17)](README.md#page-17) · [Choose infill (22)](README.md#page-22) · [Test melt capacity (29)](README.md#page-29) · [Translate a setting (72)](ATLAS.md#p72) · [Check my machine (80)](ATLAS.md#p80) · [MMU3 error codes (81)](ATLAS.md#p81) · [Improve finish (91)](#p91) · [Find lost speed (92)](#p92) · [Rank profiles (94)](#p94)
 
 ### I’m designing a part
 
-[Check a fit (33)](README.md#page-33) · [Reduce bending (76)](ATLAS.md#p76) · [Heat and creep (77)](ATLAS.md#p77) · [Make a latch last (78)](ATLAS.md#p78) · [Design a case (87)](#p87) · [Measure hole pitch (88)](#p88) · [Stack clearances (89)](#p89) · [Edit CAD safely (90)](#p90) · [Select hardware (108)](#p108)
+[Check a fit (33)](README.md#page-33) · [Support a sideways peg (5)](README.md#page-5) · [Reduce bending (76)](ATLAS.md#p76) · [Heat and creep (77)](ATLAS.md#p77) · [Make a latch last (78)](ATLAS.md#p78) · [Design a case (87)](#p87) · [Measure hole pitch (88)](#p88) · [Stack clearances (89)](#p89) · [Edit CAD safely (90)](#p90) · [Select hardware (108)](#p108)
 
 ### I need to wire it
 
-[Choose a resistor (95)](#p95) · [Use a meter (96)](#p96) · [Read a breadboard (97)](#p97) · [Size a supply (98)](#p98) · [Make a harness (99)](#p99) · [Repair solder (100)](#p100) · [Read a button (101)](#p101) · [Find a sensor (102)](#p102) · [Drive a motor (103)](#p103)
+[Choose a resistor (95)](#p95) · [Use a meter (96)](#p96) · [Read a breadboard (97)](#p97) · [Size a supply (98)](#p98) · [Make a harness (99)](#p99) · [Repair solder (100)](#p100) · [Read a button (101)](#p101) · [Sensors share an address (102)](#p102) · [Drive a motor (103)](#p103)
 
 ### I’m in the shop
 
@@ -30,7 +30,7 @@
 
 ### I want a working build
 
-[Blink without delay (104)](#p104) · [Lay out a board (105)](#p105) · [Trace a reset (106)](#p106) · [Try a master study (117)](#p117) · [Sketch motion (120)](#p120) · [Build the beacon (125)](#p125) · [Verify wiring (126)](#p126) · [Browse books (127)](#p127) · [Find a term (128)](#p128)
+[Blink without delay (104)](#p104) · [Lay out a board (105)](#p105) · [Trace a reset or reboot (106)](#p106) · [Try a master study (117)](#p117) · [Sketch motion (120)](#p120) · [Build the beacon (125)](#p125) · [Verify wiring (126)](#p126) · [Browse books (127)](#p127) · [Find a term (128)](#p128)
 
 ## P86
 
@@ -56,11 +56,11 @@
 - [99 · Make a harness you can repair](#p99)
 - [100 · Judge a solder joint](#p100)
 - [101 · Give a button a definite state](#p101)
-- [102 · Find a missing I²C sensor](#p102)
+- [102 · One I²C sensor or two?](#p102)
 - [103 · Switch a small DC motor](#p103)
 - [104 · Keep the controls responsive](#p104)
 - [105 · From prototype to circuit board](#p105)
-- [106 · It worked until I closed the lid](#p106)
+- [106 · Trace a reset or a dead light](#p106)
 
 ### Shop methods
 
@@ -337,7 +337,7 @@ There’s a neat trick hiding under all those holes. Each little strip of spring
 
 ### Budget the supply and the return
 
-Does the controller restart just as the lights come on? Before you open the code, follow the cable the two share. Measure what arrives at the far end.
+Does the display reboot the instant the lights go white? Before you open the code, follow the cable the two share. A supply can look fine at idle.
 
 - **Controller** · 0.08 A
 - **12 pixels × 60 mA** · 0.72 A
@@ -347,13 +347,13 @@ Does the controller restart just as the lights come on? Before you open the code
 
 **Count the trip back**  At 0.80 A a 0.40 Ω loop, plugs included, drops 0.32 V. That leaves 4.68 V at the load from a 5.00 V source. Heat loss is I²R, about 0.26 W. A poor contact can put much of that heat in one tiny spot.
 
-**Try full brightness**  Feed the lights from a rated distribution point. Keep their load off the controller pin. Measure at the source and last pixel at full demand. If voltage falls below spec, shorten the run or use thicker conductors.
+**Catch the change**  Feed the lights from a rated distribution point. Keep their load off the controller pin. Measure DC volts at the source, controller and last pixel with the lights off, then as they switch to full white. See 96 for probes. A meter can miss a brief dip. Try the reset test on 106.
 
-> Check wire current rating, circuit protection and voltage drop separately. Keep heavy loads off thin jumper wires.
+> Voltage good at the source but low at the far end? Check the plugs. Shorten the run or use thicker wire. Check wire rating, protection and drop separately. Keep heavy loads off thin jumpers.
 
 [Adafruit • Pixels](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels) · [Adafruit • Wiring](https://learn.adafruit.com/wires-and-connections)
 
-[Page 96](#p96) · [Page 99](#p99) · [Page 103](#p103) · [All tasks](#p85)
+[Page 96](#p96) · [Page 106](#p106) · [Page 103](#p103) · [All tasks](#p85)
 
 ## P99
 
@@ -423,23 +423,23 @@ A button that counts presses while nobody’s in the room probably has a floatin
 
 ## P102
 
-### Find a missing I²C sensor
+### One I²C sensor or two?
 
-One sensor works. Add its twin and both go quiet. Give each board a turn on its own before you try the pair again.
+Two boards, one address on the scanner. Which one answered? You can’t tell yet. Label them A and B and give each a turn on its own.
 
-- **Supply** · VCC + GND
-- **Data** · SDA
-- **Clock** · SCL
+![SDA carries data to SD0 or SD1. SCL carries the clock to SC0 or SC1. Power and pull-ups omitted.](workshop/i2c.png)
 
-**Check both voltages**  A breakout board may accept a higher supply through a regulator while its signal pins still tolerate only 3.3 V. Read both data sheets. Trace the pull-ups to their supply. If the logic levels differ, use a suitable bidirectional level shifter.
+*SDA carries data to SD0 or SD1. SCL carries the clock to SC0 or SC1. Power and pull-ups omitted.*
 
-**Try one board at a time**  Power off to wire. Use short leads, common ground and the marked bus pins. Pick a speed both ends support. Scan for the documented seven-bit address. Check the address jumpers before fitting a second copy.
+**Find a missing sensor**  Power off to wire. Use short leads, common ground and the marked pins. A board that takes 5 V may still use 3.3 V logic. Check VCC, signal limits and pull-up voltages on each branch. Fit a bidirectional level shifter if needed. Pick a shared speed. Scan each board alone for its seven-bit address and check its device ID if available.
 
-**Measure the quiet lines**  Both lines should idle high. A low one may mean a short, an unpowered board or a device holding the bus. Two 4.7 kΩ pull-ups in parallel give 2.35 kΩ. Check sink current and rise time against the device limits before adding more.
+**Check the idle lines**  Both should sit high. A low line can mean a short, an unpowered board or a busy device. Check for pull-ups on each branch. Two 4.7 kΩ resistors in parallel give 2.35 kΩ. Check sink current and rise time before adding more.
 
-> An address on screen means something answered. Read the device ID or put a warm finger near a temperature sensor and watch the numbers.
+**Same address? Give each board its own turn**  Use jumpers for different addresses if you can. Both fixed at 0x48? Power off. Wire A to channel 0 and B to 1 of a TCA9548A multiplexer. Power up. For A, write byte 0x01 to the multiplexer at 0x70 (default), send STOP, then read 0x48. For B, write 0x02 to 0x70, send STOP, then read 0x48.
 
-[Adafruit • I²C](https://learn.adafruit.com/working-with-i2c-devices/pull-up-resistors)
+> Leave both temperature sensors plugged in. Alternate readings. Hold a warm finger near A. Its reading should climb first. Let it settle and try B. Did the right one move each time?
+
+[Adafruit • I²C](https://learn.adafruit.com/working-with-i2c-devices/pull-up-resistors) · [Adafruit • TCA9548A](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-tca9548a-1-to-8-i2c-multiplexer-breakout.pdf)
 
 [Page 96](#p96) · [Page 101](#p101) · [Page 106](#p106) · [All tasks](#p85)
 
@@ -513,9 +513,9 @@ A connector can pass every electrical check and still face the wall. Lay it on a
 
 ## P106
 
-### It worked until I closed the lid
+### Trace a reset or a dead light
 
-Leave the lid half open for a moment. Does it still work? A lid can tug a wire, pinch a loop or press a perfectly good reset button. You’ve just narrowed the search.
+“It worked until I closed the lid.” Leave it half open. Does it still work? A lid can tug a wire, pinch a loop or press a perfectly good reset button.
 
 - **Dead** · Supply first
 - **Resets** · Load step
@@ -523,7 +523,7 @@ Leave the lid half open for a moment. Does it still work? A lid can tug a wire, 
 
 **Follow a dark LED**  Measure pack voltage, switched positive and the drop across the series resistor. Good supply but no drop? Look for an open loop or a reversed LED. Nearly full supply across the resistor? Look for a short across the LED.
 
-**Catch a reset**  Compare the controller rail with the heavy load off and on. A handheld meter can miss a brief dip. Try its minimum capture setting or suitable isolated low-voltage test gear. Check the reset log if the controller keeps one.
+**Does the display reboot when the lights turn white?**  Set the meter to DC volts (96). Clip black to local negative and touch red to positive at each stop. Compare the supply, controller rail and last pixel with lights off and as they turn white. Compare with the device’s voltage range and check cable drop (98). Steady? A meter can miss brief dips. Try minimum capture or suitable isolated low-voltage test gear. Read the reset log if available.
 
 **Close it a little at a time**  Power off, check suspect leads for breaks and unwanted contact as you move the lid. Look for a screw touching copper, a lead tugging on its connector or a wire caught at the rim. Swap in a cable you trust before you edit the code.
 
@@ -531,7 +531,7 @@ Leave the lid half open for a moment. Does it still work? A lid can tug a wire, 
 
 [Adafruit • Meters](https://learn.adafruit.com/multimeters/overview) · [Adafruit • Solder](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems)
 
-[Page 96](#p96) · [Page 99](#p99) · [Page 104](#p104) · [All tasks](#p85)
+[Page 96](#p96) · [Page 98](#p98) · [Page 99](#p99) · [All tasks](#p85)
 
 ## P107
 
@@ -721,7 +721,7 @@ Lay a sleeve flat and you’ve got a fine place for a circuit. Bend your elbow a
 
 **Sew two paths**  Match a current-limited LED module to a removable low-voltage pack. Fit detachable snaps at pack and module. Sew from pack + through an optional switch to module + and from module − back to pack −. Keep thread tails apart and insulate crossings.
 
-**Test the bare stitching**  Leave the pack and module unsnapped. Check flat and folded. Close the switch if fitted. Both paths should conduct end to end. The two paths must stay isolated. If you fitted a switch, opening it should break the positive path.
+**Test the bare stitching**  Leave pack and module unsnapped. Close the switch if fitted. Use the meter on resistance (96), first flat, then folded. Each path should conduct end to end. An open reading flags a break. The paths must stay isolated. If they conduct across the fold, look for loose threads touching. Opening the switch should break the positive path.
 
 **Try the bend**  Add the two path resistances. At 30 Ω total, 10 mA drops 0.30 V in the thread. Losing too much? Try flexible insulated wire. Reinforce the board edge. Snap in the module, then the pack. Flex the cloth. Check brightness and try the switch if fitted.
 
@@ -729,7 +729,7 @@ Lay a sleeve flat and you’ve got a fine place for a circuit. Bend your elbow a
 
 [Adafruit • Thread](https://learn.adafruit.com/conductive-thread/overview) · [Make: Wearable Electronics](https://www.makershed.com/products/make-wearable-electronics)
 
-[Page 95](#p95) · [Page 99](#p99) · [Page 101](#p101) · [All tasks](#p85)
+[Page 95](#p95) · [Page 96](#p96) · [Page 99](#p99) · [All tasks](#p85)
 
 ## P116
 
@@ -1034,6 +1034,7 @@ The meter leads need a little elbow room. Take both readings on the breadboard, 
 - [Jam · 35](README.md#page-35)
 - [Jig · 109](#p109)
 - [Kerf · 110](#p110)
+- [L-shaped test · 5](README.md#page-5)
 - [Laser · 110](#p110)
 - [Layer height · 91](#p91)
 - [Layer shift · 63](ATLAS.md#f07)
@@ -1044,11 +1045,14 @@ The meter leads need a little elbow room. Take both readings on the breadboard, 
 - [Motor · 103](#p103)
 - [Nozzle · 93](#p93)
 - [PCB · 105](#p105)
+- [Peg, unsupported · 5](README.md#page-5)
+- [PETG stuck · 20](README.md#page-20)
 - [Pitch · 88](#p88)
 - [PLA · 16](README.md#page-16)
 - [Polarity · 95](#p95)
 - [Pressure advance · 30](README.md#page-30)
 - [Purge · 83](ATLAS.md#p83)
+- [Reboot · 106](#p106)
 - [Resin · 41](README.md#page-41)
 - [Resistor · 95](#p95)
 - [Retraction · 32](README.md#page-32)
@@ -1067,6 +1071,7 @@ The meter leads need a little elbow room. Take both readings on the breadboard, 
 - [Torque · 116](#p116)
 - [Travel · 26](README.md#page-26)
 - [Voltage · 96](#p96)
+- [Walls peel apart · 11](README.md#page-11)
 - [Warping · 9](README.md#page-9)
 - [Wire · 99](#p99)
 - [Wood · 112](#p112)

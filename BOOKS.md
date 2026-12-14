@@ -56,6 +56,32 @@ So there are three ways in. Start with a [picture](ATLAS.md#photo-index), a [job
 
 The workshop studies start small on purpose. A swatch lets you spend a cuff on a bad idea and keep the shirt. A cardboard hinge shows where the cable catches while you can still move the hinge with a thumb.
 
+## Edition 7
+
+A sheet of paper did the trick. In the [Edition 6 workbench trial](https://github.com/NicholasHazen/layer-by-layer/blob/3d3fe33375bde9bc0982e2a323b31c79688ec733/reviews/edition-6/README.md), a maker’s photograph showed paper slipping down between the walls of a little blue print. The nearest picture in the book showed holes straight through a wall. Turn to [F25](ATLAS.md#f25) and you can now see the difference.
+
+- **At the rim** · [Page 11](README.md#page-11) starts with one question. Do the paths touch in preview? Follow the answer to the next check, then try the same slip of paper on a cooled sample.
+- **Under a peg** · The orange lines in the [drawing on 5](README.md#page-5) tell you where the plastic lands. [25](README.md#page-25) and [74](ATLAS.md#p74) show how to test the actual underside and choose a support gap.
+- **At the plate** · “Print won’t release” goes to [20](README.md#page-20). “Print not sticking” goes to [F01](ATLAS.md#f01). Both questions sound much the same when you’re muttering at the machine.
+- **At the bench** · [102](WORKSHOP.md#p102) shows how to select two sensors with the same address, then tell them apart with a warm finger. If lights switching to white restart the display, [106](WORKSHOP.md#p106) tells you where to put the probes.
+- **In the indexes** · Go straight from [85](WORKSHOP.md#p85) to the [MMU3 codes](ATLAS.md#p81). Follow [33](README.md#page-33) to [89](WORKSHOP.md#p89) before making 24 lids. Follow [115](WORKSHOP.md#p115) to [96](WORKSHOP.md#p96) to check the stitches in a sleeve.
+
+### Replace just the sheets that changed
+
+For Edition 6, [print the 42-page packet](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Edition-7-Update.pdf) on 21 sheets of US Letter, double-sided, flipping on the long edge. The packet includes the back of each changed page and skips sheets where only the edition mark changed. Swap by the corner numbers. Keep 85–86 up front and keep your filled logs. If you still use Edition 5, [the full book](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Layer-by-Layer.pdf) lets you print the latest pages in one pass.
+
+The [standalone atlas](https://raw.githubusercontent.com/NicholasHazen/layer-by-layer/main/docs/Photo-Atlas.pdf) includes pages 57–84, followed by three double-sided sheets. The first pairs the wall check on 11 with plate release on 20. The second pairs the peg drawing on 5 with the first layer on 8. The third pairs supports on 25 with travel and retraction on 32. These pages retain the binder numbers so the printed references work across copies.
+
+### How the revisions fared
+
+Sixteen fresh AI readers each tried one of eight workshop jobs in a proof copy. One reader per job saw printed pages, one used offline search. All 16 gave a usable procedure. The two sensor readers could select each board and verify which one responded. Both wall readers found the paper test. The wall photograph was deliberately the same one added to the atlas, so this checked retrieval with an exact match.
+
+The peg readers found a way to test the underside but both wondered about a successful L-shaped test. We added a comparison on 5 and tried that job with two more readers. Both explained why the first lines could land differently. Their feedback helped us separate sag from sticking on 74. See the [prompts, routes, timings and answers](quality/bench-trials.csv).
+
+The first 16 readers took a median of 7.2 seconds to propose a check and 12.7 seconds to submit an answer. Times include reading, tool calls and writing. Each reader had eight lookups or 150 seconds. The test used one rendered page at a time or the offline reader in Chromium at 390 × 844 through a helper that listed results and opened cards. These timings describe agents. We haven’t timed people, used a physical iPhone or tested hardware.
+
+We replayed [85 search queries](quality/search.csv) offline at 375 × 812. Of 59 phrases with an intended first result, [Edition 6](quality/edition-6-search.csv) put 38 first and Edition 7 put all 59 first. The cases target known trouble spots. The [file checks](quality/check_edition.py) also follow all 25 photo links and their return trips in both PDFs, compare the replacement sheets with the book and reopen the 46 form fields after editing.
+
 ## Edition 6
 
 A peel of plastic under one corner can tell you more than a glorious tangle on top. In this round we kept the page numbers and worked on the moments when two fixes look equally tempting. The [full editorial review](https://github.com/NicholasHazen/layer-by-layer/blob/92f74197528a2471c4f77139ae922d0d613fb491/reviews/edition-5/README.md) lists 26 changes.
@@ -73,7 +99,7 @@ The [Edition 5 update packet](https://raw.githubusercontent.com/NicholasHazen/la
 
 We compared the printed headings with the source, followed all 24 photo links and their return trips in both PDFs, and filled and reopened the logs with PyMuPDF and pypdf. All 46 fields have independent names and appearances. The [file checks](quality/check_edition.py) run on copies in memory.
 
-We ran [58 offline search queries](quality/search.csv) in Chromium at 375 × 812. All 33 with a specified first destination reached it. These are software checks. We haven’t tested a physical iPhone, timed a reader or run a hardware trial.
+We ran [58 offline search queries](https://github.com/NicholasHazen/layer-by-layer/blob/a9339b228432925a11182c07087586d21caf1505/quality/search.csv) in Chromium at 375 × 812. All 33 with a specified first destination reached it. These software checks preceded the [timed agent trials](https://github.com/NicholasHazen/layer-by-layer/blob/3d3fe33375bde9bc0982e2a323b31c79688ec733/reviews/edition-6/README.md).
 
 ## Give the index a workout
 
@@ -84,11 +110,13 @@ Put sheet 85–86 behind the cover sheet. Give someone the object and the questi
 | “This is what I found this morning.” | Two tangles, one with loose first lines and one with a toppled support | They turn the print over, then check contact on 8 or the missing support on 5. |
 | “Why do these both jam?” | A lifted block and a flared one, a straightedge and calipers | They look for daylight before measuring the flat lip on 9. |
 | “Should I turn up the flow?” | A seam with holes and a porous wall | They move the seam on a copy for F15 and check the feed path for F16. |
+| “Why does this print take a slip of paper?” | An open box with separated wall lines and a sample with holes through a face | They pick F25, compare paths at the rim and repeat the paper test on a cooled sample. |
+| “The scanner sees only one.” | Two identical fixed-address boards and a compatible multiplexer | They select each channel separately, then warm one sensor at a time to verify the mapping. |
 | “Where did my sensor go?” | A phone with the reader open and a card marked I2C | They reach 102 and check one board at a time. |
 | “Where would the probes go?” | A loose beacon circuit and dummy cells | They point to both ends of the resistor before assembly and remove the dummy cells before soldering. |
 | “Save these four results for tomorrow.” | Both PDFs and the words smooth, ridged, thin and best | They close and reopen the files. Each result is still beside its own letter. |
 
-For a small pilot, try three newcomers and two experienced makers. Alternate paper and phone for the print questions. Aim for four of five people to find the first check within 30 seconds for each of the first four tasks. For the last two, watch the sequence and check every result. Write down the first page or search, elapsed seconds, wrong turns and the exact words people used. Those words belong in the next index.
+For a small pilot, try three newcomers and two experienced makers. Alternate paper and phone for the print questions. Aim for four of five people to find the first check within 30 seconds for each of the first six tasks. For the last two, watch the sequence and check every result. Write down the first page or search, elapsed seconds, wrong turns and the exact words people used. Those words belong in the next index.
 
 ## Technical evidence
 
@@ -115,6 +143,7 @@ Tap the source names at the foot of each workshop page for the technical backgro
 - [Adafruit • Meters](https://learn.adafruit.com/multimeters/overview) · 95, 96, 97, 106, 126
 - [Protolabs • CNC](https://www.hubs.com/knowledge-base/how-design-parts-cnc-machining/) · 107, 109, 111
 - [MIT • Fabrication](https://fab.cba.mit.edu/classes/863.23/) · 90, 107
+- [Adafruit • TCA9548A](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-tca9548a-1-to-8-i2c-multiplexer-breakout.pdf) · 102
 - [KiCad • First board](https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html) · 105
 - [Adafruit • Pixels](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels) · 98
 - [Adafruit • Thread](https://learn.adafruit.com/conductive-thread/overview) · 115, 124
